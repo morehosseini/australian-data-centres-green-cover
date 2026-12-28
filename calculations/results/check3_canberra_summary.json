@@ -1,0 +1,49 @@
+{
+  "check": "Gate 4 Check 3 \u2014 Canberra (ACT)",
+  "executed_utc": "2026-12-28T05:43:53.737048+00:00",
+  "seed": 20270227,
+  "n_zero_leakage_pool": 28,
+  "n_sampled": 20,
+  "n_built_overture_strict": 10,
+  "n_unbuilt_open_paddocks": 10,
+  "act_canopy_raw_max": 40.56,
+  "act_canopy_scale_applied": 1.0,
+  "s2_valid_dates_2020_2sum_min_med_max": [
+    12,
+    14.0,
+    15
+  ],
+  "s2_valid_dates_2526_min_med_max": [
+    11,
+    12.0,
+    13
+  ],
+  "all_20_blocks_vs_act_2020_lidar_canopy_woody_only": {
+    "spearman_rs": 0.7383,
+    "spearman_p": 0.0002014,
+    "pearson_r_pure_em": 0.7635,
+    "pure_em_mean_diff_s2_minus_canopy_pp": 7.409,
+    "pure_em_mae_pp": 7.891,
+    "pure_em_rmse_pp": 11.109,
+    "fold_a_cal_mean_diff_pp": 12.16,
+    "note": "Includes 10 unbuilt (0.0%-5.7% Overture building cover) vacant/grassed paddocks where 0-3 m pasture is invisible to the >3 m ACT 2020 LiDAR canopy layer."
+  },
+  "built_overture_strict_subset_vs_act_2020_lidar_canopy": {
+    "n_built": 10,
+    "spearman_rs": 0.8788,
+    "spearman_p": 0.0008139,
+    "pearson_r_pure_em": 0.9677,
+    "pure_em_mean_diff_s2_minus_canopy_pp": 2.758,
+    "pure_em_mae_pp": 3.722,
+    "pure_em_rmse_pp": 4.212,
+    "gate_rs_ge_080_passed": true,
+    "gate_rmse_le_5pp_passed": true
+  },
+  "vs_act_2020_lidar_canopy_single_summer_2020_21": {
+    "spearman_rs": 0.7383,
+    "spearman_p": 0.0002014
+  },
+  "temporal_rank_stability_2020_vs_2025_26": {
+    "spearman_rs": 0.9248
+  }
+}

@@ -1,0 +1,43 @@
+purpose,area,collection,start,end,total_pass_dates,usable_under_30pct_cloud,clear_under_10pct_cloud
+Main summer 2025-26,Western Melbourne (melw),sentinel-2-c1-l2a,2025-12-01,2026-02-28,35,13,10
+Spring 2025,Western Melbourne (melw),sentinel-2-c1-l2a,2025-09-01,2025-11-30,41,9,6
+Prior summer 2024-25,Western Melbourne (melw),sentinel-2-c1-l2a,2024-12-01,2025-02-28,36,21,16
+Main summer 2025-26,Central Melbourne (melc),sentinel-2-c1-l2a,2025-12-01,2026-02-28,35,13,10
+Spring 2025,Central Melbourne (melc),sentinel-2-c1-l2a,2025-09-01,2025-11-30,41,7,6
+Prior summer 2024-25,Central Melbourne (melc),sentinel-2-c1-l2a,2024-12-01,2025-02-28,36,19,12
+Main summer 2025-26,Eastern Melbourne (mele),sentinel-2-c1-l2a,2025-12-01,2026-02-28,35,14,10
+Spring 2025,Eastern Melbourne (mele),sentinel-2-c1-l2a,2025-09-01,2025-11-30,41,9,7
+Prior summer 2024-25,Eastern Melbourne (mele),sentinel-2-c1-l2a,2024-12-01,2025-02-28,36,22,12
+Main summer 2025-26,Western Sydney (wsyd),sentinel-2-c1-l2a,2025-12-01,2026-02-28,20,11,8
+Spring 2025,Western Sydney (wsyd),sentinel-2-c1-l2a,2025-09-01,2025-11-30,23,10,7
+Prior summer 2024-25,Western Sydney (wsyd),sentinel-2-c1-l2a,2024-12-01,2025-02-28,18,11,7
+Main summer 2025-26,Inner Sydney (esyd),sentinel-2-c1-l2a,2025-12-01,2026-02-28,39,15,13
+Spring 2025,Inner Sydney (esyd),sentinel-2-c1-l2a,2025-09-01,2025-11-30,44,16,14
+Prior summer 2024-25,Inner Sydney (esyd),sentinel-2-c1-l2a,2024-12-01,2025-02-28,36,20,11
+Main summer 2025-26,Wollongong (wol),sentinel-2-c1-l2a,2025-12-01,2026-02-28,20,12,10
+Spring 2025,Wollongong (wol),sentinel-2-c1-l2a,2025-09-01,2025-11-30,23,10,6
+Prior summer 2024-25,Wollongong (wol),sentinel-2-c1-l2a,2024-12-01,2025-02-28,18,13,8
+Main summer 2025-26,Canberra (act),sentinel-2-c1-l2a,2025-12-01,2026-02-28,20,14,13
+Spring 2025,Canberra (act),sentinel-2-c1-l2a,2025-09-01,2025-11-30,23,15,11
+Prior summer 2024-25,Canberra (act),sentinel-2-c1-l2a,2024-12-01,2025-02-28,18,14,11
+Check 1 2019 calibration (>=5 dates),Melbourne Check 1 (City of Melbourne),sentinel-2-l2a,2019-01-01,2019-03-15,30,19,11
+Check 1 2019-20 overlap (legacy l2a),Melbourne Check 1 (City of Melbourne),sentinel-2-l2a,2019-12-01,2020-02-29,36,16,12
+Check 1 2019-20 overlap (collection-1 c1-l2a),Melbourne Check 1 (City of Melbourne),sentinel-2-c1-l2a,2019-12-01,2020-02-29,36,13,11
+Check 2 single-summer 2022-23,Sydney Check 2 — Bankstown & Liverpool,sentinel-2-c1-l2a,2022-10-01,2023-02-28,16,4,4
+Check 2 prior-summer 2021-22 (two-summer pool),Sydney Check 2 — Bankstown & Liverpool,sentinel-2-c1-l2a,2021-10-01,2022-02-28,18,9,4
+Check 2 single-summer 2022-23,Sydney Check 2 — Penrith / St Marys,sentinel-2-c1-l2a,2022-10-01,2023-02-28,16,4,4
+Check 2 prior-summer 2021-22 (two-summer pool),Sydney Check 2 — Penrith / St Marys,sentinel-2-c1-l2a,2021-10-01,2022-02-28,18,8,3
+Check 2 single-summer 2022-23,Sydney Check 2 — Blacktown North,sentinel-2-c1-l2a,2022-10-01,2023-02-28,16,4,4
+Check 2 prior-summer 2021-22 (two-summer pool),Sydney Check 2 — Blacktown North,sentinel-2-c1-l2a,2021-10-01,2022-02-28,18,9,4
+Check 2 single-summer 2022-23,Sydney Check 2 — Campbelltown / Minto,sentinel-2-c1-l2a,2022-10-01,2023-02-28,16,4,4
+Check 2 prior-summer 2021-22 (two-summer pool),Sydney Check 2 — Campbelltown / Minto,sentinel-2-c1-l2a,2021-10-01,2022-02-28,18,9,4
+Check 2 single-summer 2022-23,Sydney Check 2 — Warringah / Brookvale,sentinel-2-c1-l2a,2022-10-01,2023-02-28,32,9,7
+Check 2 prior-summer 2021-22 (two-summer pool),Sydney Check 2 — Warringah / Brookvale,sentinel-2-c1-l2a,2021-10-01,2022-02-28,36,11,7
+Check 2 single-summer 2022-23,Sydney Check 2 — Parramatta / Guildford,sentinel-2-c1-l2a,2022-10-01,2023-02-28,16,4,3
+Check 2 prior-summer 2021-22 (two-summer pool),Sydney Check 2 — Parramatta / Guildford,sentinel-2-c1-l2a,2021-10-01,2022-02-28,18,7,4
+"Check 2 COMBINED two-summer (2021-22 + 2022-23, >=8 dates gate)",Sydney Check 2 — Bankstown & Liverpool,sentinel-2-c1-l2a,2021-10-01,2023-02-28 (Oct-Feb x2),34,13,8
+"Check 2 COMBINED two-summer (2021-22 + 2022-23, >=8 dates gate)",Sydney Check 2 — Penrith / St Marys,sentinel-2-c1-l2a,2021-10-01,2023-02-28 (Oct-Feb x2),34,12,7
+"Check 2 COMBINED two-summer (2021-22 + 2022-23, >=8 dates gate)",Sydney Check 2 — Blacktown North,sentinel-2-c1-l2a,2021-10-01,2023-02-28 (Oct-Feb x2),34,13,8
+"Check 2 COMBINED two-summer (2021-22 + 2022-23, >=8 dates gate)",Sydney Check 2 — Campbelltown / Minto,sentinel-2-c1-l2a,2021-10-01,2023-02-28 (Oct-Feb x2),34,13,8
+"Check 2 COMBINED two-summer (2021-22 + 2022-23, >=8 dates gate)",Sydney Check 2 — Warringah / Brookvale,sentinel-2-c1-l2a,2021-10-01,2023-02-28 (Oct-Feb x2),68,20,14
+"Check 2 COMBINED two-summer (2021-22 + 2022-23, >=8 dates gate)",Sydney Check 2 — Parramatta / Guildford,sentinel-2-c1-l2a,2021-10-01,2023-02-28 (Oct-Feb x2),34,11,7

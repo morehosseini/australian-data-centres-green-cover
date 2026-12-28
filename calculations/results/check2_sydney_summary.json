@@ -1,0 +1,45 @@
+{
+  "check": "Gate 4 Check 2 \u2014 Greater Sydney",
+  "executed_utc": "2026-12-28T05:30:31.714052+00:00",
+  "seed": 20270226,
+  "n_clean_pool": 337,
+  "n_sampled": 60,
+  "n_valid_evaluated": 60,
+  "n_meeting_8_valid_dates": 60,
+  "min_km_to_any_nsw_dc": 5.22,
+  "s2_valid_dates_min_median_max": [
+    8,
+    11.5,
+    19
+  ],
+  "melbourne_endmembers_applied_out_of_region": {
+    "calibrated_fold_a": {
+      "ndvi_0": 0.075,
+      "ndvi_inf": 0.6
+    },
+    "pure_endmembers": {
+      "ndvi_0": 0.0376,
+      "ndvi_inf": 0.84535
+    }
+  },
+  "vs_nsw_2022_all_veg_pct_primary_biophysical_match": {
+    "spearman_rs": 0.8248,
+    "spearman_p": 5.417e-16,
+    "spearman_rs_ge8_dates_only": 0.8248,
+    "pearson_r_clamped": 0.9833,
+    "melb_cal_mean_bias_pp": 3.319,
+    "melb_cal_mae_pp": 3.735,
+    "melb_cal_rmse_pp": 5.831,
+    "pure_em_mean_bias_pp": 0.518,
+    "pure_em_mae_pp": 2.206,
+    "pure_em_rmse_pp": 3.007,
+    "gate_rs_ge_080_passed": true
+  },
+  "vs_nsw_2022_woody_canopy_gt3m_pct": {
+    "spearman_rs": 0.7751,
+    "spearman_p": 3.625e-13,
+    "spearman_rs_ge8_dates_only": 0.7751,
+    "pearson_r_clamped": 0.9527,
+    "gate_rs_ge_080_passed": false
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "search_date_aedt": "2026-12-27",
+  "scopus_raw": 355,
+  "wos_raw": 249,
+  "combined_raw": 604,
+  "duplicates_removed_total": 219,
+  "duplicates_by_doi": 193,
+  "duplicates_by_title": 26,
+  "unique_screened": 385,
+  "source_overlap": {
+    "Scopus+WoS": 216,
+    "Scopus": 136,
+    "WoS": 33
+  },
+  "wos_editions": {
+    "Science Citation Index Expanded (SCI-EXPANDED)": 177,
+    "Social Science Citation Index (SSCI)": 14,
+    "Emerging Sources Citation Index (ESCI)": 20,
+    "Conference Proceedings Citation Index - Science (CPCI-S)": 48,
+    "Book Citation Index \u2013 Science (BKCI-S)": 3,
+    "Conference Proceedings Citation Index - Social Science & Humanities (CPCI-SSH)": 1
+  },
+  "screening_breakdown": {
+    "excluded_scientific_data_archive_noise": 195,
+    "excluded_off_topic_non_parcel_or_it": 182,
+    "included_direct_peer_reviewed": 8
+  },
+  "included_direct_peer_reviewed": 8,
+  "parcel_level_australian_industrial_comparator_studies_found": 0
+}

@@ -1,0 +1,325 @@
+{
+  "stage": "gate5",
+  "osf_registration": "https://osf.io/8uw7q/overview",
+  "executed_utc": "2026-12-28T07:21:50.704667+00:00",
+  "audit_90_decision": {
+    "jurisdiction_fail_rates": {
+      "VIC": {
+        "overture_fail_rate": 0.1333,
+        "wsf_only_fail_rate": 0.5333
+      },
+      "NSW": {
+        "overture_fail_rate": 0.0,
+        "wsf_only_fail_rate": 0.4
+      },
+      "ACT": {
+        "overture_fail_rate": 0.0,
+        "wsf_only_fail_rate": 0.4444
+      }
+    },
+    "recommended_primary_comparator_pool": "built_overture_strict",
+    "promote_strict_triggered": true
+  },
+  "inference_suite": {
+    "primary_pool": "built_overture_strict",
+    "primary_summer_2025_26": {
+      "n_sites": 19,
+      "n_draws": 10000,
+      "observed_mean_rank": 65.7809,
+      "observed_median_diff_pp": 2.545,
+      "null_95ci": [
+        36.2879,
+        63.1994
+      ],
+      "p_two_sided": 0.0221,
+      "outside_95_null": true,
+      "operator_equal_weight_rank": 78.06,
+      "operator_null_95ci": [
+        32.568,
+        67.734
+      ],
+      "operator_p_two_sided": 0.0008
+    },
+    "tier1_s1_seasons": {
+      "spring_2025": {
+        "n_sites": 19,
+        "n_draws": 10000,
+        "observed_mean_rank": 64.0728,
+        "observed_median_diff_pp": 3.853,
+        "null_95ci": [
+          36.8118,
+          63.6545
+        ],
+        "p_two_sided": 0.0384,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 75.402,
+        "operator_null_95ci": [
+          32.456,
+          67.756
+        ],
+        "operator_p_two_sided": 0.0029
+      },
+      "summer_2024_25": {
+        "n_sites": 19,
+        "n_draws": 10000,
+        "observed_mean_rank": 66.02,
+        "observed_median_diff_pp": 2.647,
+        "null_95ci": [
+          36.6635,
+          63.2089
+        ],
+        "p_two_sided": 0.0175,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 77.237,
+        "operator_null_95ci": [
+          32.229,
+          67.686
+        ],
+        "operator_p_two_sided": 0.0012
+      }
+    },
+    "tier1_s2_leave_one_operator_out": {
+      "AWS": {
+        "n_sites": 18,
+        "n_draws": 2000,
+        "observed_mean_rank": 64.3072,
+        "observed_median_diff_pp": 2.425,
+        "null_95ci": [
+          36.774,
+          63.5929
+        ],
+        "p_two_sided": 0.0335,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 76.024,
+        "operator_null_95ci": [
+          31.095,
+          68.573
+        ],
+        "operator_p_two_sided": 0.0025
+      },
+      "AirTrunk": {
+        "n_sites": 18,
+        "n_draws": 2000,
+        "observed_mean_rank": 64.8675,
+        "observed_median_diff_pp": 2.425,
+        "null_95ci": [
+          36.2369,
+          63.593
+        ],
+        "p_two_sided": 0.0375,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 77.465,
+        "operator_null_95ci": [
+          31.581,
+          67.842
+        ],
+        "operator_p_two_sided": 0.0015
+      },
+      "CDC": {
+        "n_sites": 18,
+        "n_draws": 2000,
+        "observed_mean_rank": 64.688,
+        "observed_median_diff_pp": 2.425,
+        "null_95ci": [
+          36.5108,
+          62.964
+        ],
+        "p_two_sided": 0.033,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 77.003,
+        "operator_null_95ci": [
+          30.969,
+          68.346
+        ],
+        "operator_p_two_sided": 0.002
+      },
+      "Dataspace": {
+        "n_sites": 17,
+        "n_draws": 2000,
+        "observed_mean_rank": 62.3992,
+        "observed_median_diff_pp": 2.305,
+        "null_95ci": [
+          36.1083,
+          64.4135
+        ],
+        "p_two_sided": 0.091,
+        "outside_95_null": false,
+        "operator_equal_weight_rank": 75.707,
+        "operator_null_95ci": [
+          31.071,
+          69.966
+        ],
+        "operator_p_two_sided": 0.009
+      },
+      "Digital Realty": {
+        "n_sites": 14,
+        "n_draws": 2000,
+        "observed_mean_rank": 67.8917,
+        "observed_median_diff_pp": 3.988,
+        "null_95ci": [
+          34.474,
+          65.3547
+        ],
+        "p_two_sided": 0.019,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 80.658,
+        "operator_null_95ci": [
+          30.18,
+          68.871
+        ],
+        "operator_p_two_sided": 0.0005
+      },
+      "Equinix": {
+        "n_sites": 12,
+        "n_draws": 2000,
+        "observed_mean_rank": 75.8273,
+        "observed_median_diff_pp": 5.347,
+        "null_95ci": [
+          33.7223,
+          66.6229
+        ],
+        "p_two_sided": 0.0015,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 82.274,
+        "operator_null_95ci": [
+          30.326,
+          69.021
+        ],
+        "operator_p_two_sided": 0.001
+      },
+      "Telstra": {
+        "n_sites": 18,
+        "n_draws": 2000,
+        "observed_mean_rank": 66.0166,
+        "observed_median_diff_pp": 3.653,
+        "null_95ci": [
+          35.9389,
+          63.113
+        ],
+        "p_two_sided": 0.02,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 80.42,
+        "operator_null_95ci": [
+          31.263,
+          67.891
+        ],
+        "operator_p_two_sided": 0.0005
+      },
+      "Vocus": {
+        "n_sites": 18,
+        "n_draws": 2000,
+        "observed_mean_rank": 63.8799,
+        "observed_median_diff_pp": 2.425,
+        "null_95ci": [
+          35.7972,
+          64.2492
+        ],
+        "p_two_sided": 0.058,
+        "outside_95_null": false,
+        "operator_equal_weight_rank": 74.925,
+        "operator_null_95ci": [
+          31.174,
+          67.749
+        ],
+        "operator_p_two_sided": 0.0035
+      }
+    },
+    "tier1_s2_leave_one_state_out": {
+      "ACT": {
+        "n_sites": 17,
+        "n_draws": 2000,
+        "observed_mean_rank": 65.2578,
+        "observed_median_diff_pp": 2.545,
+        "null_95ci": [
+          35.6704,
+          63.7536
+        ],
+        "p_two_sided": 0.0325,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 76.85,
+        "operator_null_95ci": [
+          31.43,
+          68.188
+        ],
+        "operator_p_two_sided": 0.001
+      },
+      "NSW": {
+        "n_sites": 10,
+        "n_draws": 2000,
+        "observed_mean_rank": 76.3628,
+        "observed_median_diff_pp": 3.904,
+        "null_95ci": [
+          31.0572,
+          68.7968
+        ],
+        "p_two_sided": 0.004,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 81.625,
+        "operator_null_95ci": [
+          29.943,
+          70.036
+        ],
+        "operator_p_two_sided": 0.003
+      },
+      "VIC": {
+        "n_sites": 11,
+        "n_draws": 2000,
+        "observed_mean_rank": 56.9695,
+        "observed_median_diff_pp": 1.209,
+        "null_95ci": [
+          32.5752,
+          67.5331
+        ],
+        "p_two_sided": 0.419,
+        "outside_95_null": false,
+        "operator_equal_weight_rank": 70.292,
+        "operator_null_95ci": [
+          28.671,
+          72.141
+        ],
+        "operator_p_two_sided": 0.072
+      }
+    },
+    "tier1_s3_alternate_built_pool": {
+      "n_sites": 19,
+      "n_draws": 10000,
+      "observed_mean_rank": 64.5095,
+      "observed_median_diff_pp": 2.516,
+      "null_95ci": [
+        36.8154,
+        63.3802
+      ],
+      "p_two_sided": 0.0316,
+      "outside_95_null": true,
+      "operator_equal_weight_rank": 76.922,
+      "operator_null_95ci": [
+        32.404,
+        67.362
+      ],
+      "operator_p_two_sided": 0.001
+    },
+    "tier2_d4_spring_minus_summer_zscore": {
+      "AWS MEL22": -0.206,
+      "AirTrunk SYD1": 0.843,
+      "CDC Fyshwick": -0.292,
+      "Dataspace Greystanes": 0.581,
+      "Digital Realty MEL10": -0.865,
+      "Digital Realty MEL11": -0.479,
+      "Digital Realty SYD10": -0.237,
+      "Digital Realty SYD11": -0.04,
+      "Digital Realty SYD14": -0.44,
+      "Equinix CA1": -0.062,
+      "Equinix ME1/ME2": 0.631,
+      "Equinix ME4": 0.186,
+      "Equinix SY3": -0.133,
+      "Equinix SY4/SY5": -0.535,
+      "Equinix SY6": 0.084,
+      "Equinix SY7": 0.001,
+      "Fujitsu Noble Park North": 0.783,
+      "Telstra Clayton": 0.091,
+      "Vocus Mitcham": 0.665
+    },
+    "tier1_direction_consistent": true,
+    "claim_governance_tier": "SMALL_OR_STRUCTURALLY_SENSITIVE_DIFFERENCE"
+  }
+}

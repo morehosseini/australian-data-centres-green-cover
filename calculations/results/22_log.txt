@@ -1,0 +1,5 @@
+City of Melbourne IN1-3/C2Z properties >= 1 ha (deduplicated): 65
+Excluded as 3-source registered Data Centres (25 m parcel buffer): 5
+Overlapping ANY of 14 tested VIC comparator pools: 23 -> STRICT zero-leakage validation properties: 37
+Overlapping active (likely+possible) VIC comparator pools: 15 -> Active-pool free validation properties: 45
+Free validation properties if Microsoft Cawley Road also drops out: 48

@@ -1,0 +1,4 @@
+VIC: unique active built comparators=982 (Overture>=10%=821, WSF-only=161) -> sampled 15 Overture>=10% + 15 WSF-only = 30
+NSW: unique active built comparators=557 (Overture>=10%=499, WSF-only=58) -> sampled 15 Overture>=10% + 15 WSF-only = 30
+ACT: unique active built comparators=90 (Overture>=10%=81, WSF-only=9) -> sampled 21 Overture>=10% + 9 WSF-only = 30
+Total stratified audit rows written: 90

@@ -1,0 +1,139 @@
+{
+  "script": "run_paper1_analysis.py",
+  "version": "3.1.1-sasbe",
+  "mode": "dry_run_locked",
+  "vegetation_pixels_read": 0,
+  "pre_registration_lock": "ENFORCED \u2014 requires --confirm-osf-registered <OSF_DOI_OR_URL> to execute Gate 4 or Gate 5.",
+  "inventory": {
+    "total_disposition_rows": 61,
+    "likely_sites": 15,
+    "possible_sites": 7,
+    "likely_site_names": [
+      "Digital Realty MEL10",
+      "Digital Realty MEL11",
+      "Equinix ME1/ME2",
+      "Equinix ME4",
+      "Dataspace (formerly Fujitsu) Noble Park North",
+      "Telstra Clayton",
+      "Vocus Mitcham",
+      "AirTrunk SYD1",
+      "Digital Realty SYD10",
+      "Digital Realty SYD11",
+      "Equinix SY7",
+      "Dataspace Greystanes",
+      "Digital Realty SYD14",
+      "CDC Fyshwick",
+      "Equinix CA1"
+    ],
+    "possible_site_names": [
+      "AirTrunk MEL1",
+      "AWS MEL22",
+      "Microsoft Cawley Road",
+      "Equinix SY4/SY5",
+      "Equinix SY6",
+      "Equinix SY9x",
+      "Equinix SY3"
+    ],
+    "melb_check1_strict_parcels": 37,
+    "syd_check2_clean_blocks": 337,
+    "audit_90_rows_total": 90,
+    "audit_90_rows_coded": 0,
+    "disposition_sha256": "1f24032fdf126e585687fad78c5d6d5c699e97581ff559f80401f82a83cc6e30",
+    "audit_90_sha256": "a119a5e916c62dd48daed20ba3281de4c7e52f40f085c12d388a4f5c721bea6a"
+  },
+  "compulsory_seasons": [
+    {
+      "key": "summer_2025_26",
+      "label": "Summer 2025-26 (Primary)",
+      "start": "2025-12-01",
+      "end": "2026-02-28",
+      "min_valid_dates": "5"
+    },
+    {
+      "key": "spring_2025",
+      "label": "Spring 2025 (Phenology Check)",
+      "start": "2025-09-01",
+      "end": "2025-11-30",
+      "min_valid_dates": "3"
+    },
+    {
+      "key": "summer_2024_25",
+      "label": "Summer 2024-25 (Prior-Year Check)",
+      "start": "2024-12-01",
+      "end": "2025-02-28",
+      "min_valid_dates": "5"
+    }
+  ],
+  "mask_parameters": {
+    "collection": "sentinel-2-c1-l2a",
+    "stac_endpoint": "https://earth-search.aws.element84.com/v1",
+    "cloud_scene_max_pct": 30.0,
+    "scl_dilated_classes": [
+      3,
+      8,
+      9,
+      10,
+      11
+    ],
+    "cloud_dilation_pixels": 2,
+    "cloud_dilation_metres": 20,
+    "bright_roof_override": {
+      "scl_classes": [
+        8,
+        9
+      ],
+      "min_persistence_freq": 0.5,
+      "min_b02": 0.22,
+      "min_b11_to_b02_ratio": 0.85
+    },
+    "water_mask": {
+      "scl_water_class": 6,
+      "ndwi_threshold": 0.1
+    },
+    "bad_sensor_scl_classes": [
+      0,
+      1
+    ],
+    "parcel_min_clear_fraction": 0.9,
+    "rank_on_unclamped_fv": true,
+    "clamp_pp_summaries_to": [
+      0.0,
+      100.0
+    ]
+  },
+  "validation_gates": {
+    "check1": {
+      "cir_olofsson_min_kappa": 0.85,
+      "cir_olofsson_min_overall_acc": 0.9,
+      "fold_b_max_abs_bias_pp": 3.0,
+      "fold_b_max_rmse_pp": 5.0,
+      "l2a_vs_c1_max_mae_pp": 1.5,
+      "l2a_vs_c1_max_rmse_pp": 2.5,
+      "l2a_vs_c1_bland_altman_95_loa_pp": [
+        -4.0,
+        4.0
+      ]
+    },
+    "check2": {
+      "sample_blocks": 60,
+      "seed": 20270226,
+      "two_summer_window": "2021-10-01..2022-02-28 + 2022-10-01..2023-02-28",
+      "min_spearman_rs": 0.8
+    },
+    "check3": {
+      "sample_blocks": 20,
+      "seed": 20270227,
+      "min_spearman_rs": 0.8,
+      "max_rmse_pp": 5.0
+    }
+  },
+  "inference": {
+    "primary_test": "analysis_inference.paper1_bipartite_rank_test",
+    "n_draws": 10000,
+    "seed": 20270212,
+    "co_reported_cluster_test": "equal_weight_operator_averaged_rank_permutation",
+    "seasonal_amplitude": "analysis_inference.seasonal_amplitude_zscore",
+    "claim_governance": "Protocol v3.0 Section 7.3"
+  },
+  "audit_90_status": "PENDING_DUAL_AUTHOR_CODING"
+}

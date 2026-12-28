@@ -1,0 +1,7 @@
+NSW DC exclusion footprints loaded: 58 (includes all 24 curated NSW sites + Barns NSW DCs)
+Industrial meshblocks read: 6119 | Eligible (>5.2 km from all NSW DCs, 1-15 ha, compact>=0.35, IN1/IN2/IN3/E4/E5): 337
+Land-use breakdown (all): [('Road', 3334), ('Industrial', 1215), ('Commercial', 433), ('Recreational', 282), ('Residential', 270), ('Other', 226)]
+Zone breakdown (eligible): [('IN1', 209), ('IN2', 107), ('IN3', 21)]
+District SA3 breakdown (top 15): [('Bankstown', 56), ('Liverpool', 52), ('Penrith', 33), ('Warringah', 32), ('Campbelltown (NSW)', 27), ('Cronulla - Miranda - Caringbah', 19), ('Blacktown - North', 16), ('Hurstville', 15), ('Sutherland - Menai - Heathcote', 12), ('Hornsby', 11), ('Pittwater', 10), ('St Marys', 10), ('Canterbury', 9), ('Richmond - Windsor', 5), ('Rouse Hill - McGraths Hill', 4)]
+Median size (ha): 3.18
+Minimum distance to any NSW DC (km): 5.22

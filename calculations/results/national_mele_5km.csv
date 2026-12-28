@@ -1,0 +1,4 @@
+site,radius_km,area_ha,building_cover_open_data,wsf_built_up_share,street_edge_m,export_megapixels,export_tiles_50mp,land_first_built_on,after_jan_2025_pct,from_jan_2025_pct,same_zone_and_size,open_data_neighbours,open_data_neighbours_strict_overture,kept_only_by_wsf,open_data_similar_age,nearmap_candidates,nearmap_candidates_strict_overture,nearmap_similar_age
+Telstra Clayton,5.0,3.19,0.5,0.84,150,15.6,1,1985,0.0,0.0,77,74,65,9,69,42,36,40
+Fujitsu Noble Park North,5.0,1.84,0.31,0.7,30,7.4,1,1987,0.0,0.0,41,38,37,1,36,24,23,23
+Vocus Mitcham,5.0,1.47,0.23,0.48,30,5.6,1,1985,0.0,0.0,10,10,10,0,10,4,4,4

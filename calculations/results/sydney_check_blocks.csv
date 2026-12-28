@@ -1,0 +1,338 @@
+block,land_use,zone,district,area_ha,compactness,km_to_nearest_nsw_dc
+230,Industrial,IN2,Hurstville,4.26,0.67,9.02
+501,Industrial,IN2,Rouse Hill - McGraths Hill,2.17,0.752,10.66
+1241,Industrial,IN1,Eastern Suburbs - South,1.07,0.596,5.35
+1452,Industrial,IN1,Sutherland - Menai - Heathcote,4.87,0.558,12.63
+1522,Industrial,IN1,Blacktown - North,2.45,0.746,6.69
+1575,Industrial,IN2,Kogarah - Rockdale,1.28,0.72,6.23
+1847,Industrial,IN1,Bankstown,4.07,0.556,10.6
+2158,Industrial,IN1,Cronulla - Miranda - Caringbah,2.3,0.6,10.93
+2345,Industrial,IN3,Liverpool,11.57,0.578,7.26
+2348,Industrial,IN2,Hurstville,1.3,0.395,9.24
+2785,Industrial,IN2,Bankstown,4.86,0.785,8.21
+2889,Industrial,IN2,Liverpool,1.61,0.709,10.04
+2906,Industrial,IN2,Liverpool,3.8,0.576,10.01
+3211,Industrial,IN2,Penrith,1.16,0.729,11.68
+3230,Industrial,IN1,Warringah,1.22,0.381,12.65
+3288,Industrial,IN3,Liverpool,3.39,0.751,10.16
+3532,Industrial,IN1,Penrith,1.25,0.775,10.47
+3735,Industrial,IN2,Bankstown,3.0,0.758,10.48
+4041,Industrial,IN2,Hurstville,1.43,0.668,9.08
+4364,Industrial,IN1,Warringah,1.86,0.708,10.12
+4783,Industrial,IN3,Liverpool,11.99,0.786,10.23
+4860,Industrial,IN1,Warringah,2.73,0.412,10.34
+4925,Industrial,IN1,Liverpool,2.36,0.699,9.24
+4976,Industrial,IN1,Warringah,1.11,0.74,10.29
+5079,Industrial,IN1,Penrith,1.52,0.643,12.92
+5496,Industrial,IN3,Liverpool,2.84,0.751,10.92
+5653,Industrial,IN3,Liverpool,8.74,0.742,7.26
+5677,Industrial,IN3,Liverpool,1.27,0.656,10.82
+6455,Industrial,IN1,Bankstown,3.53,0.406,7.04
+6645,Industrial,IN2,Hurstville,1.21,0.785,9.55
+7441,Industrial,IN2,Pittwater,4.59,0.381,19.45
+7530,Industrial,IN3,Liverpool,4.23,0.704,10.37
+7682,Industrial,IN1,Bankstown,1.53,0.627,10.31
+7846,Industrial,IN2,Hurstville,5.08,0.455,9.13
+8030,Industrial,IN2,Merrylands - Guildford,7.75,0.649,5.38
+8292,Industrial,IN1,Penrith,11.73,0.365,13.87
+8368,Industrial,IN1,Warringah,1.13,0.598,9.71
+8476,Industrial,IN1,Canada Bay,1.97,0.492,6.78
+9111,Industrial,IN1,Campbelltown (NSW),11.49,0.723,9.51
+9310,Industrial,IN1,Penrith,5.33,0.665,12.71
+9947,Industrial,IN1,Warringah,1.54,0.382,9.6
+10451,Industrial,IN2,Bringelly - Green Valley,6.06,0.752,10.28
+10637,Industrial,IN1,Hornsby,7.59,0.358,7.08
+12026,Industrial,IN1,Campbelltown (NSW),4.02,0.607,6.92
+12063,Industrial,IN1,Bankstown,1.08,0.698,10.67
+12067,Industrial,IN1,Penrith,3.76,0.616,11.75
+12383,Industrial,IN1,Auburn,11.07,0.595,5.22
+13367,Industrial,IN1,Warringah,1.72,0.542,12.94
+14064,Industrial,IN1,Sutherland - Menai - Heathcote,1.62,0.744,12.59
+14140,Industrial,IN1,Bankstown,1.54,0.624,10.38
+14691,Industrial,IN2,Hurstville,3.04,0.469,9.6
+14977,Industrial,IN1,Hornsby,3.83,0.533,15.18
+15612,Industrial,IN1,Warringah,1.53,0.79,9.64
+15742,Industrial,IN1,Bankstown,2.49,0.753,9.77
+16420,Industrial,IN1,Liverpool,1.59,0.371,8.94
+16435,Industrial,IN1,Bankstown,2.65,0.538,10.59
+16556,Industrial,IN2,Cronulla - Miranda - Caringbah,1.79,0.679,11.13
+16944,Industrial,IN1,Blacktown - North,2.42,0.76,6.43
+18822,Industrial,IN1,Campbelltown (NSW),3.68,0.637,6.77
+19624,Industrial,IN1,Bankstown,3.53,0.413,7.04
+19630,Industrial,IN2,Liverpool,9.02,0.599,8.82
+20067,Industrial,IN2,Hurstville,1.3,0.438,9.47
+20363,Industrial,IN1,Warringah,1.21,0.607,9.08
+20422,Industrial,IN1,Rouse Hill - McGraths Hill,7.3,0.378,10.74
+20431,Industrial,IN1,Sutherland - Menai - Heathcote,4.83,0.775,12.81
+20661,Industrial,IN1,Sutherland - Menai - Heathcote,2.69,0.689,12.69
+20781,Industrial,IN1,St Marys,2.75,0.71,5.74
+20839,Industrial,IN1,Liverpool,2.24,0.689,9.39
+20875,Industrial,IN1,Campbelltown (NSW),2.83,0.452,6.79
+21368,Industrial,IN1,Campbelltown (NSW),10.87,0.37,6.19
+22026,Industrial,IN2,Cronulla - Miranda - Caringbah,3.99,0.551,11.18
+22034,Industrial,IN1,Warringah,2.63,0.63,9.8
+22147,Industrial,IN1,Liverpool,5.26,0.746,9.77
+22698,Industrial,IN2,Campbelltown (NSW),3.14,0.401,6.27
+22826,Industrial,IN3,Liverpool,4.61,0.729,10.31
+22890,Industrial,IN1,Auburn,7.79,0.351,5.22
+23395,Industrial,IN2,Canterbury,8.45,0.736,6.27
+24159,Industrial,IN2,Liverpool,1.62,0.467,10.33
+24332,Industrial,IN1,Warringah,3.81,0.728,12.7
+24498,Industrial,IN1,Bankstown,2.66,0.46,7.9
+24846,Industrial,IN1,Campbelltown (NSW),6.45,0.682,10.24
+25445,Industrial,IN2,Bankstown,4.1,0.784,8.36
+25546,Industrial,IN1,Campbelltown (NSW),3.32,0.68,10.35
+25812,Industrial,IN3,Liverpool,10.34,0.8,10.35
+26739,Industrial,IN1,Bankstown,12.92,0.693,9.82
+26787,Industrial,IN1,St Marys,4.5,0.681,6.24
+27228,Industrial,IN1,Cronulla - Miranda - Caringbah,5.58,0.578,10.51
+27272,Industrial,IN1,Warringah,1.13,0.736,10.18
+27445,Industrial,IN1,Warringah,2.57,0.612,10.08
+27747,Industrial,IN2,Bankstown,2.27,0.832,8.77
+28872,Industrial,IN1,St Marys,2.76,0.765,5.62
+28893,Industrial,IN1,Cronulla - Miranda - Caringbah,5.79,0.751,11.36
+29730,Industrial,IN1,Penrith,2.21,0.657,12.74
+30123,Industrial,IN1,Sutherland - Menai - Heathcote,9.92,0.743,13.01
+30313,Industrial,IN1,Penrith,6.31,0.654,10.4
+30519,Industrial,IN3,Liverpool,2.02,0.507,10.41
+30530,Industrial,IN1,Liverpool,5.18,0.503,9.17
+30598,Industrial,IN1,Penrith,1.46,0.624,13.21
+31783,Industrial,IN2,Hurstville,5.3,0.399,9.18
+31919,Industrial,IN3,Liverpool,9.81,0.7,7.77
+31938,Industrial,IN2,Campbelltown (NSW),1.61,0.686,6.49
+32026,Industrial,IN3,Liverpool,10.5,0.722,7.54
+32206,Industrial,IN2,Cronulla - Miranda - Caringbah,4.29,0.379,10.61
+32328,Industrial,IN1,Warringah,2.02,0.698,9.93
+33160,Industrial,IN2,Penrith,3.81,0.693,11.53
+34560,Industrial,IN2,Bankstown,11.54,0.382,10.35
+34578,Industrial,IN1,Penrith,4.52,0.765,11.45
+35374,Industrial,IN2,Richmond - Windsor,6.06,0.711,11.85
+35467,Industrial,IN1,Penrith,2.93,0.727,13.86
+35579,Industrial,IN1,Blacktown - North,2.51,0.749,6.69
+35778,Industrial,IN1,Auburn,4.17,0.434,5.85
+35979,Industrial,IN2,Liverpool,5.15,0.732,8.0
+36097,Industrial,IN1,Sutherland - Menai - Heathcote,2.03,0.702,12.43
+36374,Industrial,IN1,Warringah,3.55,0.467,9.43
+36741,Industrial,IN2,Liverpool,9.55,0.703,7.75
+36864,Industrial,IN2,Campbelltown (NSW),1.46,0.616,9.31
+36926,Industrial,IN1,Bankstown,7.5,0.684,10.61
+36937,Industrial,IN1,St Marys,7.44,0.496,6.04
+37009,Industrial,IN2,Bankstown,11.88,0.616,10.55
+37023,Industrial,IN1,Warringah,2.3,0.671,10.17
+38444,Industrial,IN1,Cronulla - Miranda - Caringbah,4.84,0.749,11.62
+38570,Industrial,IN1,Bankstown,7.16,0.419,10.13
+38593,Industrial,IN2,Liverpool,2.53,0.425,10.05
+38674,Industrial,IN2,Pittwater,1.6,0.499,19.29
+39033,Industrial,IN2,Richmond - Windsor,6.12,0.702,11.65
+39320,Industrial,IN2,Bankstown,2.12,0.596,10.17
+40090,Industrial,IN1,Parramatta,5.9,0.707,5.35
+40352,Industrial,IN1,Bankstown,5.13,0.623,5.22
+41447,Industrial,IN1,Liverpool,2.41,0.822,9.35
+41616,Industrial,IN2,Pittwater,1.93,0.539,19.6
+41643,Industrial,IN2,Bankstown,7.8,0.624,8.36
+41905,Industrial,IN2,Liverpool,3.31,0.716,9.94
+42130,Industrial,IN2,Hurstville,1.74,0.487,9.64
+42157,Industrial,IN1,Bankstown,4.54,0.78,10.45
+42321,Industrial,IN2,Liverpool,10.77,0.352,8.51
+42385,Industrial,IN2,Bankstown,8.24,0.55,5.7
+42642,Industrial,IN2,Pittwater,2.73,0.612,17.92
+43715,Industrial,IN2,Hurstville,4.39,0.367,9.11
+43831,Industrial,IN2,Pittwater,1.03,0.47,19.38
+45781,Industrial,IN1,Blacktown - North,2.55,0.749,6.43
+46185,Industrial,IN1,Richmond - Windsor,2.26,0.534,11.58
+47501,Industrial,IN1,Botany,1.21,0.697,5.59
+47957,Industrial,IN2,Liverpool,2.03,0.622,7.17
+48119,Industrial,IN3,Liverpool,1.9,0.751,10.17
+48151,Industrial,IN2,Hurstville,3.14,0.609,9.66
+48547,Industrial,IN1,Warringah,4.86,0.675,9.91
+48580,Industrial,IN2,Campbelltown (NSW),1.01,0.693,9.79
+48583,Industrial,IN3,Liverpool,5.16,0.642,10.63
+49487,Industrial,IN3,Liverpool,11.42,0.77,8.01
+49556,Industrial,IN1,Bankstown,2.62,0.54,10.59
+49644,Industrial,IN2,Bankstown,4.19,0.495,7.0
+49847,Industrial,IN1,Hornsby,1.13,0.579,8.98
+50909,Industrial,IN2,Bankstown,2.62,0.49,6.68
+51151,Industrial,IN2,Bankstown,1.43,0.757,10.16
+51407,Industrial,IN2,Pittwater,3.48,0.6,17.93
+51439,Industrial,IN1,Bankstown,11.84,0.485,5.49
+51765,Industrial,IN2,Canterbury,3.73,0.355,7.19
+51949,Industrial,IN1,Bankstown,8.56,0.763,10.6
+52079,Industrial,IN1,Blacktown - North,2.5,0.757,6.77
+53325,Industrial,IN1,Penrith,6.44,0.398,12.5
+55757,Industrial,IN2,Rouse Hill - McGraths Hill,1.58,0.741,10.84
+56496,Industrial,IN1,Bankstown,1.15,0.679,5.83
+57013,Industrial,IN1,Blacktown - North,2.69,0.74,6.32
+57401,Industrial,IN2,Bankstown,8.01,0.708,11.21
+57952,Industrial,IN1,Penrith,6.07,0.7,14.15
+58334,Industrial,IN2,Richmond - Windsor,1.21,0.572,12.18
+58771,Industrial,IN2,Campbelltown (NSW),11.38,0.394,5.89
+59329,Industrial,IN2,Liverpool,2.12,0.482,10.1
+60585,Industrial,IN2,Bankstown,3.69,0.385,11.28
+60965,Industrial,IN1,Bankstown,1.07,0.796,10.72
+63327,Industrial,IN2,Bankstown,1.52,0.447,10.39
+67723,Industrial,IN1,Botany,8.88,0.534,5.38
+68351,Industrial,IN1,Campbelltown (NSW),9.95,0.782,7.26
+68416,Industrial,IN1,Warringah,2.48,0.524,12.75
+69208,Industrial,IN1,Penrith,1.74,0.783,12.53
+69737,Industrial,IN2,Liverpool,3.68,0.549,7.13
+69782,Industrial,IN2,Liverpool,3.42,0.664,10.09
+70852,Industrial,IN1,Canada Bay,1.76,0.568,6.75
+71051,Industrial,IN1,Cronulla - Miranda - Caringbah,8.04,0.614,10.86
+71088,Industrial,IN2,Liverpool,4.99,0.738,8.3
+71142,Industrial,IN1,Cronulla - Miranda - Caringbah,2.52,0.683,10.27
+72061,Industrial,IN1,Bankstown,6.45,0.534,9.78
+72096,Industrial,IN1,Sutherland - Menai - Heathcote,4.03,0.492,12.34
+72318,Industrial,IN2,Cronulla - Miranda - Caringbah,2.56,0.439,9.37
+72354,Industrial,IN1,Blacktown - North,2.46,0.705,6.6
+73032,Industrial,IN2,Hurstville,1.5,0.523,7.36
+73307,Industrial,IN1,Bankstown,5.56,0.71,5.49
+74229,Industrial,IN2,Sutherland - Menai - Heathcote,2.14,0.62,22.23
+74235,Industrial,IN1,Cronulla - Miranda - Caringbah,4.11,0.576,10.34
+74494,Industrial,IN1,Cronulla - Miranda - Caringbah,2.44,0.604,10.58
+74703,Industrial,IN1,Liverpool,9.33,0.465,8.92
+75294,Industrial,IN1,Penrith,2.15,0.701,12.43
+75726,Industrial,IN1,Liverpool,2.25,0.681,7.96
+76522,Industrial,IN2,Pittwater,1.34,0.742,19.45
+76569,Industrial,IN2,Warringah,1.71,0.705,9.39
+78462,Industrial,IN1,Blacktown - North,2.5,0.768,6.86
+78548,Industrial,IN3,Liverpool,9.41,0.59,10.24
+78618,Industrial,IN1,Liverpool,6.3,0.508,9.38
+82368,Industrial,IN2,Penrith,5.26,0.548,8.45
+82484,Industrial,IN2,Canterbury,4.6,0.405,8.12
+82560,Industrial,IN1,Campbelltown (NSW),2.83,0.741,9.09
+82875,Industrial,IN1,Campbelltown (NSW),3.89,0.659,8.78
+84482,Industrial,IN2,Liverpool,3.18,0.764,7.76
+85608,Industrial,IN1,Cronulla - Miranda - Caringbah,5.83,0.584,11.08
+86587,Industrial,IN2,Kogarah - Rockdale,1.83,0.799,6.33
+86636,Industrial,IN1,Campbelltown (NSW),4.62,0.804,8.64
+86985,Industrial,IN1,Campbelltown (NSW),2.11,0.685,6.98
+87026,Industrial,IN1,Warringah,2.31,0.655,12.78
+88007,Industrial,IN2,Penrith,7.66,0.651,11.17
+88146,Industrial,IN1,Canada Bay,3.17,0.781,6.89
+89245,Industrial,IN1,Campbelltown (NSW),1.46,0.645,9.28
+89517,Industrial,IN2,Hurstville,2.4,0.615,9.4
+89596,Industrial,IN1,St Marys,8.93,0.78,6.33
+90205,Industrial,IN1,Cronulla - Miranda - Caringbah,1.63,0.605,10.0
+90264,Industrial,IN2,Liverpool,1.12,0.692,7.26
+90551,Industrial,IN1,Penrith,6.94,0.727,11.77
+91214,Industrial,IN1,Campbelltown (NSW),13.44,0.524,5.69
+91710,Industrial,IN1,Cronulla - Miranda - Caringbah,2.42,0.709,10.6
+92326,Industrial,IN1,Campbelltown (NSW),7.53,0.576,9.71
+92428,Industrial,IN2,Canterbury,4.39,0.684,8.0
+92501,Industrial,IN1,Penrith,3.02,0.711,12.82
+92940,Industrial,IN1,Penrith,2.1,0.689,9.65
+93822,Industrial,IN1,Penrith,4.47,0.69,9.44
+93973,Industrial,IN2,Bankstown,2.39,0.394,11.29
+93999,Industrial,IN1,Strathfield - Burwood - Ashfield,5.21,0.782,6.98
+94050,Industrial,IN2,Bankstown,6.23,0.522,10.45
+96234,Industrial,IN1,Penrith,5.23,0.671,9.55
+96295,Industrial,IN1,Blacktown - North,5.2,0.543,6.88
+96867,Industrial,IN1,Bankstown,9.83,0.71,9.98
+98000,Industrial,IN2,Liverpool,2.13,0.535,10.31
+98112,Industrial,IN1,Liverpool,4.84,0.684,7.67
+98173,Industrial,IN1,Penrith,4.01,0.789,11.95
+99229,Industrial,IN1,Bankstown,14.28,0.645,10.19
+99281,Industrial,IN1,Campbelltown (NSW),3.03,0.627,6.64
+101366,Industrial,IN1,Hornsby,3.96,0.681,8.99
+102281,Industrial,IN1,Cronulla - Miranda - Caringbah,2.79,0.547,10.39
+102395,Industrial,IN2,Canterbury,3.37,0.552,10.68
+102468,Industrial,IN1,Bankstown,3.37,0.389,11.46
+103361,Industrial,IN1,St Marys,9.64,0.457,6.15
+103447,Industrial,IN1,Bankstown,11.59,0.674,10.4
+103517,Industrial,IN1,Blacktown - North,2.66,0.724,6.51
+104349,Industrial,IN1,Rouse Hill - McGraths Hill,2.1,0.771,11.02
+104730,Industrial,IN1,Penrith,6.26,0.766,14.45
+104990,Industrial,IN1,Penrith,8.39,0.817,11.93
+105336,Industrial,IN2,Bankstown,1.23,0.619,10.71
+105385,Industrial,IN2,Bankstown,2.82,0.4,11.0
+106721,Industrial,IN1,Warringah,6.76,0.779,10.28
+106767,Industrial,IN1,Bankstown,13.73,0.416,9.57
+106790,Industrial,IN1,St Marys,6.61,0.376,6.73
+106930,Industrial,IN1,Penrith,2.29,0.577,10.68
+106936,Industrial,IN2,Hurstville,4.1,0.367,9.3
+107234,Industrial,IN1,St Marys,8.72,0.762,6.55
+108892,Industrial,IN3,Liverpool,1.64,0.534,10.4
+108949,Industrial,IN2,Liverpool,3.36,0.763,7.54
+108994,Industrial,IN2,Bankstown,11.31,0.404,11.08
+109190,Industrial,IN1,Penrith,3.96,0.746,14.32
+109349,Industrial,IN1,Sutherland - Menai - Heathcote,5.26,0.728,12.16
+109356,Industrial,IN3,Liverpool,6.22,0.773,8.32
+109476,Industrial,IN1,Warringah,1.92,0.582,9.55
+110660,Industrial,IN1,Blacktown - North,2.45,0.753,6.51
+111525,Industrial,IN1,Warringah,1.07,0.727,10.11
+111587,Industrial,IN1,Strathfield - Burwood - Ashfield,6.18,0.482,6.71
+111770,Industrial,IN1,Hornsby,8.38,0.451,15.47
+112390,Industrial,IN1,Warringah,6.23,0.686,12.94
+112529,Industrial,IN1,Penrith,11.97,0.494,11.43
+113265,Industrial,IN1,Campbelltown (NSW),3.73,0.728,8.94
+115214,Industrial,IN1,Botany,1.89,0.461,5.4
+116504,Industrial,IN2,Pittwater,2.89,0.692,18.04
+118991,Industrial,IN1,Campbelltown (NSW),4.44,0.591,7.03
+122570,Industrial,IN1,Hornsby,1.49,0.627,15.03
+124382,Industrial,IN1,Cronulla - Miranda - Caringbah,7.54,0.578,9.97
+124429,Industrial,IN2,Canterbury,1.13,0.76,7.98
+124486,Industrial,IN2,Bankstown,1.41,0.546,10.1
+125128,Industrial,IN1,Strathfield - Burwood - Ashfield,6.48,0.524,6.73
+125699,Industrial,IN1,Blacktown - North,5.2,0.543,6.78
+132064,Industrial,IN1,Sutherland - Menai - Heathcote,4.73,0.663,12.81
+133345,Industrial,IN1,Blacktown - North,2.45,0.763,6.6
+133498,Industrial,IN1,Warringah,1.83,0.736,9.77
+134340,Industrial,IN1,Bankstown,13.33,0.499,11.0
+135956,Industrial,IN2,Canterbury,8.26,0.64,10.75
+137366,Industrial,IN1,Hornsby,1.85,0.582,15.3
+137884,Industrial,IN1,Warringah,1.14,0.781,10.59
+139219,Industrial,IN2,Hurstville,3.88,0.361,9.07
+139554,Industrial,IN2,Bankstown,2.95,0.638,10.69
+146126,Industrial,IN2,Auburn,2.27,0.481,6.06
+146181,Industrial,IN2,Bankstown,1.0,0.793,6.57
+146257,Industrial,IN1,St Marys,12.11,0.403,6.48
+147365,Industrial,IN2,Campbelltown (NSW),1.81,0.717,6.14
+147462,Industrial,IN3,Liverpool,1.47,0.739,7.42
+147497,Industrial,IN2,Liverpool,2.82,0.562,7.12
+147533,Industrial,IN1,Warringah,1.56,0.642,9.32
+147968,Industrial,IN1,Warringah,2.83,0.677,8.81
+162162,Industrial,IN1,Hornsby,14.63,0.479,9.28
+164235,Industrial,IN1,Blue Mountains,2.84,0.38,22.91
+165897,Industrial,IN1,Hornsby,3.95,0.426,9.29
+175687,Industrial,IN1,Parramatta,5.53,0.645,5.3
+177388,Industrial,IN1,Warringah,6.69,0.72,9.18
+184579,Industrial,IN1,Parramatta,1.2,0.706,5.35
+189502,Industrial,IN1,Hornsby,1.33,0.409,15.09
+191401,Industrial,IN1,Hornsby,1.34,0.53,15.37
+196100,Industrial,IN1,Strathfield - Burwood - Ashfield,3.34,0.354,5.86
+196579,Industrial,IN3,Liverpool,4.91,0.653,10.91
+196594,Industrial,IN1,Sutherland - Menai - Heathcote,4.78,0.644,12.88
+198861,Industrial,IN1,Blacktown - North,2.71,0.723,6.6
+199050,Industrial,IN2,Canterbury,4.04,0.548,6.06
+200389,Industrial,IN2,Merrylands - Guildford,2.08,0.603,6.23
+200636,Industrial,IN1,Richmond - Windsor,5.79,0.793,10.79
+200644,Industrial,IN1,Warringah,1.05,0.73,10.22
+200757,Industrial,IN2,Bankstown,2.42,0.656,10.26
+201838,Industrial,IN1,Campbelltown (NSW),1.97,0.604,6.32
+201925,Industrial,IN2,Liverpool,8.02,0.747,9.85
+202000,Industrial,IN1,St Marys,8.28,0.749,6.34
+202184,Industrial,IN1,Cronulla - Miranda - Caringbah,2.12,0.528,10.2
+202371,Industrial,IN1,Penrith,2.73,0.357,10.6
+202479,Industrial,IN1,Liverpool,3.18,0.611,9.54
+205347,Industrial,IN1,Campbelltown (NSW),2.35,0.818,6.82
+205410,Industrial,IN2,Bankstown,1.93,0.367,10.79
+205471,Industrial,IN1,Canada Bay,2.62,0.585,6.55
+206198,Industrial,IN1,Penrith,4.7,0.376,11.43
+206685,Industrial,IN3,Liverpool,1.73,0.354,7.22
+206815,Industrial,IN2,Pittwater,1.5,0.678,19.71
+208091,Industrial,IN1,Penrith,2.91,0.724,13.0
+208223,Industrial,IN1,Bankstown,2.18,0.556,6.75
+208389,Industrial,IN1,Canterbury,2.15,0.707,8.96
+208613,Industrial,IN2,Bankstown,3.14,0.741,8.58
+208833,Industrial,IN1,Blacktown - North,2.55,0.745,6.71
+208905,Industrial,IN1,Sutherland - Menai - Heathcote,1.37,0.634,12.58
+210083,Industrial,IN1,Penrith,1.47,0.628,12.05
+210131,Industrial,IN2,Bankstown,3.32,0.529,6.2
+210209,Industrial,IN1,Campbelltown (NSW),6.44,0.642,9.22
+210323,Industrial,IN1,Cronulla - Miranda - Caringbah,7.56,0.361,10.2
+210644,Industrial,IN1,Warringah,2.32,0.501,10.26
+210646,Industrial,IN1,Bankstown,5.62,0.698,10.93
+210829,Industrial,IN1,Blacktown - North,3.15,0.666,6.19
+212637,Industrial,IN2,Pittwater,2.71,0.635,17.95
+215506,Industrial,IN1,Botany,12.61,0.7,6.41
+218175,Industrial,IN1,Warringah,7.09,0.645,8.91

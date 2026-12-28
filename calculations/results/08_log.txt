@@ -1,0 +1,15 @@
+B001_AirTrunk_MEL1: area=86892m2 | equal_cell_200=2.18pp | roof_sub_200(70pts)=4.46pp | roof_sub_400=2.9pp | ded_roof_200=1.9pp
+B002_NEXTDC_M2: area=38461m2 | equal_cell_200=1.92pp | roof_sub_200(70pts)=3.91pp | roof_sub_400=2.1pp | ded_roof_200=1.78pp
+B003_NEXTDC_M3: area=29004m2 | equal_cell_200=1.95pp | roof_sub_200(70pts)=3.69pp | roof_sub_400=2.58pp | ded_roof_200=1.78pp
+B012_CDC_Brooklyn: area=73637m2 | equal_cell_200=2.12pp | roof_sub_200(70pts)=4.54pp | roof_sub_400=2.71pp | ded_roof_200=2.2pp
+B013_DigitalRealty_MEL10: area=13668m2 | equal_cell_200=1.42pp | roof_sub_200(70pts)=3.41pp | roof_sub_400=2.05pp | ded_roof_200=1.38pp
+B014_DigitalRealty_MEL11: area=16582m2 | equal_cell_200=1.72pp | roof_sub_200(70pts)=3.3pp | roof_sub_400=1.93pp | ded_roof_200=1.38pp
+B015_Equinix_ME1_ME2: area=24941m2 | equal_cell_200=1.77pp | roof_sub_200(70pts)=3.73pp | roof_sub_400=2.49pp | ded_roof_200=1.69pp
+B016_Equinix_ME4: area=24415m2 | equal_cell_200=1.73pp | roof_sub_200(70pts)=3.83pp | roof_sub_400=2.34pp | ded_roof_200=1.61pp
+B018_Dataspace_NoblePark: area=18392m2 | equal_cell_200=1.78pp | roof_sub_200(70pts)=3.64pp | roof_sub_400=2.35pp | ded_roof_200=1.64pp
+B022_STACK_MEL01: area=35338m2 | equal_cell_200=1.95pp | roof_sub_200(70pts)=3.7pp | roof_sub_400=2.27pp | ded_roof_200=1.86pp
+B063_AWS_MEL22: area=39589m2 | equal_cell_200=1.98pp | roof_sub_200(70pts)=3.87pp | roof_sub_400=2.41pp | ded_roof_200=1.82pp
+B077_Vocus_Mitcham: area=14700m2 | equal_cell_200=1.64pp | roof_sub_200(70pts)=3.37pp | roof_sub_400=2.18pp | ded_roof_200=1.5pp
+Clayton_Telstra: area=31856m2 | equal_cell_200=1.75pp | roof_sub_200(70pts)=3.87pp | roof_sub_400=2.23pp | ded_roof_200=1.71pp
+Yarraville_Microsoft: area=22359m2 | equal_cell_200=1.61pp | roof_sub_200(70pts)=3.78pp | roof_sub_400=2.33pp | ded_roof_200=1.57pp
+MEAN SE (percentage points across 14 parcels): {'random_100': 3.67, 'equal_cell_100': 2.88, 'random_200': 2.6, 'equal_cell_200': 1.82, 'random_300': 2.1, 'equal_cell_300': 1.37, 'random_400': 1.83, 'equal_cell_400': 1.16, 'roof_subdenom_se_200': 3.79, 'ground_subdenom_se_200': 2.66, 'roof_subdenom_se_400': 2.35, 'dedicated_roof_200_se': 1.7}

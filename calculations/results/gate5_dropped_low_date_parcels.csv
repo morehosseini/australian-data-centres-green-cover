@@ -1,0 +1,300 @@
+season,site,role,property_id,n_valid_dates,status
+summer_2025_26,AWS MEL22,comparator,2011373,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,208760691,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,208760844,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,209460227,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,210692113,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,212826885,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,215522482,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,216821754,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,216821762,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,220158674,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,220183724,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,220183767,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,220583876,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,220726383,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,220726391,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,420118616,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,420388475,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,420598400,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,420598402,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,420636554,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,420815485,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,421035273,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,421217276,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,421217287,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,421831837,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,421953930,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,422091159,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,423761265,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,424420342,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,424528914,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,424528915,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,425034253,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,425034255,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,425034256,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,425497919,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,425585021,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,425750395,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,426064105,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,426853986,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,427051296,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,427558206,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,427666220,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,428228924,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,428747384,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,428748280,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,429445209,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,429503282,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,429886136,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,429953899,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,430008009,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,430301787,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,430523614,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,430536242,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,430598428,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,430598429,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,430804254,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,430988910,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,431082238,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,431082239,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,431602989,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,431762001,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,431762002,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,431866951,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,432272517,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,432876325,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,433202737,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,433457839,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,433840359,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,434131107,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,439603884,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,453072471,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,454320179,4,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,457889416,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,457957005,3,BELOW_MIN_DATES
+summer_2025_26,AWS MEL22,comparator,458430094,3,BELOW_MIN_DATES
+summer_2025_26,CDC Fyshwick,comparator,FYSH/18/2,2,BELOW_MIN_DATES
+summer_2025_26,CDC Fyshwick,comparator,FYSH/27/42,0,INSUFFICIENT_VALID_DATES
+summer_2025_26,CDC Fyshwick,comparator,FYSH/29/1,0,INSUFFICIENT_VALID_DATES
+summer_2025_26,CDC Fyshwick,comparator,FYSH/29/44,2,BELOW_MIN_DATES
+summer_2025_26,CDC Fyshwick,comparator,FYSH/32/24,2,BELOW_MIN_DATES
+summer_2025_26,CDC Fyshwick,comparator,FYSH/34/43,0,INSUFFICIENT_VALID_DATES
+summer_2025_26,CDC Fyshwick,comparator,FYSH/6/19,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,13646,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,1423459,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,1423462,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,1423473,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,150116843,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,173263676,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,202235435,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,202235576,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,202235667,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,202236872,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,203327496,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,203327523,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,204318900,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,204380732,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,2045622,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,206489871,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,206586309,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,2088177,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,209296103,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,209296111,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,210484647,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,210692113,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,212826513,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,212826885,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,212827485,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,213047593,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,215119624,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,215952603,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,216821754,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,216821762,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,217318886,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,217796133,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,218793368,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,219469991,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,219752551,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,219752571,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,220377361,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,220411103,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,220476043,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,220726391,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,221243236,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,420420509,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,420598400,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,421123643,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,421123644,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,421123645,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,421953914,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,423134458,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,423134460,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,423761265,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,424528910,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,425034257,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,425750395,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,426853986,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,428178400,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,428209759,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,428639874,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,428655643,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,430140194,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,43052,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,431866951,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,432141325,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,433638959,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,433904540,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,433904542,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,434291472,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,453904347,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,454567248,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,454776808,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,456372242,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,457370507,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,457449305,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,52413335,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,52472046,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,52492181,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,52605432,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,52652149,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,52652150,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,52652151,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL10,comparator,61576,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,13646,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,1423459,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,1423462,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,1423473,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,150116843,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,173263676,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,202235435,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,202236872,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,203327496,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,203327523,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,204380732,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,206489871,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,206586309,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,2088177,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,210484647,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,210692113,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,212826513,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,212826885,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,212827485,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,213047593,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,214429764,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,215119624,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,215952603,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,216821754,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,216821762,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,218793368,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,219752551,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,219752571,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,220377361,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,220476043,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,220726391,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,420420509,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,420598400,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,420598402,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,421123643,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,421123644,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,421123645,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,422091159,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,423761265,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,424528910,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,425034257,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,425750395,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,426853986,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,428178400,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,428209759,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,428655643,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,428748280,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,430140194,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,43052,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,431866951,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,453904347,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,454320179,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,454567248,4,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,454776808,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,456372242,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,52413335,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,52472046,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,52492181,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,52605432,3,BELOW_MIN_DATES
+summer_2025_26,Digital Realty MEL11,comparator,61576,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,202235435,4,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,202236872,4,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,208760691,4,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,208760844,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,2088177,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,210692113,4,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,211934353,4,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,212826885,4,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,214429764,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,215119624,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,215522482,4,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,215952603,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,216821754,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,216821762,4,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,219752571,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,220158674,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,220183724,4,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,220583876,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,220726383,4,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,220726391,4,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,420420509,4,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,420598400,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,420598402,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,421035273,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,421831837,4,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,422091159,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,423761265,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,424528914,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,424528915,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,425034256,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,425750395,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,426853986,4,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,428178400,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,428209759,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,428748280,4,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,430140194,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,43052,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,431866951,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,439603884,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,454320179,4,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,454776808,3,BELOW_MIN_DATES
+summer_2025_26,Equinix ME4,comparator,456372242,3,BELOW_MIN_DATES
+spring_2025,AWS MEL22,comparator,2011373,2,BELOW_MIN_DATES
+spring_2025,AWS MEL22,comparator,203362992,2,BELOW_MIN_DATES
+spring_2025,AWS MEL22,comparator,208760844,2,BELOW_MIN_DATES
+spring_2025,AWS MEL22,comparator,219237046,2,BELOW_MIN_DATES
+spring_2025,AWS MEL22,comparator,425034255,2,BELOW_MIN_DATES
+spring_2025,AWS MEL22,comparator,428635889,2,BELOW_MIN_DATES
+spring_2025,AWS MEL22,comparator,432272517,2,BELOW_MIN_DATES
+spring_2025,AWS MEL22,comparator,452573806,2,BELOW_MIN_DATES
+spring_2025,AWS MEL22,comparator,452573808,2,BELOW_MIN_DATES
+spring_2025,AWS MEL22,comparator,454320179,2,BELOW_MIN_DATES
+spring_2025,CDC Fyshwick,comparator,FYSH/27/42,1,BELOW_MIN_DATES
+spring_2025,CDC Fyshwick,comparator,FYSH/29/1,0,INSUFFICIENT_VALID_DATES
+spring_2025,CDC Fyshwick,comparator,FYSH/34/43,0,INSUFFICIENT_VALID_DATES
+spring_2025,Digital Realty MEL10,comparator,209296103,1,BELOW_MIN_DATES
+spring_2025,Digital Realty MEL10,comparator,209296111,0,INSUFFICIENT_VALID_DATES
+spring_2025,Digital Realty MEL10,comparator,221822052,2,BELOW_MIN_DATES
+spring_2025,Digital Realty MEL10,comparator,434291472,2,BELOW_MIN_DATES
+spring_2025,Digital Realty MEL11,comparator,219237046,2,BELOW_MIN_DATES
+spring_2025,Digital Realty MEL11,comparator,221822052,2,BELOW_MIN_DATES
+spring_2025,Digital Realty MEL11,comparator,454320179,2,BELOW_MIN_DATES
+spring_2025,Equinix ME4,comparator,208760844,2,BELOW_MIN_DATES
+spring_2025,Equinix ME4,comparator,211934353,2,BELOW_MIN_DATES
+spring_2025,Equinix ME4,comparator,219237046,2,BELOW_MIN_DATES
+spring_2025,Equinix ME4,comparator,221822052,2,BELOW_MIN_DATES
+spring_2025,Equinix ME4,comparator,454320179,2,BELOW_MIN_DATES
+spring_2025,Telstra Clayton,comparator,406544,0,INSUFFICIENT_VALID_DATES
+spring_2025,Telstra Clayton,comparator,423586162,0,INSUFFICIENT_VALID_DATES
+summer_2024_25,CDC Fyshwick,comparator,FYSH/18/2,2,BELOW_MIN_DATES
+summer_2024_25,CDC Fyshwick,comparator,FYSH/27/42,0,INSUFFICIENT_VALID_DATES
+summer_2024_25,CDC Fyshwick,comparator,FYSH/29/1,0,INSUFFICIENT_VALID_DATES
+summer_2024_25,CDC Fyshwick,comparator,FYSH/29/44,1,BELOW_MIN_DATES
+summer_2024_25,CDC Fyshwick,comparator,FYSH/32/24,1,BELOW_MIN_DATES
+summer_2024_25,CDC Fyshwick,comparator,FYSH/34/43,0,INSUFFICIENT_VALID_DATES
+summer_2024_25,CDC Fyshwick,comparator,FYSH/34/44,3,BELOW_MIN_DATES
+summer_2024_25,CDC Fyshwick,comparator,FYSH/6/19,2,BELOW_MIN_DATES

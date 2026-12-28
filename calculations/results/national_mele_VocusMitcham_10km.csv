@@ -1,0 +1,2 @@
+site,radius_km,area_ha,building_cover_open_data,wsf_built_up_share,street_edge_m,export_megapixels,export_tiles_50mp,land_first_built_on,after_jan_2025_pct,from_jan_2025_pct,same_zone_and_size,open_data_neighbours,open_data_neighbours_strict_overture,kept_only_by_wsf,open_data_similar_age,nearmap_candidates,nearmap_candidates_strict_overture,nearmap_similar_age
+Vocus Mitcham,10.0,1.47,0.23,0.48,30,5.6,1,1985,0.0,0.0,44,44,43,1,42,17,17,17

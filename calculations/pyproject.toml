@@ -1,0 +1,16 @@
+[project]
+name = "australian-dc-urban-greening-protocols-v3"
+version = "3.0.0"
+description = "Reproducible, vegetation-blind geospatial preparation, validation, matching, and precision pipeline for Australian Data Centres Papers 1 (Open Data) and 2 (Nearmap)"
+readme = "README.md"
+requires-python = "==3.12.*"
+license = { text = "CC-BY-4.0 (code/protocols) and ODbL-1.0 (Overture-derived columns)" }
+dependencies = [
+    "numpy==2.5.5",
+    "scipy==1.18.1",
+    "shapely==2.2.0",
+    "pyproj==3.8.0",
+    "requests==2.34.2",
+    "duckdb==2.0.1",
+    "rasterio==1.5.2",
+]

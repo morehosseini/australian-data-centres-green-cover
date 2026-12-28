@@ -1,0 +1,257 @@
+{
+  "check": "Gate 4 Check 1 \u2014 City of Melbourne",
+  "executed_utc": "2026-12-28T05:17:55.865887+00:00",
+  "n_strict_zero_leakage_parcels": 37,
+  "n_fold_a": 18,
+  "n_fold_b": 19,
+  "seed_split": 20190203,
+  "cir_asset": {
+    "filename": "FalseColourComposite_190303.tif",
+    "sha256": "6e18aa996b39c3ef58848f713f0bb316f880a269490037b91d8c79ae4c83ab75",
+    "crs": "EPSG:28355",
+    "native_pixel_size_m": 0.25,
+    "capture_date": "2019-02-02 / 2019-02-03",
+    "source_note": "City of Melbourne Open Data portal prose states '20cm', actual GeoTIFF raster header is 0.25 m (25 cm) in EPSG:28355.",
+    "n_parcels_covered": 37,
+    "median_deep_shadow_pct": 0.0,
+    "max_deep_shadow_pct": 0.001
+  },
+  "s2_valid_dates_summary": {
+    "2019_l2a_min_median_max": [
+      3,
+      13.0,
+      18
+    ],
+    "1920_l2a_min_median_max": [
+      3,
+      10.0,
+      14
+    ],
+    "1920_c1_min_median_max": [
+      10,
+      11.0,
+      12
+    ]
+  },
+  "pure_endmembers": {
+    "ndvi_0_bare_fold_a_median": 0.0376,
+    "ndvi_inf_parks_mean_median": 0.84535,
+    "ndvi_inf_parks_p90_median": 0.88006,
+    "park_patches": [
+      {
+        "name": "Fitzroy_Gardens_canopy",
+        "cir_green_pct": 99.94,
+        "s2_mean_ndvi": 0.884586,
+        "s2_p90_ndvi": 0.90604,
+        "s2_p95_ndvi": 0.90826,
+        "n_valid_dates": 17
+      },
+      {
+        "name": "Flagstaff_Gardens_canopy",
+        "cir_green_pct": 96.8,
+        "s2_mean_ndvi": 0.806112,
+        "s2_p90_ndvi": 0.85407,
+        "s2_p95_ndvi": 0.85903,
+        "n_valid_dates": 19
+      },
+      {
+        "name": "Royal_Park_irrigated_oval",
+        "cir_green_pct": 72.54,
+        "s2_mean_ndvi": 0.498123,
+        "s2_p90_ndvi": 0.63647,
+        "s2_p95_ndvi": 0.66355,
+        "n_valid_dates": 18
+      },
+      {
+        "name": "Carlton_Gardens_lawn_canopy",
+        "cir_green_pct": 0.0,
+        "s2_mean_ndvi": 0.017879,
+        "s2_p90_ndvi": 0.05038,
+        "s2_p95_ndvi": 0.0626,
+        "n_valid_dates": 16
+      }
+    ]
+  },
+  "calibration_fold_a": {
+    "ols_linear": {
+      "ndvi_0": 0.01629,
+      "ndvi_inf": 0.80976
+    },
+    "pixel_clamped_opt": {
+      "ndvi_0": 0.075,
+      "ndvi_inf": 0.6,
+      "fold_a_rmse_pp": 1.386
+    }
+  },
+  "held_out_fold_b_evaluation": {
+    "fold_a_pixel_clamped_opt": {
+      "n": 19,
+      "ndvi_0": 0.075,
+      "ndvi_inf": 0.6,
+      "mean_bias_pp": 0.624,
+      "mae_pp": 1.257,
+      "rmse_pp": 1.765,
+      "max_abs_err_pp": 5.604,
+      "spearman_rs_unclamped": 0.8456,
+      "spearman_p": 5e-06,
+      "pearson_r_clamped": 0.9479,
+      "pass_bias_le_3pp": true,
+      "pass_rmse_le_5pp": true,
+      "pass_rs_ge_080": true
+    },
+    "fold_a_ols_linear": {
+      "n": 19,
+      "ndvi_0": 0.0163,
+      "ndvi_inf": 0.8098,
+      "mean_bias_pp": 1.195,
+      "mae_pp": 1.823,
+      "rmse_pp": 2.298,
+      "max_abs_err_pp": 6.244,
+      "spearman_rs_unclamped": 0.8456,
+      "spearman_p": 5e-06,
+      "pearson_r_clamped": 0.9141,
+      "pass_bias_le_3pp": true,
+      "pass_rmse_le_5pp": true,
+      "pass_rs_ge_080": true
+    },
+    "pure_endmembers_park_mean": {
+      "n": 19,
+      "ndvi_0": 0.0376,
+      "ndvi_inf": 0.8453,
+      "mean_bias_pp": -0.517,
+      "mae_pp": 1.374,
+      "rmse_pp": 1.845,
+      "max_abs_err_pp": 4.683,
+      "spearman_rs_unclamped": 0.8456,
+      "spearman_p": 5e-06,
+      "pearson_r_clamped": 0.9335,
+      "pass_bias_le_3pp": true,
+      "pass_rmse_le_5pp": true,
+      "pass_rs_ge_080": true
+    },
+    "pure_endmembers_park_p90": {
+      "n": 19,
+      "ndvi_0": 0.0376,
+      "ndvi_inf": 0.8801,
+      "mean_bias_pp": -0.822,
+      "mae_pp": 1.5,
+      "rmse_pp": 1.992,
+      "max_abs_err_pp": 5.243,
+      "spearman_rs_unclamped": 0.8456,
+      "spearman_p": 5e-06,
+      "pearson_r_clamped": 0.9335,
+      "pass_bias_le_3pp": true,
+      "pass_rmse_le_5pp": true,
+      "pass_rs_ge_080": true
+    },
+    "cir_threshold_sensitivity": {
+      "cir_green_pct_t08": {
+        "n": 19,
+        "ndvi_0": 0.075,
+        "ndvi_inf": 0.6,
+        "mean_bias_pp": -0.527,
+        "mae_pp": 1.349,
+        "rmse_pp": 2.057,
+        "max_abs_err_pp": 6.523,
+        "spearman_rs_unclamped": 0.886,
+        "spearman_p": 0.0,
+        "pearson_r_clamped": 0.9373,
+        "pass_bias_le_3pp": true,
+        "pass_rmse_le_5pp": true,
+        "pass_rs_ge_080": true
+      },
+      "cir_green_pct_t10": {
+        "n": 19,
+        "ndvi_0": 0.075,
+        "ndvi_inf": 0.6,
+        "mean_bias_pp": 0.093,
+        "mae_pp": 1.211,
+        "rmse_pp": 1.741,
+        "max_abs_err_pp": 4.905,
+        "spearman_rs_unclamped": 0.8807,
+        "spearman_p": 1e-06,
+        "pearson_r_clamped": 0.9442,
+        "pass_bias_le_3pp": true,
+        "pass_rmse_le_5pp": true,
+        "pass_rs_ge_080": true
+      },
+      "cir_green_pct_t12": {
+        "n": 19,
+        "ndvi_0": 0.075,
+        "ndvi_inf": 0.6,
+        "mean_bias_pp": 0.624,
+        "mae_pp": 1.257,
+        "rmse_pp": 1.765,
+        "max_abs_err_pp": 5.604,
+        "spearman_rs_unclamped": 0.8456,
+        "spearman_p": 5e-06,
+        "pearson_r_clamped": 0.9479,
+        "pass_bias_le_3pp": true,
+        "pass_rmse_le_5pp": true,
+        "pass_rs_ge_080": true
+      },
+      "cir_green_pct_t15": {
+        "n": 19,
+        "ndvi_0": 0.075,
+        "ndvi_inf": 0.6,
+        "mean_bias_pp": 1.354,
+        "mae_pp": 1.524,
+        "rmse_pp": 2.208,
+        "max_abs_err_pp": 6.499,
+        "spearman_rs_unclamped": 0.8351,
+        "spearman_p": 9e-06,
+        "pearson_r_clamped": 0.9482,
+        "pass_bias_le_3pp": true,
+        "pass_rmse_le_5pp": true,
+        "pass_rs_ge_080": true
+      },
+      "cir_green_pct_t18": {
+        "n": 19,
+        "ndvi_0": 0.075,
+        "ndvi_inf": 0.6,
+        "mean_bias_pp": 2.002,
+        "mae_pp": 2.084,
+        "rmse_pp": 2.813,
+        "max_abs_err_pp": 7.232,
+        "spearman_rs_unclamped": 0.8298,
+        "spearman_p": 1.1e-05,
+        "pearson_r_clamped": 0.9419,
+        "pass_bias_le_3pp": true,
+        "pass_rmse_le_5pp": true,
+        "pass_rs_ge_080": true
+      }
+    }
+  },
+  "collection_agreement_2019_20_l2a_vs_c1": {
+    "primary_calibrated_endmembers": {
+      "n_properties": 37,
+      "mean_bias_pp": 0.587,
+      "mae_pp": 0.917,
+      "rmse_pp": 1.312,
+      "bland_altman_95_loa": [
+        -1.745,
+        2.919
+      ],
+      "passed": true,
+      "spearman_rs_ndvi": 0.97274
+    },
+    "pure_endmembers": {
+      "n_properties": 37,
+      "mean_bias_pp": 0.371,
+      "mae_pp": 0.656,
+      "rmse_pp": 0.887,
+      "bland_altman_95_loa": [
+        -1.23,
+        1.972
+      ],
+      "passed": true
+    }
+  },
+  "arborcarbon_tree_canopy_2019_crosscheck": {
+    "n_parcels": 37,
+    "s2_2019_ndvi_vs_tree_canopy_spearman_rs": 0.6143,
+    "s2_2019_ndvi_vs_tree_canopy_p": 5.3e-05,
+    "cir_2019_green_vs_tree_canopy_spearman_rs": 0.8049,
+    "cir_2019_green_vs_tree_canopy_p": 0.0
+  }
+}

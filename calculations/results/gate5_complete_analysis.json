@@ -1,0 +1,884 @@
+{
+  "executed_utc": "2026-12-28T07:22:03.042516+00:00",
+  "osf_registration": "https://osf.io/8uw7q/overview",
+  "n_study_sites_primary": 19,
+  "primary_comparator_pool": "built_overture_strict",
+  "official_gate5_run_paper1_analysis": {
+    "primary_pool": "built_overture_strict",
+    "primary_summer_2025_26": {
+      "n_sites": 19,
+      "n_draws": 10000,
+      "observed_mean_rank": 65.7809,
+      "observed_median_diff_pp": 2.545,
+      "null_95ci": [
+        36.2879,
+        63.1994
+      ],
+      "p_two_sided": 0.0221,
+      "outside_95_null": true,
+      "operator_equal_weight_rank": 78.06,
+      "operator_null_95ci": [
+        32.568,
+        67.734
+      ],
+      "operator_p_two_sided": 0.0008
+    },
+    "tier1_s1_seasons": {
+      "spring_2025": {
+        "n_sites": 19,
+        "n_draws": 10000,
+        "observed_mean_rank": 64.0728,
+        "observed_median_diff_pp": 3.853,
+        "null_95ci": [
+          36.8118,
+          63.6545
+        ],
+        "p_two_sided": 0.0384,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 75.402,
+        "operator_null_95ci": [
+          32.456,
+          67.756
+        ],
+        "operator_p_two_sided": 0.0029
+      },
+      "summer_2024_25": {
+        "n_sites": 19,
+        "n_draws": 10000,
+        "observed_mean_rank": 66.02,
+        "observed_median_diff_pp": 2.647,
+        "null_95ci": [
+          36.6635,
+          63.2089
+        ],
+        "p_two_sided": 0.0175,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 77.237,
+        "operator_null_95ci": [
+          32.229,
+          67.686
+        ],
+        "operator_p_two_sided": 0.0012
+      }
+    },
+    "tier1_s2_leave_one_operator_out": {
+      "AWS": {
+        "n_sites": 18,
+        "n_draws": 2000,
+        "observed_mean_rank": 64.3072,
+        "observed_median_diff_pp": 2.425,
+        "null_95ci": [
+          36.774,
+          63.5929
+        ],
+        "p_two_sided": 0.0335,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 76.024,
+        "operator_null_95ci": [
+          31.095,
+          68.573
+        ],
+        "operator_p_two_sided": 0.0025
+      },
+      "AirTrunk": {
+        "n_sites": 18,
+        "n_draws": 2000,
+        "observed_mean_rank": 64.8675,
+        "observed_median_diff_pp": 2.425,
+        "null_95ci": [
+          36.2369,
+          63.593
+        ],
+        "p_two_sided": 0.0375,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 77.465,
+        "operator_null_95ci": [
+          31.581,
+          67.842
+        ],
+        "operator_p_two_sided": 0.0015
+      },
+      "CDC": {
+        "n_sites": 18,
+        "n_draws": 2000,
+        "observed_mean_rank": 64.688,
+        "observed_median_diff_pp": 2.425,
+        "null_95ci": [
+          36.5108,
+          62.964
+        ],
+        "p_two_sided": 0.033,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 77.003,
+        "operator_null_95ci": [
+          30.969,
+          68.346
+        ],
+        "operator_p_two_sided": 0.002
+      },
+      "Dataspace": {
+        "n_sites": 17,
+        "n_draws": 2000,
+        "observed_mean_rank": 62.3992,
+        "observed_median_diff_pp": 2.305,
+        "null_95ci": [
+          36.1083,
+          64.4135
+        ],
+        "p_two_sided": 0.091,
+        "outside_95_null": false,
+        "operator_equal_weight_rank": 75.707,
+        "operator_null_95ci": [
+          31.071,
+          69.966
+        ],
+        "operator_p_two_sided": 0.009
+      },
+      "Digital Realty": {
+        "n_sites": 14,
+        "n_draws": 2000,
+        "observed_mean_rank": 67.8917,
+        "observed_median_diff_pp": 3.988,
+        "null_95ci": [
+          34.474,
+          65.3547
+        ],
+        "p_two_sided": 0.019,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 80.658,
+        "operator_null_95ci": [
+          30.18,
+          68.871
+        ],
+        "operator_p_two_sided": 0.0005
+      },
+      "Equinix": {
+        "n_sites": 12,
+        "n_draws": 2000,
+        "observed_mean_rank": 75.8273,
+        "observed_median_diff_pp": 5.347,
+        "null_95ci": [
+          33.7223,
+          66.6229
+        ],
+        "p_two_sided": 0.0015,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 82.274,
+        "operator_null_95ci": [
+          30.326,
+          69.021
+        ],
+        "operator_p_two_sided": 0.001
+      },
+      "Telstra": {
+        "n_sites": 18,
+        "n_draws": 2000,
+        "observed_mean_rank": 66.0166,
+        "observed_median_diff_pp": 3.653,
+        "null_95ci": [
+          35.9389,
+          63.113
+        ],
+        "p_two_sided": 0.02,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 80.42,
+        "operator_null_95ci": [
+          31.263,
+          67.891
+        ],
+        "operator_p_two_sided": 0.0005
+      },
+      "Vocus": {
+        "n_sites": 18,
+        "n_draws": 2000,
+        "observed_mean_rank": 63.8799,
+        "observed_median_diff_pp": 2.425,
+        "null_95ci": [
+          35.7972,
+          64.2492
+        ],
+        "p_two_sided": 0.058,
+        "outside_95_null": false,
+        "operator_equal_weight_rank": 74.925,
+        "operator_null_95ci": [
+          31.174,
+          67.749
+        ],
+        "operator_p_two_sided": 0.0035
+      }
+    },
+    "tier1_s2_leave_one_state_out": {
+      "ACT": {
+        "n_sites": 17,
+        "n_draws": 2000,
+        "observed_mean_rank": 65.2578,
+        "observed_median_diff_pp": 2.545,
+        "null_95ci": [
+          35.6704,
+          63.7536
+        ],
+        "p_two_sided": 0.0325,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 76.85,
+        "operator_null_95ci": [
+          31.43,
+          68.188
+        ],
+        "operator_p_two_sided": 0.001
+      },
+      "NSW": {
+        "n_sites": 10,
+        "n_draws": 2000,
+        "observed_mean_rank": 76.3628,
+        "observed_median_diff_pp": 3.904,
+        "null_95ci": [
+          31.0572,
+          68.7968
+        ],
+        "p_two_sided": 0.004,
+        "outside_95_null": true,
+        "operator_equal_weight_rank": 81.625,
+        "operator_null_95ci": [
+          29.943,
+          70.036
+        ],
+        "operator_p_two_sided": 0.003
+      },
+      "VIC": {
+        "n_sites": 11,
+        "n_draws": 2000,
+        "observed_mean_rank": 56.9695,
+        "observed_median_diff_pp": 1.209,
+        "null_95ci": [
+          32.5752,
+          67.5331
+        ],
+        "p_two_sided": 0.419,
+        "outside_95_null": false,
+        "operator_equal_weight_rank": 70.292,
+        "operator_null_95ci": [
+          28.671,
+          72.141
+        ],
+        "operator_p_two_sided": 0.072
+      }
+    },
+    "tier1_s3_alternate_built_pool": {
+      "n_sites": 19,
+      "n_draws": 10000,
+      "observed_mean_rank": 64.5095,
+      "observed_median_diff_pp": 2.516,
+      "null_95ci": [
+        36.8154,
+        63.3802
+      ],
+      "p_two_sided": 0.0316,
+      "outside_95_null": true,
+      "operator_equal_weight_rank": 76.922,
+      "operator_null_95ci": [
+        32.404,
+        67.362
+      ],
+      "operator_p_two_sided": 0.001
+    },
+    "tier2_d4_spring_minus_summer_zscore": {
+      "AWS MEL22": -0.206,
+      "AirTrunk SYD1": 0.843,
+      "CDC Fyshwick": -0.292,
+      "Dataspace Greystanes": 0.581,
+      "Digital Realty MEL10": -0.865,
+      "Digital Realty MEL11": -0.479,
+      "Digital Realty SYD10": -0.237,
+      "Digital Realty SYD11": -0.04,
+      "Digital Realty SYD14": -0.44,
+      "Equinix CA1": -0.062,
+      "Equinix ME1/ME2": 0.631,
+      "Equinix ME4": 0.186,
+      "Equinix SY3": -0.133,
+      "Equinix SY4/SY5": -0.535,
+      "Equinix SY6": 0.084,
+      "Equinix SY7": 0.001,
+      "Fujitsu Noble Park North": 0.783,
+      "Telstra Clayton": 0.091,
+      "Vocus Mitcham": 0.665
+    },
+    "tier1_direction_consistent": true,
+    "claim_governance_tier": "SMALL_OR_STRUCTURALLY_SENSITIVE_DIFFERENCE"
+  },
+  "pixel_clamped_primary_summary": {
+    "dc_median_fv_pct": 8.84,
+    "comp_median_of_medians_fv_pct": 8.23,
+    "median_diff_pp": 1.64,
+    "mean_diff_pp": 4.68,
+    "n_sites_below_comp_median": 5,
+    "n_sites_above_comp_median": 14,
+    "spring_2025_median_diff_pp": 3.19,
+    "summer_2024_25_median_diff_pp": 2.09,
+    "s3_overture_or_wsf_median_diff_pp": 1.51,
+    "fold_a_endmembers_median_diff_pp": 1.57
+  },
+  "tier1_s4_merged_campuses": {
+    "n_sites": 17,
+    "n_draws": 10000,
+    "observed_mean_rank": 66.2746,
+    "observed_median_diff_pp": 2.765,
+    "null_95ci": [
+      35.9304,
+      63.5477
+    ],
+    "p_two_sided": 0.0215,
+    "outside_95_null": true,
+    "operator_equal_weight_rank": 77.917,
+    "operator_null_95ci": [
+      31.78,
+      67.269
+    ],
+    "operator_p_two_sided": 0.0012,
+    "mel10_11_pool_n": 204,
+    "syd10_11_pool_n": 46
+  },
+  "all_tier1_s1_to_s4_direction_consistent": true,
+  "preregistered_frame_subsets": {
+    "likely_only_n15": {
+      "n_sites": 15,
+      "n_draws": 10000,
+      "observed_mean_rank": 71.9864,
+      "observed_median_diff_pp": 4.761,
+      "null_95ci": [
+        34.9961,
+        64.9155
+      ],
+      "p_two_sided": 0.0034,
+      "outside_95_null": true,
+      "operator_equal_weight_rank": 78.451,
+      "operator_null_95ci": [
+        31.031,
+        68.182
+      ],
+      "operator_p_two_sided": 0.0016,
+      "pixel_clamped_median_diff_pp": 3.79,
+      "subset_label": "Likely-only (drop 4 formerly-possible sites)"
+    },
+    "drop_c2z_e3_pure_industrial_n15": {
+      "n_sites": 15,
+      "n_draws": 10000,
+      "observed_mean_rank": 65.816,
+      "observed_median_diff_pp": 2.545,
+      "null_95ci": [
+        35.4662,
+        64.6312
+      ],
+      "p_two_sided": 0.0325,
+      "outside_95_null": true,
+      "operator_equal_weight_rank": 75.13,
+      "operator_null_95ci": [
+        31.479,
+        68.694
+      ],
+      "operator_p_two_sided": 0.0054,
+      "pixel_clamped_median_diff_pp": 1.64,
+      "subset_label": "Pure industrial zones only (drop C2Z/E3)"
+    },
+    "vic_original_v11_national_n16": {
+      "n_sites": 16,
+      "n_draws": 10000,
+      "observed_mean_rank": 62.2495,
+      "observed_median_diff_pp": 2.425,
+      "null_95ci": [
+        35.7822,
+        64.4487
+      ],
+      "p_two_sided": 0.0989,
+      "outside_95_null": false,
+      "operator_equal_weight_rank": 74.126,
+      "operator_null_95ci": [
+        30.896,
+        69.02
+      ],
+      "operator_p_two_sided": 0.0086,
+      "pixel_clamped_median_diff_pp": 1.49,
+      "subset_label": "Drop post-v1.1 VIC additions (Clayton, Mitcham, AWS MEL22)"
+    },
+    "vic_only_n8": {
+      "n_sites": 8,
+      "n_draws": 10000,
+      "observed_mean_rank": 77.8967,
+      "observed_median_diff_pp": 3.904,
+      "null_95ci": [
+        29.7005,
+        70.2947
+      ],
+      "p_two_sided": 0.0061,
+      "outside_95_null": true,
+      "operator_equal_weight_rank": 81.418,
+      "operator_null_95ci": [
+        28.05,
+        71.684
+      ],
+      "operator_p_two_sided": 0.0029,
+      "pixel_clamped_median_diff_pp": 2.99,
+      "subset_label": "Victoria only (n=8)"
+    },
+    "nsw_only_n9": {
+      "n_sites": 9,
+      "n_draws": 10000,
+      "observed_mean_rank": 54.0233,
+      "observed_median_diff_pp": -1.263,
+      "null_95ci": [
+        30.6914,
+        69.022
+      ],
+      "p_two_sided": 0.6835,
+      "outside_95_null": false,
+      "operator_equal_weight_rank": 65.743,
+      "operator_null_95ci": [
+        27.023,
+        72.137
+      ],
+      "operator_p_two_sided": 0.1943,
+      "pixel_clamped_median_diff_pp": -1.09,
+      "subset_label": "New South Wales only (n=9)"
+    }
+  },
+  "tier2_d1_development_era": {
+    "greenfield_similar_age_10yr_with_10km_fallback": {
+      "n_sites": 10,
+      "n_draws": 10000,
+      "observed_mean_rank": 74.87,
+      "observed_median_diff_pp": 4.029,
+      "null_95ci": [
+        31.0474,
+        69.6421
+      ],
+      "p_two_sided": 0.0093,
+      "outside_95_null": true,
+      "operator_equal_weight_rank": 82.61,
+      "operator_null_95ci": [
+        26.779,
+        73.347
+      ],
+      "operator_p_two_sided": 0.0036,
+      "site_pool_sizes": {
+        "AWS MEL22": 32,
+        "AirTrunk SYD1": 17,
+        "CDC Fyshwick": 19,
+        "Digital Realty MEL10": 140,
+        "Digital Realty MEL11": 107,
+        "Digital Realty SYD10": 26,
+        "Digital Realty SYD11": 27,
+        "Digital Realty SYD14": 11,
+        "Equinix ME4": 91,
+        "Equinix SY7": 3
+      }
+    },
+    "all_19_similar_age_10yr_with_10km_fallback": {
+      "n_sites": 19,
+      "n_draws": 10000,
+      "observed_mean_rank": 69.2358,
+      "observed_median_diff_pp": 3.475,
+      "null_95ci": [
+        36.1322,
+        64.01
+      ],
+      "p_two_sided": 0.0059,
+      "outside_95_null": true,
+      "operator_equal_weight_rank": 82.52,
+      "operator_null_95ci": [
+        32.703,
+        67.767
+      ],
+      "operator_p_two_sided": 0.0001
+    },
+    "greenfield_all_built_comparators": {
+      "n_sites": 10,
+      "n_draws": 10000,
+      "observed_mean_rank": 70.9371,
+      "observed_median_diff_pp": 5.012,
+      "null_95ci": [
+        32.0298,
+        67.7856
+      ],
+      "p_two_sided": 0.0204,
+      "outside_95_null": true,
+      "operator_equal_weight_rank": 78.974,
+      "operator_null_95ci": [
+        28.251,
+        71.756
+      ],
+      "operator_p_two_sided": 0.0052,
+      "pixel_clamped_median_diff_pp": 4.0,
+      "subset_label": "Greenfield post-2005 sites (all built comparators)"
+    },
+    "brownfield_pre2000_all_built_comparators": {
+      "n_sites": 9,
+      "n_draws": 10000,
+      "observed_mean_rank": 60.0519,
+      "observed_median_diff_pp": 1.209,
+      "null_95ci": [
+        30.4522,
+        69.5956
+      ],
+      "p_two_sided": 0.322,
+      "outside_95_null": false,
+      "operator_equal_weight_rank": 73.51,
+      "operator_null_95ci": [
+        26.237,
+        73.712
+      ],
+      "operator_p_two_sided": 0.0533,
+      "pixel_clamped_median_diff_pp": 0.43,
+      "subset_label": "Brownfield pre-2000 sites (all built comparators)"
+    }
+  },
+  "tier2_d2_large_parcels_ge2ha": {
+    "n_sites": 6,
+    "n_draws": 10000,
+    "observed_mean_rank": 75.1104,
+    "observed_median_diff_pp": 3.988,
+    "null_95ci": [
+      26.5165,
+      73.4788
+    ],
+    "p_two_sided": 0.0349,
+    "outside_95_null": true,
+    "operator_equal_weight_rank": 77.578,
+    "operator_null_95ci": [
+      25.517,
+      74.207
+    ],
+    "operator_p_two_sided": 0.0238,
+    "pixel_clamped_median_diff_pp": 2.92,
+    "subset_label": "Large parcels >= 2.0 ha"
+  },
+  "tier2_d3_structural_and_index_checks": {
+    "closest_10_area_match": {
+      "n_sites": 19,
+      "n_draws": 10000,
+      "observed_mean_rank": 61.5789,
+      "observed_median_diff_pp": 2.403,
+      "null_95ci": [
+        36.2573,
+        64.3275
+      ],
+      "p_two_sided": 0.1042,
+      "outside_95_null": false,
+      "operator_equal_weight_rank": 76.161,
+      "operator_null_95ci": [
+        31.368,
+        68.79
+      ],
+      "operator_p_two_sided": 0.0055
+    },
+    "evi_index": {
+      "n_sites": 19,
+      "n_draws": 10000,
+      "observed_mean_rank": 68.9673,
+      "observed_median_diff_pp": 0.023,
+      "null_95ci": [
+        36.3273,
+        63.138
+      ],
+      "p_two_sided": 0.0049,
+      "outside_95_null": true,
+      "operator_equal_weight_rank": 80.297,
+      "operator_null_95ci": [
+        32.17,
+        67.898
+      ],
+      "operator_p_two_sided": 0.0002
+    },
+    "non_roof_open_ground_green_share": {
+      "n_sites": 19,
+      "n_draws": 10000,
+      "observed_mean_rank": 58.0332,
+      "observed_median_diff_pp": 3.222,
+      "null_95ci": [
+        36.7123,
+        63.0717
+      ],
+      "p_two_sided": 0.2271,
+      "outside_95_null": false,
+      "operator_equal_weight_rank": 70.155,
+      "operator_null_95ci": [
+        32.466,
+        67.055
+      ],
+      "operator_p_two_sided": 0.0209
+    },
+    "overture_building_cover_contrast": {
+      "n_sites": 17,
+      "n_draws": 10000,
+      "observed_mean_rank": 38.1671,
+      "observed_median_diff_pp": -4.7,
+      "null_95ci": [
+        36.1645,
+        64.0914
+      ],
+      "p_two_sided": 0.1003,
+      "outside_95_null": false,
+      "operator_equal_weight_rank": 32.82,
+      "operator_null_95ci": [
+        32.382,
+        68.035
+      ],
+      "operator_p_two_sided": 0.0593,
+      "note": "Restricted to study DCs with Overture building_cover >= 10% (excludes newer builds absent from Overture).",
+      "excluded_low_overture_dcs": [
+        "Digital Realty SYD14",
+        "Equinix SY7"
+      ]
+    },
+    "fold_a_endmembers_median_diff_pp": 1.57
+  },
+  "tier2_d4_rq3_state_and_season": {
+    "vic_n": 8,
+    "nsw_n": 9,
+    "act_n": 2,
+    "rank_gap_vic_minus_nsw": {
+      "mean_a": 77.9,
+      "mean_b": 54.02,
+      "diff_a_minus_b": 23.87,
+      "boot_95ci": [
+        2.96,
+        45.59
+      ]
+    },
+    "pp_diff_vic_minus_nsw": {
+      "mean_a": 7.97,
+      "mean_b": 1.89,
+      "diff_a_minus_b": 6.08,
+      "boot_95ci": [
+        -1.59,
+        15.35
+      ]
+    },
+    "amplitude_z_vic_minus_nsw": {
+      "mean_a": 0.1,
+      "mean_b": 0.01,
+      "diff_a_minus_b": 0.09,
+      "boot_95ci": [
+        -0.4,
+        0.54
+      ]
+    },
+    "vic_median_diff_pp": 2.99,
+    "nsw_median_diff_pp": -1.09,
+    "act_individual": {
+      "CDC Fyshwick": {
+        "rank_sum26": 85.45,
+        "dc_pct": 13.31,
+        "comp_median_pct": 5.52,
+        "diff_pp": 7.79,
+        "amplitude_z": -0.292
+      },
+      "Equinix CA1": {
+        "rank_sum26": 55.0,
+        "dc_pct": 7.22,
+        "comp_median_pct": 6.8,
+        "diff_pp": 0.43,
+        "amplitude_z": -0.062
+      }
+    }
+  },
+  "secondary_open_lidar_woody_canopy": {
+    "bipartite_test": {
+      "n_sites": 11,
+      "n_draws": 10000,
+      "observed_mean_rank": 26.8159,
+      "observed_median_diff_pp": -2.27,
+      "null_95ci": [
+        32.9433,
+        67.037
+      ],
+      "p_two_sided": 0.0064,
+      "outside_95_null": true,
+      "operator_equal_weight_rank": 32.737,
+      "operator_null_95ci": [
+        29.154,
+        71.2
+      ],
+      "operator_p_two_sided": 0.1182,
+      "sydney_low_0_3m_veg_bipartite": {
+        "n_sites": 8,
+        "n_draws": 10000,
+        "observed_mean_rank": 57.8064,
+        "observed_median_diff_pp": 1.232,
+        "null_95ci": [
+          29.9157,
+          69.9468
+        ],
+        "p_two_sided": 0.4473,
+        "outside_95_null": false,
+        "operator_equal_weight_rank": 63.269,
+        "operator_null_95ci": [
+          27.163,
+          72.581
+        ],
+        "operator_p_two_sided": 0.282
+      }
+    },
+    "summary": {
+      "executed_utc": "2026-12-28T06:06:12.156919+00:00",
+      "n_sites_with_open_lidar": 11,
+      "n_rows_saved": 689,
+      "site_summaries": [
+        {
+          "site": "AirTrunk SYD1",
+          "state": "NSW",
+          "operator": "AirTrunk",
+          "lidar_source": "NSW_DPHI_2022_MMB",
+          "n_comp_strict": 45,
+          "dc_woody_canopy_pct": 19.8,
+          "comp_median_woody_canopy_pct": 5.51,
+          "diff_woody_pp": 14.29,
+          "woody_percentile_rank": 100.0,
+          "dc_low_0_3m_pct": 12.54,
+          "comp_median_low_0_3m_pct": 9.86,
+          "diff_low_0_3m_pp": 2.68
+        },
+        {
+          "site": "CDC Fyshwick",
+          "state": "ACT",
+          "operator": "CDC",
+          "lidar_source": "ACT_2020_Block_LiDAR",
+          "n_comp_strict": 61,
+          "dc_woody_canopy_pct": 0.0,
+          "comp_median_woody_canopy_pct": 0.92,
+          "diff_woody_pp": -0.92,
+          "woody_percentile_rank": 3.3
+        },
+        {
+          "site": "Dataspace Greystanes",
+          "state": "NSW",
+          "operator": "Dataspace",
+          "lidar_source": "NSW_DPHI_2022_MMB",
+          "n_comp_strict": 137,
+          "dc_woody_canopy_pct": 2.37,
+          "comp_median_woody_canopy_pct": 5.85,
+          "diff_woody_pp": -3.48,
+          "woody_percentile_rank": 5.1,
+          "dc_low_0_3m_pct": 12.45,
+          "comp_median_low_0_3m_pct": 7.27,
+          "diff_low_0_3m_pp": 5.18
+        },
+        {
+          "site": "Digital Realty SYD10",
+          "state": "NSW",
+          "operator": "Digital Realty",
+          "lidar_source": "NSW_DPHI_2022_MMB",
+          "n_comp_strict": 57,
+          "dc_woody_canopy_pct": 4.28,
+          "comp_median_woody_canopy_pct": 3.06,
+          "diff_woody_pp": 1.22,
+          "woody_percentile_rank": 67.5,
+          "dc_low_0_3m_pct": 12.15,
+          "comp_median_low_0_3m_pct": 13.5,
+          "diff_low_0_3m_pp": -1.35
+        },
+        {
+          "site": "Digital Realty SYD11",
+          "state": "NSW",
+          "operator": "Digital Realty",
+          "lidar_source": "NSW_DPHI_2022_MMB",
+          "n_comp_strict": 53,
+          "dc_woody_canopy_pct": 4.28,
+          "comp_median_woody_canopy_pct": 3.15,
+          "diff_woody_pp": 1.13,
+          "woody_percentile_rank": 63.2,
+          "dc_low_0_3m_pct": 12.15,
+          "comp_median_low_0_3m_pct": 15.09,
+          "diff_low_0_3m_pp": -2.94
+        },
+        {
+          "site": "Digital Realty SYD14",
+          "state": "NSW",
+          "operator": "Digital Realty",
+          "lidar_source": "NSW_DPHI_2022_MMB",
+          "n_comp_strict": 49,
+          "dc_woody_canopy_pct": 2.01,
+          "comp_median_woody_canopy_pct": 4.28,
+          "diff_woody_pp": -2.27,
+          "woody_percentile_rank": 4.1,
+          "dc_low_0_3m_pct": 9.71,
+          "comp_median_low_0_3m_pct": 15.09,
+          "diff_low_0_3m_pp": -5.38
+        },
+        {
+          "site": "Equinix CA1",
+          "state": "ACT",
+          "operator": "Equinix",
+          "lidar_source": "ACT_2020_Block_LiDAR",
+          "n_comp_strict": 20,
+          "dc_woody_canopy_pct": 0.42,
+          "comp_median_woody_canopy_pct": 3.52,
+          "diff_woody_pp": -3.1,
+          "woody_percentile_rank": 5.0
+        },
+        {
+          "site": "Equinix ME1/ME2",
+          "state": "VIC",
+          "operator": "Equinix",
+          "lidar_source": "CoM_Tree_Canopies_2021",
+          "n_comp_strict": 12,
+          "dc_woody_canopy_pct": 0.07,
+          "comp_median_woody_canopy_pct": 2.39,
+          "diff_woody_pp": -2.32,
+          "woody_percentile_rank": 0.0
+        },
+        {
+          "site": "Equinix SY3",
+          "state": "NSW",
+          "operator": "Equinix",
+          "lidar_source": "NSW_DPHI_2022_MMB",
+          "n_comp_strict": 55,
+          "dc_woody_canopy_pct": 5.73,
+          "comp_median_woody_canopy_pct": 6.49,
+          "diff_woody_pp": -0.76,
+          "woody_percentile_rank": 34.5,
+          "dc_low_0_3m_pct": 4.77,
+          "comp_median_low_0_3m_pct": 1.69,
+          "diff_low_0_3m_pp": 3.08
+        },
+        {
+          "site": "Equinix SY4/SY5",
+          "state": "NSW",
+          "operator": "Equinix",
+          "lidar_source": "NSW_DPHI_2022_MMB",
+          "n_comp_strict": 58,
+          "dc_woody_canopy_pct": 1.64,
+          "comp_median_woody_canopy_pct": 6.41,
+          "diff_woody_pp": -4.77,
+          "woody_percentile_rank": 1.7,
+          "dc_low_0_3m_pct": 3.4,
+          "comp_median_low_0_3m_pct": 1.56,
+          "diff_low_0_3m_pp": 1.84
+        },
+        {
+          "site": "Equinix SY6",
+          "state": "NSW",
+          "operator": "Equinix",
+          "lidar_source": "NSW_DPHI_2022_MMB",
+          "n_comp_strict": 62,
+          "dc_woody_canopy_pct": 3.46,
+          "comp_median_woody_canopy_pct": 10.24,
+          "diff_woody_pp": -6.78,
+          "woody_percentile_rank": 10.5,
+          "dc_low_0_3m_pct": 4.03,
+          "comp_median_low_0_3m_pct": 3.41,
+          "diff_low_0_3m_pp": 0.62
+        }
+      ],
+      "pooled_median_diff_woody_pp": -2.27,
+      "pooled_mean_woody_rank": 26.81
+    }
+  },
+  "artifact_checksums_sha256": {
+    "gate5_unique_parcels_s2.csv": "5d2c1813fc9311372e501e8834b402749a90ead977059806b1170aafa2d55544",
+    "gate5_sentinel2_parcel_medians.csv": "39e358077853d63a46b059c71d74ae56210918d0459114d19953a7965d7962f9",
+    "gate5_merged_campuses_s2.csv": "9c3e413275a39cced9a42f5c6a90e48ecacb344a1b666d83479613c5a9531dbb",
+    "gate5_10km_fallback_s2.csv": "7c643a5e1c93254f2166b9407a9e817d5d3bc733fd99b3c6d8ec107370c2bced",
+    "gate5_lidar_woody_canopy.csv": "d6465ed918c3478f804453df73a54d4e4995b1c92293d984d48c1f19dc7fad05",
+    "gate5_site_profiles.csv": "89b0cee79f4241a88930d9488e0dcd57e2184aea6c270badfdac4e4931bc6ae0",
+    "gate5_paper1_results.json": "48b050c847feb7b851bd07ba703bc51db0c8ab644d1d47f92cf2f66b69ac862f"
+  }
+}

@@ -1,0 +1,113 @@
+site,property_id,area_ratio,distance_m,building_cover,built_up_share,built,built_overture_strict,land_first_built_on,after_jan_2025_pct,similar_age,street_edge_m
+CDC Fyshwick,FYSH/10/19,1.837,1713,0.265,0.853,True,True,1985,0.0,False,
+CDC Fyshwick,FYSH/10/23,0.612,1537,0.189,0.903,True,True,1985,0.0,False,
+CDC Fyshwick,FYSH/10/30,0.778,1599,0.334,0.838,True,True,1985,0.0,False,122
+CDC Fyshwick,FYSH/12/18,0.609,1069,0.393,0.935,True,True,1985,0.0,False,
+CDC Fyshwick,FYSH/12/19,0.549,1113,0.072,1.0,True,False,1985,0.0,False,
+CDC Fyshwick,FYSH/12/20,0.504,1203,0.06,0.872,True,False,1985,0.0,False,
+CDC Fyshwick,FYSH/12/29,0.875,1246,0.458,0.718,True,True,1985,0.0,False,166
+CDC Fyshwick,FYSH/18/1,0.925,895,0.319,0.693,True,True,1985,0.0,False,222
+CDC Fyshwick,FYSH/18/10,0.907,1609,0.68,1.0,True,True,1985,0.0,False,122
+CDC Fyshwick,FYSH/18/11,0.816,1723,0.419,0.992,True,True,1985,0.0,False,110
+CDC Fyshwick,FYSH/18/13,0.865,1262,0.029,0.191,False,False,1985,0.0,False,112
+CDC Fyshwick,FYSH/18/18,1.466,1987,0.636,0.818,True,True,1987,0.0,False,292
+CDC Fyshwick,FYSH/18/2,0.763,961,0.533,0.852,True,True,1985,0.0,False,80
+CDC Fyshwick,FYSH/18/28,0.781,1825,0.583,0.88,True,True,1985,0.0,False,96
+CDC Fyshwick,FYSH/18/3,0.706,1033,0.271,0.972,True,True,1985,0.0,False,68
+CDC Fyshwick,FYSH/18/8,0.827,1374,0.079,0.928,True,False,1985,0.0,False,112
+CDC Fyshwick,FYSH/18/9,0.907,1489,0.039,0.835,True,False,1985,0.7,False,122
+CDC Fyshwick,FYSH/19/12,1.701,1908,0.422,0.883,True,True,1985,0.0,False,
+CDC Fyshwick,FYSH/19/23,0.558,2029,0.572,0.753,True,True,1985,0.0,False,
+CDC Fyshwick,FYSH/19/26,0.631,2035,0.523,0.835,True,True,1985,0.0,False,
+CDC Fyshwick,FYSH/19/28,0.742,1924,0.526,0.928,True,True,1985,3.6,False,210
+CDC Fyshwick,FYSH/19/29,0.925,1933,0.08,0.738,True,False,1985,0.0,False,68
+CDC Fyshwick,FYSH/20/49,0.544,1772,0.625,0.815,True,True,1985,0.0,False,
+CDC Fyshwick,FYSH/22/1,0.629,1302,0.538,0.851,True,True,1985,0.0,False,
+CDC Fyshwick,FYSH/24/15,0.823,1842,0.259,0.766,True,True,1985,0.0,False,276
+CDC Fyshwick,FYSH/26/10,0.976,2006,0.353,0.893,True,True,2021.5,0.0,True,130
+CDC Fyshwick,FYSH/27/42,0.591,1138,0.504,1.0,True,True,1985,0.0,False,
+CDC Fyshwick,FYSH/27/48,0.674,1209,0.467,0.902,True,True,1985,0.0,False,40
+CDC Fyshwick,FYSH/28/20,1.423,853,0.381,0.719,True,True,1985,0.0,False,248
+CDC Fyshwick,FYSH/28/21,0.834,763,0.035,0.23,False,False,1985,0.0,False,68
+CDC Fyshwick,FYSH/29/1,1.043,1351,0.534,0.863,True,True,1985,0.0,False,216
+CDC Fyshwick,FYSH/29/24,0.575,1891,0.624,0.802,True,True,1985,0.0,False,
+CDC Fyshwick,FYSH/29/44,0.557,1309,0.553,1.0,True,True,1985,0.0,False,
+CDC Fyshwick,FYSH/29/72,0.974,1390,0.278,0.807,True,True,1985,0.0,False,32
+CDC Fyshwick,FYSH/30/21,1.903,2780,0.487,0.791,True,True,1985,0.0,False,
+CDC Fyshwick,FYSH/30/22,1.229,3319,0.252,0.565,True,True,1985,0.0,False,140
+CDC Fyshwick,FYSH/32/24,0.822,1153,0.471,0.775,True,True,1985,0.0,False,130
+CDC Fyshwick,FYSH/32/35,0.6,706,0.389,0.719,True,True,1985,0.0,False,
+CDC Fyshwick,FYSH/32/45,0.674,773,0.604,0.79,True,True,1985,0.0,False,94
+CDC Fyshwick,FYSH/34/1,0.962,1134,0.303,1.0,True,True,1985,0.0,False,166
+CDC Fyshwick,FYSH/34/2,1.124,1109,0.503,1.0,True,True,1985,0.0,False,138
+CDC Fyshwick,FYSH/34/43,1.186,971,0.423,1.0,True,True,1985,0.0,False,146
+CDC Fyshwick,FYSH/34/44,0.7,858,0.435,0.926,True,True,1985,0.0,False,84
+CDC Fyshwick,FYSH/34/49,0.821,1319,0.346,0.864,True,True,1987,0.0,False,272
+CDC Fyshwick,FYSH/34/68,0.556,697,0.592,0.86,True,True,1990,0.0,False,
+CDC Fyshwick,FYSH/34/7,0.866,766,0.162,0.763,True,True,1985,0.0,False,102
+CDC Fyshwick,FYSH/34/8,1.325,668,0.236,0.599,True,True,1985,0.0,False,268
+CDC Fyshwick,FYSH/36/7,0.687,1546,0.522,1.0,True,True,1985,0.0,False,66
+CDC Fyshwick,FYSH/36/8,0.687,1495,0.468,0.838,True,True,1985,0.0,False,66
+CDC Fyshwick,FYSH/36/9,0.687,1445,0.493,0.767,True,True,1985,0.0,False,66
+CDC Fyshwick,FYSH/37/38,0.684,1993,0.3,0.952,True,True,1985,0.0,False,82
+CDC Fyshwick,FYSH/39/6,1.682,2810,0.394,0.639,True,True,1985,0.4,False,
+CDC Fyshwick,FYSH/39/8,0.706,2828,0.665,0.962,True,True,1985,0.0,False,70
+CDC Fyshwick,FYSH/41/16,0.726,1018,0.555,1.0,True,True,1990,0.0,False,64
+CDC Fyshwick,FYSH/41/17,0.618,939,0.505,0.694,True,True,1987,0.0,False,
+CDC Fyshwick,FYSH/6/19,0.515,3345,0.0,1.0,True,False,1985,0.0,False,
+CDC Fyshwick,FYSH/6/24,1.716,3252,0.442,0.919,True,True,1985,0.0,False,
+CDC Fyshwick,FYSH/6/6,0.577,3122,0.243,0.547,True,True,1985,0.0,False,
+CDC Fyshwick,FYSH/6/9,0.617,3163,0.402,0.705,True,True,1991,0.0,False,
+CDC Fyshwick,FYSH/7/4,0.54,2964,0.386,0.75,True,True,1985,0.0,False,
+CDC Fyshwick,FYSH/75/2,1.262,2120,0.492,0.45,True,True,1987,0.0,False,620
+CDC Fyshwick,FYSH/83/1,0.768,603,0.266,0.684,True,True,2007,0.0,True,256
+CDC Fyshwick,FYSH/83/13,0.976,215,0.487,1.0,True,True,2012,0.0,True,158
+CDC Fyshwick,FYSH/83/8,0.672,135,0.0,0.275,False,False,2020.5,0.0,True,180
+CDC Fyshwick,FYSH/84/2,0.827,319,0.584,1.0,True,True,2008,0.0,True,238
+CDC Fyshwick,FYSH/84/4,0.892,245,0.485,0.992,True,True,2007,0.0,True,240
+CDC Fyshwick,FYSH/87/4,0.933,145,0.308,0.978,True,True,2008,0.0,True,426
+CDC Fyshwick,GRIF/26/19,0.754,3432,0.444,0.939,True,True,1985,0.0,False,200
+CDC Fyshwick,SYMO/112/23,0.599,1561,0.447,0.852,True,True,2001,0.0,False,
+CDC Fyshwick,SYMO/113/9,0.523,1674,0.371,0.951,True,True,2000,0.0,False,
+Equinix CA1,ACT_OBJ451956/0/849,1.453,1293,0.0,0.005,False,False,,0.0,False,306
+Equinix CA1,MITC/15/1,1.08,1761,0.52,0.722,True,True,1985,0.0,False,148
+Equinix CA1,MITC/17/10,0.858,1449,0.174,0.5,True,True,1991,0.0,True,180
+Equinix CA1,MITC/18/37,0.607,600,0.468,0.847,True,True,1985,0.0,False,
+Equinix CA1,MITC/18/47,0.882,529,0.524,0.798,True,True,1987,0.0,True,98
+Equinix CA1,MITC/18/5,0.658,913,0.53,0.674,True,True,1989,0.0,True,
+Equinix CA1,MITC/18/51,0.986,824,0.468,0.885,True,True,1987,0.0,True,132
+Equinix CA1,MITC/18/52,0.585,783,0.509,0.819,True,True,1985,0.0,False,
+Equinix CA1,MITC/20/12,0.602,1104,0.67,0.882,True,True,1985,0.0,False,
+Equinix CA1,MITC/20/3,1.484,885,0.027,0.1,False,False,,0.0,False,150
+Equinix CA1,MITC/20/37,1.442,1002,0.317,0.754,True,True,1985,0.0,False,308
+Equinix CA1,MITC/20/4,0.89,1022,0.289,0.855,True,True,1985,0.0,False,204
+Equinix CA1,MITC/21/16,1.342,1216,0.535,0.874,True,True,1985,0.0,False,280
+Equinix CA1,MITC/21/17,0.6,1220,0.789,1.0,True,True,1985,0.0,False,
+Equinix CA1,MITC/21/18,0.573,1170,0.221,0.684,True,True,1985,0.0,False,
+Equinix CA1,MITC/21/7,1.79,1124,0.358,0.619,True,True,1985,0.0,False,
+Equinix CA1,MITC/22/10,1.523,224,0.034,0.817,True,False,1987,0.0,True,
+Equinix CA1,MITC/38/12,0.679,860,0.482,0.711,True,True,2003,0.0,True,76
+Equinix CA1,MITC/38/13,0.798,869,0.0,0.304,False,False,1993,0.0,True,8
+Equinix CA1,MITC/38/14,0.814,966,0.0,0.339,False,False,2017.0,0.0,False,10
+Equinix CA1,MITC/38/25,0.511,564,0.526,0.803,True,True,1985,0.0,False,
+Equinix CA1,MITC/38/26,0.713,549,0.437,0.86,True,True,1985,0.0,False,12
+Equinix CA1,MITC/38/27,0.838,964,0.245,0.915,True,True,2017.0,0.0,False,68
+Equinix CA1,MITC/38/6,0.597,486,0.041,0.762,True,False,1987,0.0,True,
+Equinix CA1,MITC/7/44,0.693,1359,0.067,0.515,True,False,1992,0.0,True,262
+Equinix CA1,MITC/8/1,0.517,1331,0.138,0.342,True,True,1985,0.0,False,
+Equinix CA1,MITC/8/8,0.612,1259,0.408,0.616,True,True,1985,0.0,False,
+CDC Hume Two,HUME/21/10,0.979,1653,0.089,0.915,True,False,2023.5,4.4,True,136
+CDC Hume Two,HUME/21/11,0.756,1677,0.0,0.195,False,False,2021.5,0.0,True,302
+CDC Hume Two,HUME/21/9,0.689,1535,0.0,0.406,False,False,2025.0,14.1,True,168
+CDC Hume Two,HUME/22/107,0.622,1750,0.0,0.802,True,False,2024.5,0.4,True,
+CDC Hume Two,HUME/22/12,0.617,722,0.081,0.952,True,False,1992,0.0,False,
+CDC Hume Two,HUME/22/63,0.529,1060,0.147,0.849,True,True,2000,3.3,False,
+CDC Hume Two,HUME/25/12,1.539,1191,0.071,0.287,False,False,2004,0.0,False,
+CDC Hume Two,HUME/3/40,0.88,1145,0.52,0.913,True,True,1987,0.0,False,168
+CDC Hume Two,HUME/31/10,0.663,1549,0.036,0.138,False,False,1985,0.4,False,
+CDC Hume Two,HUME/5/47,1.108,301,0.077,0.248,False,False,2002,0.0,False,158
+CDC Hume Two,HUME/5/50,0.932,487,0.384,0.636,True,True,1990,0.8,False,230
+CDC Hume Two,HUME/5/70,0.564,236,0.321,0.969,True,True,1985,0.0,False,
+CDC Hume Two,HUME/7/48,0.719,562,0.084,0.993,True,False,1987,0.0,False,178
+CDC Hume Two,HUME/7/76,0.644,445,0.108,0.992,True,True,1996,0.0,False,
+CDC Hume Two,HUME/7/91,0.515,307,0.358,0.995,True,True,2003,0.0,False,

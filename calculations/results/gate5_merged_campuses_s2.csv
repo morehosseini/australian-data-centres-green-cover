@@ -1,0 +1,7 @@
+season,campus,state,operator,region,ukey,area_m2,n_pixels_touching,n_candidate_dates,n_valid_dates,median_clear_frac,roof_override_px_dates,status,mean_ndvi,mean_evi,fv_unclamped_pct,fv_clamped_pure_pct,fv_clamped_folda_pct
+summer_2025_26,Digital Realty MEL10+11,VIC,Digital Realty,melw,MERGED::Digital Realty MEL10+11,30250.84,344,11,7,1.0,0,OK,0.083505,0.064626,5.6831,7.546,8.2922
+summer_2025_26,Digital Realty SYD10+11,NSW,Digital Realty,wsyd,MERGED::Digital Realty SYD10+11,34859.39,399,11,9,1.0,0,OK,0.108376,0.063512,8.7621,10.8244,13.1253
+spring_2025,Digital Realty MEL10+11,VIC,Digital Realty,melw,MERGED::Digital Realty MEL10+11,30250.84,344,7,6,1.0,0,OK,0.088516,0.070064,6.3034,8.0331,8.9571
+spring_2025,Digital Realty SYD10+11,NSW,Digital Realty,wsyd,MERGED::Digital Realty SYD10+11,34859.39,399,8,6,1.0,0,OK,0.117555,0.068657,9.8985,11.5419,14.0162
+summer_2024_25,Digital Realty MEL10+11,VIC,Digital Realty,melw,MERGED::Digital Realty MEL10+11,30250.84,344,19,15,1.0,0,OK,0.081766,0.0614,5.4678,7.3827,8.1404
+summer_2024_25,Digital Realty SYD10+11,NSW,Digital Realty,wsyd,MERGED::Digital Realty SYD10+11,34859.39,399,8,7,1.0,0,OK,0.108904,0.061889,8.8275,10.9718,13.2669

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Vegetated pervious cover and tree canopy on Australian data centre land: reproducible open-data pipeline and results"
+message: "If you use this pipeline or dataset, please cite the accompanying study and OSF pre-registration."
+type: dataset
+authors:
+  - family-names: "Hosseini"
+    given-names: "M. Reza"
+    affiliation: "Faculty of Architecture, Building and Planning, The University of Melbourne"
+  - family-names: "Teoh"
+    given-names: "Say Yen"
+    affiliation: "School of Accounting, Information Systems and Supply Chain, RMIT University"
+version: "3.2.0"
+date-released: "2026-12-28"
+url: "https://osf.io/8uw7q/overview"
+license: CC-BY-4.0
+keywords:
+  - data centres
+  - urban greening
+  - tree canopy
+  - Sentinel-2
+  - industrial land
+  - open geospatial data
+  - Australia

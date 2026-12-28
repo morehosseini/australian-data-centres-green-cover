@@ -1,0 +1,10 @@
+site,radius_km,area_ha,building_cover_open_data,wsf_built_up_share,street_edge_m,export_megapixels,export_tiles_50mp,land_first_built_on,after_jan_2025_pct,from_jan_2025_pct,same_zone_and_size,open_data_neighbours,open_data_neighbours_strict_overture,kept_only_by_wsf,open_data_similar_age,nearmap_candidates,nearmap_candidates_strict_overture,nearmap_similar_age
+AirTrunk MEL1,5.0,8.69,0.3,0.81,806,27.5,1,2021.0,3.7,6.3,139,122,103,18,52,58,49,27
+NEXTDC M3,5.0,2.9,0.4,0.82,102,10.3,1,1985,0.8,0.8,154,151,126,25,135,87,76,76
+CDC Brooklyn,5.0,7.36,0.41,0.9,904,35.9,1,2024.0,2.7,12.2,85,77,54,23,4,35,23,2
+Digital Realty MEL10,5.0,1.37,0.4,0.82,116,5.3,1,2008,0.0,0.0,434,398,313,85,208,217,172,115
+Digital Realty MEL11,5.0,1.66,0.47,0.71,116,6.1,1,2010,0.0,0.0,372,339,278,61,158,173,144,78
+Equinix ME4,5.0,2.44,0.27,0.81,122,8.5,1,2010,0.0,0.0,355,332,283,49,131,190,163,73
+STACK MEL01,5.0,3.53,0.44,0.92,154,10.6,1,2023.0,0.9,6.0,294,264,233,31,99,151,135,68
+AWS MEL22,5.0,3.96,0.2,0.84,464,12.6,1,2021.0,0.6,0.6,285,258,225,33,101,148,129,66
+Microsoft Cawley Road,5.0,2.24,0.27,0.99,206,8.2,1,1985,0.0,0.0,221,215,179,36,170,110,96,89

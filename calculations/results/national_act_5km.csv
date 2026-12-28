@@ -1,0 +1,4 @@
+site,radius_km,area_ha,building_cover_open_data,wsf_built_up_share,street_edge_m,export_megapixels,export_tiles_50mp,land_first_built_on,after_jan_2025_pct,from_jan_2025_pct,same_zone_and_size,open_data_neighbours,open_data_neighbours_strict_overture,kept_only_by_wsf,open_data_similar_age,nearmap_candidates,nearmap_candidates_strict_overture,nearmap_similar_age
+CDC Fyshwick,5.0,1.23,0.48,1.0,304,6.1,1,2013,0.0,0.0,70,67,61,6,6,42,39,6
+Equinix CA1,5.0,1.15,0.14,0.61,196,4.7,1,1997,0.0,0.0,27,23,20,3,8,10,9,5
+CDC Hume Two,5.0,3.29,0.54,0.88,102,17.6,1,2017.5,0.0,0.0,15,10,6,4,2,4,2,1

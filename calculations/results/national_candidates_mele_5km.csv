@@ -1,0 +1,129 @@
+site,property_id,area_ratio,distance_m,building_cover,built_up_share,built,built_overture_strict,land_first_built_on,after_jan_2025_pct,similar_age,street_edge_m
+Telstra Clayton,152280211,1.189,2170,0.005,0.638,True,False,1985,0.0,True,90
+Telstra Clayton,152280219,1.547,2276,0.423,0.645,True,True,1985,0.0,True,
+Telstra Clayton,1647855,0.568,2676,0.479,0.79,True,True,1987,0.0,True,
+Telstra Clayton,1649612,0.806,2593,0.624,0.899,True,True,1988,0.0,True,104
+Telstra Clayton,1651390,0.931,1659,0.372,0.902,True,True,1985,0.0,True,194
+Telstra Clayton,173237956,0.557,3548,0.536,0.74,True,True,1985,0.0,True,
+Telstra Clayton,202933086,0.81,2345,0.176,0.628,True,True,1985,0.0,True,94
+Telstra Clayton,202933744,0.583,2037,0.199,0.924,True,True,1985,0.0,True,
+Telstra Clayton,202945115,0.52,3024,0.524,0.905,True,True,1985,0.0,True,
+Telstra Clayton,203579303,0.662,2288,0.72,0.966,True,True,1985,0.0,True,
+Telstra Clayton,203889557,0.612,2239,0.585,1.0,True,True,1985,0.0,True,
+Telstra Clayton,203889565,0.554,2193,0.507,0.991,True,True,1985,0.0,True,
+Telstra Clayton,204382300,0.853,554,0.27,0.47,True,True,1985,0.0,True,112
+Telstra Clayton,204382304,0.525,3207,0.729,0.962,True,True,1985,0.0,True,
+Telstra Clayton,2057964,0.584,2374,0.561,0.898,True,True,1985,0.0,True,
+Telstra Clayton,2057965,0.669,2380,0.561,0.867,True,True,1985,0.0,True,158
+Telstra Clayton,2071349,0.602,2489,0.282,0.845,True,True,1985,0.0,True,
+Telstra Clayton,207308260,1.0,2615,0.47,0.811,True,True,1985,0.0,True,130
+Telstra Clayton,207312540,1.309,1489,0.479,0.723,True,True,1998,0.0,False,402
+Telstra Clayton,207339600,0.811,3766,0.545,0.829,True,True,1985,0.0,True,78
+Telstra Clayton,207713050,0.935,439,0.453,0.668,True,True,1985,0.0,True,204
+Telstra Clayton,208536025,0.994,2565,0.381,0.948,True,True,1985,0.0,True,164
+Telstra Clayton,209706550,0.646,4421,0.023,0.962,True,False,1985,0.0,True,
+Telstra Clayton,210112778,0.853,1107,0.467,0.895,True,True,1985,0.0,True,322
+Telstra Clayton,211269470,0.856,2820,0.279,0.777,True,True,1985,0.0,True,154
+Telstra Clayton,213055012,1.751,3016,0.297,0.851,True,True,1985,0.0,True,
+Telstra Clayton,214901094,0.651,1531,0.428,0.726,True,True,1997,0.0,False,
+Telstra Clayton,217321512,1.485,1247,0.775,0.825,True,True,1985,0.0,True,478
+Telstra Clayton,217338601,0.505,4481,0.555,0.879,True,True,2001,0.0,False,
+Telstra Clayton,218786594,0.968,1363,0.0,0.822,True,False,1985,0.0,True,168
+Telstra Clayton,219017676,0.635,2283,0.554,0.98,True,True,1985,0.0,True,
+Telstra Clayton,219021075,1.668,2380,0.282,0.795,True,True,1985,0.0,True,
+Telstra Clayton,219023028,0.615,2648,0.499,0.855,True,True,1987,0.0,True,
+Telstra Clayton,220553203,0.864,751,0.642,0.909,True,True,1985,0.0,True,206
+Telstra Clayton,221795986,0.997,2242,0.437,0.586,True,True,1985,0.0,True,394
+Telstra Clayton,406544,0.524,3478,0.614,0.86,True,True,1985,0.0,True,
+Telstra Clayton,407435,1.309,3392,0.456,0.823,True,True,1985,0.0,True,198
+Telstra Clayton,407461,0.639,3519,0.606,0.973,True,True,1985,0.0,True,
+Telstra Clayton,421429412,0.964,2355,0.423,0.985,True,True,1985,0.0,True,252
+Telstra Clayton,421429415,0.744,2382,0.372,0.983,True,True,1985,0.0,True,138
+Telstra Clayton,423353611,1.27,3343,0.605,0.75,True,True,1985,0.0,True,428
+Telstra Clayton,423353612,1.279,3213,0.568,0.791,True,True,1985,0.0,True,140
+Telstra Clayton,423586162,1.325,1961,0.188,0.723,True,True,1985,0.0,True,210
+Telstra Clayton,427589401,1.113,2814,0.385,0.771,True,True,1985,0.0,True,412
+Telstra Clayton,430747098,0.509,4500,0.282,0.696,True,True,1985,0.0,True,
+Telstra Clayton,452437872,0.703,2132,0.0,0.484,False,False,2021.5,0.0,False,0
+Telstra Clayton,453789,0.951,973,0.51,0.971,True,True,1985,0.0,True,86
+Telstra Clayton,454633,0.71,2563,0.178,0.896,True,True,1985,0.0,True,358
+Telstra Clayton,456001,0.975,624,0.331,0.524,True,True,1985,0.0,True,78
+Telstra Clayton,456442432,1.331,2098,0.204,0.549,True,True,2021.0,0.0,False,18
+Telstra Clayton,456542335,0.572,2700,0.068,0.853,True,False,1985,0.0,True,
+Telstra Clayton,456724238,1.205,3531,0.006,0.703,True,False,2023.0,2.2,False,286
+Telstra Clayton,456805039,0.616,765,0.544,0.821,True,True,1985,0.0,True,
+Telstra Clayton,456862633,0.858,3064,0.325,0.907,True,True,1985,0.0,True,164
+Telstra Clayton,457393,0.52,2617,0.266,0.577,True,True,1985,0.0,True,
+Telstra Clayton,457541,0.507,2231,0.5,0.663,True,True,1985,0.0,True,
+Telstra Clayton,457705111,1.384,3066,0.325,0.64,True,True,1985,0.2,True,302
+Telstra Clayton,459481967,0.694,2108,0.0,0.989,True,False,1985,0.0,True,156
+Telstra Clayton,466461,1.226,2235,0.099,0.669,True,False,1985,0.0,True,278
+Telstra Clayton,466482,0.51,2252,0.541,0.922,True,True,1985,0.0,True,
+Telstra Clayton,466487,0.503,2279,0.537,0.995,True,True,1985,0.0,True,
+Telstra Clayton,468502,0.594,2009,0.305,0.946,True,True,1985,0.0,True,
+Telstra Clayton,469648,0.896,2452,0.486,0.969,True,True,1985,0.0,True,196
+Telstra Clayton,52554279,1.14,2634,0.573,0.781,True,True,1988,0.0,True,272
+Telstra Clayton,52561350,1.201,2103,0.467,0.844,True,True,1985,0.0,True,158
+Telstra Clayton,52561351,0.881,2082,0.383,0.737,True,True,1990,0.0,True,358
+Telstra Clayton,52818785,1.184,1878,0.041,0.977,True,False,1985,0.0,True,108
+Telstra Clayton,566380,1.048,3998,0.164,0.736,True,True,1985,0.0,True,140
+Telstra Clayton,566381,1.211,4132,0.38,0.566,True,True,1985,0.0,True,126
+Telstra Clayton,566382,1.292,4243,0.2,0.331,True,True,1985,0.0,True,106
+Telstra Clayton,60021283,0.588,1428,0.56,0.785,True,True,1985,0.0,True,
+Telstra Clayton,60048524,0.642,3034,0.187,0.515,True,True,1985,0.0,True,
+Telstra Clayton,7013254,0.741,3223,0.44,0.877,True,True,1985,0.0,True,208
+Telstra Clayton,73652,1.09,1603,0.0,0.308,False,False,1985,0.0,True,28
+Telstra Clayton,73654,1.642,1477,0.014,0.764,True,False,1985,0.0,True,
+Telstra Clayton,89422,0.945,4053,0.0,0.044,False,False,,0.0,False,278
+Telstra Clayton,90929,0.99,2375,0.181,0.552,True,True,1985,0.0,True,278
+Fujitsu Noble Park North,151950148,0.721,1869,0.579,1.0,True,True,1985,0.0,True,24
+Fujitsu Noble Park North,152324267,1.813,2654,0.414,0.863,True,True,1985,0.0,True,
+Fujitsu Noble Park North,1649987,0.528,171,0.423,0.934,True,True,1985,0.0,True,
+Fujitsu Noble Park North,1669973,1.955,1734,0.233,0.974,True,True,1985,0.0,True,
+Fujitsu Noble Park North,1671231,0.753,2985,0.451,0.881,True,True,1985,0.0,True,238
+Fujitsu Noble Park North,1672553,0.57,623,0.586,0.889,True,True,1985,0.0,True,
+Fujitsu Noble Park North,1679323,0.927,282,0.523,0.944,True,True,1985,0.0,True,84
+Fujitsu Noble Park North,173600408,0.866,4409,0.437,0.653,True,True,1985,0.0,True,330
+Fujitsu Noble Park North,173673559,1.452,3514,0.517,0.864,True,True,1985,0.0,True,110
+Fujitsu Noble Park North,202266219,0.707,3086,0.284,0.921,True,True,1985,0.0,True,62
+Fujitsu Noble Park North,202933602,1.147,620,0.245,0.914,True,True,1985,0.0,True,140
+Fujitsu Noble Park North,206052868,0.569,277,0.536,0.91,True,True,1985,0.0,True,
+Fujitsu Noble Park North,207311445,0.84,2191,0.524,0.959,True,True,1985,0.0,True,92
+Fujitsu Noble Park North,207311772,0.773,2254,0.429,0.8,True,True,1985,0.0,True,76
+Fujitsu Noble Park North,207316191,0.939,2959,0.537,0.945,True,True,1985,0.0,True,376
+Fujitsu Noble Park North,207326202,0.707,4443,0.408,0.57,True,True,1992,0.0,True,178
+Fujitsu Noble Park North,212669707,1.1,2783,0.132,0.93,True,True,1985,0.0,True,100
+Fujitsu Noble Park North,214475717,1.231,3564,0.315,0.592,True,True,1989,0.0,True,84
+Fujitsu Noble Park North,220842341,1.66,4218,0.464,0.794,True,True,1985,0.3,True,
+Fujitsu Noble Park North,220981892,0.517,3970,0.094,0.317,False,False,1996,0.0,True,
+Fujitsu Noble Park North,220981900,0.794,4019,0.016,0.392,False,False,2000,0.0,False,110
+Fujitsu Noble Park North,221313547,1.868,4736,0.136,0.43,True,True,2004,0.0,False,
+Fujitsu Noble Park North,28277,1.156,3718,0.545,0.79,True,True,1993,0.0,True,60
+Fujitsu Noble Park North,425089349,0.684,809,0.469,0.931,True,True,2017.5,0.0,False,184
+Fujitsu Noble Park North,425267212,1.701,1721,0.364,0.564,True,True,1985,0.0,True,
+Fujitsu Noble Park North,426233332,0.89,964,0.454,0.82,True,True,1985,0.0,True,0
+Fujitsu Noble Park North,426855804,1.517,733,0.476,0.775,True,True,1986,0.0,True,
+Fujitsu Noble Park North,432144462,1.276,2413,0.553,0.755,True,True,1985,0.0,True,174
+Fujitsu Noble Park North,44017,0.505,828,0.698,0.942,True,True,1985,0.0,True,
+Fujitsu Noble Park North,452323834,0.723,781,0.539,0.953,True,True,1985,0.0,True,76
+Fujitsu Noble Park North,454350508,1.257,508,0.022,0.449,False,False,2018.5,1.7,False,116
+Fujitsu Noble Park North,454350509,1.738,695,0.323,0.562,True,True,1985,0.2,True,
+Fujitsu Noble Park North,459753770,1.392,3409,0.361,0.585,True,True,1985,0.0,True,264
+Fujitsu Noble Park North,52412405,0.668,3817,0.566,0.774,True,True,1994,0.0,True,114
+Fujitsu Noble Park North,52716323,0.804,4100,0.484,0.618,True,True,1997,0.0,True,122
+Fujitsu Noble Park North,52753160,0.61,1505,0.467,0.824,True,True,1985,0.7,True,
+Fujitsu Noble Park North,579193,1.117,3315,0.497,0.923,True,True,1985,0.0,True,102
+Fujitsu Noble Park North,591310,0.537,2554,0.155,0.843,True,True,1985,0.0,True,
+Fujitsu Noble Park North,77149,1.058,1182,0.391,1.0,True,True,1985,0.0,True,82
+Fujitsu Noble Park North,77150,1.348,1102,0.056,0.949,True,False,1985,0.0,True,60
+Fujitsu Noble Park North,77288,1.293,411,0.359,0.957,True,True,1985,0.0,True,84
+Vocus Mitcham,1505233,0.615,2509,0.579,0.94,True,True,1985,0.0,True,
+Vocus Mitcham,1505398,1.016,628,0.597,0.722,True,True,1985,0.0,True,168
+Vocus Mitcham,1505402,1.177,527,0.428,0.749,True,True,1985,0.0,True,158
+Vocus Mitcham,150613393,1.758,1469,0.419,0.676,True,True,1985,0.0,True,
+Vocus Mitcham,150613456,0.82,1559,0.244,0.987,True,True,1985,0.0,True,240
+Vocus Mitcham,172250725,0.883,1632,0.475,0.725,True,True,1985,0.0,True,244
+Vocus Mitcham,202500417,1.546,4659,0.2,0.24,True,True,1985,0.0,True,
+Vocus Mitcham,206185949,0.631,1282,0.594,0.875,True,True,1985,0.0,True,
+Vocus Mitcham,206668994,1.699,771,0.563,0.735,True,True,1985,0.0,True,
+Vocus Mitcham,58842,0.875,1881,0.512,0.834,True,True,1985,0.0,True,18

@@ -1,0 +1,62 @@
+state,site,address_or_location_used,area_ha,zone_code,open_data_paper,nearmap_paper,reason_or_open_point,comparison_properties_5km,of_these_similar_land_age,nearmap_candidates_5km,nearmap_similar_land_age,land_first_built_on,source
+VIC,Digital Realty MEL10,"98 Radnor Drive, Deer Park (B013)",1.37,IN1Z,likely,likely,Check whether MEL10 and MEL11 are one campus,405,219,226,126,2008,
+VIC,Digital Realty MEL11,"72 Radnor Drive, Deer Park (B014)",1.66,IN1Z,likely,likely,As MEL10,345,168,182,82,2010,
+VIC,Equinix ME1/ME2,"578 Lorimer Street, Port Melbourne (B015)",2.49,C2Z,likely,depends on finding a rebuilt warehouse,Listed as stabilized. Confirm no external works,15,14,10,9,1985,"Equinix Q3 2026 results, 28 October 2026"
+VIC,Equinix ME4,"2 Davis Court, Derrimut (B016)",2.44,IN1Z,likely,likely,Listed as stabilized. Confirm no external works,336,137,199,78,2010,"Equinix Q3 2026 results, 28 October 2026"
+VIC,Dataspace (formerly Fujitsu) Noble Park North,Noble Park North (B018),1.84,C2Z,likely,depends on finding a rebuilt warehouse,Confirm the operator occupies the whole property,39,37,25,24,1987,https://certifiedstrategic.com/insights/dataspace-launch-next-capital-fujitsu-data-centres
+VIC,Telstra Clayton,Clayton (property 468471),3.19,IN1Z,likely,depends on finding a rebuilt warehouse,Needs both authors' approval to add. Confirm data centre is the main use,74,69,43,40,1985,https://centuria.com.au/wp-content/uploads/2021/08/CIP-FY21-Property-Compendium.pdf
+VIC,Vocus Mitcham,Mitcham (B077),1.47,C2Z,likely,depends on finding a rebuilt warehouse,Needs both authors' approval to add. Operation to confirm,10,10,5,5,1985,
+VIC,AirTrunk MEL1,Derrimut (B001),8.69,IN2Z,possible,possible,3.7% of the property newly built on after January 2025,126,53,62,28,2020.5,
+VIC,AWS MEL22,"22 Delivery Drive, Truganina (B063)",3.96,UGZ2,possible,possible,Needs both authors' approval to add. Extension reported under construction in 2025,262,102,152,69,2020.5,https://baxtel.com/data-center/amazon-delivery-dr
+VIC,Microsoft Cawley Road,"Cawley Road, Yarraville",2.24,IN3Z,possible,depends on finding a rebuilt warehouse,Needs both authors' approval to add. Second building fitted out in 2025,218,173,118,95,1985,https://local.microsoft.com/blog/cawley-road-datacentre-construction-overview/
+VIC,NEXTDC M2,Tullamarine (B002),3.85,IN1Z,not expected,not expected,Building work reported. Almost no neighbours on land of similar age,15,2,11,1,2017.5,
+VIC,NEXTDC M3,West Footscray (B003),2.9,IN3Z,not expected,depends on finding a rebuilt warehouse,Building work reported in September 2024. End date not found,153,137,92,81,1985,
+VIC,CDC Brooklyn,Brooklyn (B012),7.36,IN1Z,not expected,not expected,"Second building completed late 2025, third planned",81,4,39,2,2023.5,https://talent-partnership.com/projects/cdc-brooklyn.html
+VIC,STACK MEL01,Truganina (B022),3.53,IN3Z,not expected,not expected,Two more buildings under construction in December 2026,270,100,159,70,2022.5,https://certifiedstrategic.com/maps/melbourne
+VIC,Digital Realty MEL12,"54 Radnor Drive, Deer Park",not tested,not tested,not expected,not expected,Directories disagree on whether it is in service,,,,,,https://datacenterhawk.com/marketplace/providers/digital-realty/54-radnor-drive/mel12
+VIC,"Equinix ME5, Interactive, NEXTDC M1, NTT","Rows B017, B019, B020 and B021",,other zones,excluded,excluded,Outside the listed zones. Described but not compared,,,,,,
+NSW,AirTrunk SYD1,"35 Huntingwood Drive, Huntingwood",7.45,E4,likely,likely,Check whether a second property belongs to the campus. 24 Healey Circuit was not found in the property layer,53,20,27,11,2017.5,https://www.datacenterdynamics.com/en/news/airtrunk-completes-fifth-building-at-130mw-sydney-campus/
+NSW,AirTrunk SYD2,"1 Sirius Road, Lane Cove West",10.57,E4,excluded,excluded,Part under construction,,,,,,
+NSW,CDC Eastern Creek,"17 Roberts Road, Eastern Creek",14.52,IN1,not expected,likely,"Buildings EC5 and EC6 under construction during 2025, reported delivered by September 2026",34,20,17,11,2020.0,https://infratil.com/investors/presentations-investor-days/2026-september-investor-day/cdc-update-september-2026/
+NSW,Digital Realty SYD10,"1-11 Templar Road, Erskine Park",1.83,IN1,likely,likely,Check whether SYD10 and SYD11 are one campus,66,31,28,10,2006,https://www.digitalrealty.com/resources/blog/sydney-data-centers-ai-sovereign-infrastructure
+NSW,Digital Realty SYD11,"15 Templar Road, Erskine Park (property 3589825)",1.65,IN1,likely,likely,As SYD10,62,31,29,14,2018.0,https://www.digitalrealty.com/resources/blog/sydney-data-centers-ai-sovereign-infrastructure
+NSW,DCI SYD01,"90 Peter Brock Drive, Eastern Creek",3.49,IN1,excluded,excluded,SYD02 under construction next door on the same campus,,,,,,https://dcidatacenters.com/news/dci-advances-syd02-expansion-in-sydney-as-key-construction-milestones-near-completion/
+NSW,AWS Eastern Creek,"10 Eastern Creek Drive, Eastern Creek",5.70,IN1,excluded,excluded,Building work reported,,,,,,https://projectleads.com.au/project/512540
+NSW,AWS Smeaton Grange,"42A Bluett Drive, Smeaton Grange",2.11,E4,excluded,excluded,Building work reported,,,,,,https://baxtel.com/campus/amazon-bluett-drive-campus
+NSW,Equinix SY4/SY5,"200 Bourke Road, Alexandria",1.32,E4,possible,depends on finding a rebuilt warehouse,"SY4 listed as stabilized, SY5 as an expansion site",72,67,41,37,1985,"Equinix Q3 2026 results, 28 October 2026"
+NSW,Equinix SY6,"8-14 Egerton Street, Silverwater",1.68,E4,possible,depends on finding a rebuilt warehouse,Listed as an expansion site. Confirm whether external works took place,76,74,42,42,1985,"Equinix Q3 2026 results, 28 October 2026"
+NSW,Equinix SY7,"Lathe Place, Unanderra (Wollongong)",1.86,E5,likely,likely,Listed as stabilized. Only three similar-age warehouse candidates,61,5,36,3,2006,"Equinix Q3 2026 results, 28 October 2026"
+NSW,Dataspace Greystanes,"6 Bellevue Circuit, Pemulwuy",3.85,IN2,likely,depends on finding a rebuilt warehouse,Confirm the operator occupies the whole property. Land layer may read the old quarry as built-up,146,128,68,58,1985,https://certifiedstrategic.com/insights/dataspace-launch-next-capital-fujitsu-data-centres
+NSW,Equinix SY9x,"8A Grand Avenue, Rosehill",2.39,E5,possible,depends on finding a rebuilt warehouse,Second phase opened in 2026. Confirm it was internal,62,1,36,1,2021.5,"Equinix Q3 2026 results, 28 October 2026"
+NSW,Digital Realty SYD14,"16 Lockwood Road, Erskine Park",1.42,IN1,likely,likely,Operating record still needed,60,19,30,10,2021.0,https://baxtel.com/data-center/digital-realty-erskine-park-syd14
+NSW,Microsoft Seven Hills,"57 Station Road, Seven Hills",2.56,E4,excluded,excluded,Building work reported,,,,,,https://www.taylorau.com.au/project-detail/station-road-datacentre
+NSW,AWS William Dean Street,"1 William Dean Street, Eastern Creek",5.43,none returned,excluded,excluded,The zoning service returns no standard zone for this land,,,,,,https://baxtel.com/campus/amazon-william-dean-street-campus
+NSW,Equinix SY3,"47-49 Bourke Road, Alexandria",1.84,E3,possible,depends on finding a rebuilt warehouse,Zone E3. Both authors must decide whether it equals Commercial 2,59,59,35,35,1985,"Equinix Q3 2026 results, 28 October 2026"
+NSW,NEXTDC S3,"2 Broadcast Way, Artarmon",1.24,E3,excluded,excluded,"Building work reported, zone E3",,,,,,
+NSW,Macquarie IC2/IC3,"17-23 Talavera Road, Macquarie Park",2.01,E3,excluded,excluded,"IC3 Super West under construction on the same campus, zone E3",,,,,,
+NSW,Microsoft Kemps Creek,"769 Mamre Road, Kemps Creek",83.17,IN1,excluded,excluded,"Property layer still shows the undivided parent parcel, and building work reported",,,,,,https://local.microsoft.com/blog/kemps-creek-datacentre-overview/
+NSW,NEXTDC S6,"3 Broadcast Way, Artarmon",0.39,E4,excluded,excluded,Under 1 ha,,,,,,
+NSW,Keppel Gore Hill,"5 Broadcast Way, Artarmon",0.67,E4,excluded,excluded,Under 1 ha,,,,,,
+NSW,NEXTDC S1,"4 Eden Park Drive, Macquarie Park",0.97,E2,excluded,excluded,Commercial centre zone and under 1 ha,,,,,,
+NSW,"NEXTDC S4, Horsley Park",Horsley Park,,,excluded,excluded,Belongs to the locked Study B,,,,,,
+ACT,CDC Fyshwick,11 Tom Price Street (Block 7 Section 85),1.23,IZ2,likely,likely,Confirm completion date of the second building,69,7,43,7,2013,https://infratil.com/investors/presentations-investor-days/2026-march-investor-day/cdc-update-march-2026/
+ACT,CDC Hume Two,Tralee Street (Block 103 Section 7),3.29,IZ1,excluded,excluded,"HU6 under construction in the image period. One similar-age warehouse candidate, even within 10 km",11,2,4,1,2017.0,https://infratil.com/investors/presentations-investor-days/2026-march-investor-day/cdc-update-march-2026/
+ACT,CDC Hume One,54 Sheppard Street (Block 31 Section 3),0.82,IZ1,excluded,excluded,This block and its neighbours are each under 1 ha,,,,,,
+ACT,CDC Beard,"Block 25 Section 11, Beard",4.76,NUZ1,excluded,excluded,"Zone NUZ1, not industrial",,,,,,
+ACT,Equinix CA1,"51 Dacre Street, Mitchell (Block 22 Section 47)",1.15,IZ1,likely,depends on finding a rebuilt warehouse,"Corrected: Section 47 Block 22, 51 Dacre Street. Listed as stabilized",25,10,12,6,1997,"Equinix Q3 2026 results, 28 October 2026"
+ACT,ADC Mitchell,"38 Vicars Street, Mitchell (Block 32 Section 38)",0.53,industrial,excluded,excluded,"Corrected: Section 38 Block 32, 0.53 ha. Under 1 ha",,,,,,
+ACT,ADC Fyshwick,105 Gladstone Street (Block 35 Section 37),0.92,IZ2,excluded,excluded,Under 1 ha,,,,,,
+ACT,NEXTDC C1,19 Battye Street (Block 4 Section 75),2.68,CZ5,excluded,excluded,Mixed-use zone,,,,,,
+WA,STACK Perth,"92 Windsor Road, Wangara",1.64,Industrial,excluded,excluded,Corrected: an earlier version said this site passes. It was never built,,,,,,https://baxtel.com/data-center/stack-perth-per01
+WA,Dataspace Malaga,"16 Mulgul Road, Malaga",0.95,Industrial,excluded,excluded,Corrected: 0.95 ha. Under 1 ha,,,,,,
+WA,NEXTDC P1,"4 Millrose Drive, Malaga",0.67,Industrial,excluded,excluded,Under 1 ha,,,,,,
+WA,Pier DC,"1 Martin Place, Canning Vale",0.94,Industrial,excluded,excluded,Just under 1 ha,,,,,,
+WA,Equinix PE2/PE3,"37 Lemnos Street, Shenton Park",8.40,Public purposes,excluded,excluded,Not an industrial zone,,,,,,
+SA,DCI Kidman Park,"340 Findon Road, Kidman Park",not tested,not tested,excluded,excluded,State property boundaries are not open data,,,,,,https://data.sa.gov.au/content/map-viewers-and-portals
+SA,DigiCo Edinburgh,"23 Woomera Avenue, Edinburgh",not tested,not tested,excluded,excluded,State property boundaries are not open data,,,,,,https://data.sa.gov.au/content/map-viewers-and-portals
+QLD,Polaris,"11 Mary Mackenroth Lane, Springfield Central",0.70,not tested,excluded,excluded,Under 1 ha,,,,,,
+QLD,Dataspace Eight Mile Plains,"7 Brandl Street, Eight Mile Plains",0.75,not tested,excluded,excluded,Under 1 ha,,,,,,
+QLD,DigiCo BNE1/BNE2,"2 Cycas Lane, Brisbane Airport",not separable,not tested,excluded,excluded,"Leased area inside one 1,141 ha airport parcel",,,,,,
+TAS,42-24 Derwent Park,Derwent Park,0.16,Light Industrial,excluded,excluded,Under 1 ha,,,,,,
+TAS,DXN Dowsing Point,Dowsing Point,0.82,Particular Purpose,excluded,excluded,Under 1 ha and not an industrial zone,,,,,,
+NT,None listed yet,,,,not tested,not tested,No search done yet,,,,,,

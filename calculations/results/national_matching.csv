@@ -1,0 +1,29 @@
+site,dc_land_age,candidates_5km,similar_10yr_5km,similar_10yr_with_10km_fallback,opt_own_similar_10yr_m2,opt_own_similar_10yr_m4,opt_own_similar_10yr_m6,opt_own_similar_15yr_m2,opt_own_strict_overture_10yr_m2,opt_own_any_age_m6
+AWS MEL22,2021.0,148,66,66,2,4,6,2,2,6
+AirTrunk MEL1,2021.0,58,27,27,2,4,6,2,2,6
+AirTrunk SYD1,2018.0,25,9,9,2,4,6,2,2,6
+CDC Brooklyn,2024.0,35,2,2,2,2,2,2,1,6
+CDC Eastern Creek,2020.5,16,10,10,2,4,6,2,2,6
+CDC Fyshwick,2013.0,42,6,20,2,4,6,2,2,6
+CDC Hume Two,2017.5,4,1,1,1,1,1,1,0,6
+Dataspace Greystanes,1985.0,66,57,57,2,4,6,2,2,6
+Digital Realty MEL10,2008.0,217,115,115,2,4,6,2,2,6
+Digital Realty MEL11,2010.0,173,78,78,2,4,6,2,2,6
+Digital Realty SYD10,2006.0,28,10,10,2,4,6,2,2,6
+Digital Realty SYD11,2018.5,28,14,14,2,4,6,2,2,6
+Digital Realty SYD14,2021.5,26,10,10,2,4,6,2,2,6
+Equinix CA1,1997.0,10,5,5,2,4,5,2,2,6
+Equinix ME1/ME2,1985.0,9,9,9,2,4,6,2,2,6
+Equinix ME4,2010.0,190,73,73,2,4,6,2,2,6
+Equinix SY3,1985.0,35,35,35,2,4,6,2,2,6
+Equinix SY4/SY5,1985.0,41,38,38,2,4,6,2,2,6
+Equinix SY6,1985.0,40,40,40,2,4,6,2,2,6
+Equinix SY7,2006.0,35,2,2,2,2,2,2,2,6
+Equinix SY9x,2022.0,34,1,1,1,1,1,1,0,6
+Fujitsu Noble Park North,1987.0,24,23,23,2,4,6,2,2,6
+Microsoft Cawley Road,1985.0,110,89,89,2,4,6,2,2,6
+NEXTDC M2,2018.0,10,1,1,1,1,1,1,1,6
+NEXTDC M3,1985.0,87,76,76,2,4,6,2,2,6
+STACK MEL01,2023.0,151,68,68,2,4,6,2,2,6
+Telstra Clayton,1985.0,42,40,40,2,4,6,2,2,6
+Vocus Mitcham,1985.0,4,4,17,2,4,6,2,2,6

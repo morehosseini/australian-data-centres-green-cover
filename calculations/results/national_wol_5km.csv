@@ -1,0 +1,2 @@
+site,radius_km,area_ha,building_cover_open_data,wsf_built_up_share,street_edge_m,export_megapixels,export_tiles_50mp,land_first_built_on,after_jan_2025_pct,from_jan_2025_pct,same_zone_and_size,open_data_neighbours,open_data_neighbours_strict_overture,kept_only_by_wsf,open_data_similar_age,nearmap_candidates,nearmap_candidates_strict_overture,nearmap_similar_age
+Equinix SY7,5.0,1.86,0.02,0.75,122,6.2,1,2006,0.0,0.0,69,59,49,10,3,35,28,2

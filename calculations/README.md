@@ -1,0 +1,54 @@
+# Hardened v3.0 Calculations & Reproducible Snapshot Pipeline
+
+This folder contains the self-contained, deterministic Python 3.12 calculation suite backing **Paper 1 (`01_Protocol_Paper1_Open_Data_v3.md`)** and **Paper 2 (`02_Protocol_Paper2_Nearmap_v3.md`)**.
+
+**Pre-registration compliance:** No script opens any Nearmap photograph or reads any Sentinel-2 reflectance/NDVI or NSW vegetation value on any study or comparison property. All numbers reflect cadastral geometry, planning zones, official road reserves, Overture `2026-12-16.0` building/road footprints, DLR World Settlement Footprint land-first-built-on dates, STAC scene-date/cloud metadata, and synthetic statistical simulations.
+
+## Single-Command Execution
+
+```bash
+# Run full pipeline (fetches & freezes snapshots on first run; replays from snapshots thereafter)
+python run_v3_pipeline.py --mode auto
+
+# Strict offline replay from frozen SHA-256-verified snapshots (zero network calls)
+python run_v3_pipeline.py --mode offline
+
+# Run automated unit & regression verification suite
+python test_v3_suite.py
+```
+
+Environment variables (all optional, with standalone repo-local defaults):
+- `DC_INPUTS_DIR`: defaults to `./data/inputs` (contains `Barns_DCTP_24575072_sites.csv`, `dc_exclusion_register.csv`, `dc_exclusion_footprints.geojson`, and `snapshot_manifest.sha256`—zero dependency on parent directories).
+- `DC_RESULTS_DIR`: defaults to `./results`.
+- `DC_SNAPSHOTS_DIR`: defaults to `~/.cache/australian_dc_protocol_v3/snapshots` (reboot-persistent macOS user cache outside OneDrive sync, while tracking every file's SHA-256 hash in `data/inputs/snapshot_manifest.sha256`).
+
+## Script Inventory & Key v3 Fixes
+
+| Script | Role | Key v3 Defects Resolved | Outputs |
+|---|---|---|---|
+| `common.py` | Shared geospatial, paginated WFS/ArcGIS, & JSON snapshot layer | Eliminates `../Source_documents` parent paths, 5,000-feature WFS aborts, unverified ArcGIS pagination, and `pickle` caches (`P1-REP-02`, `P2-REP-01`, `P2-REP-02`) | `snapshot_manifest.sha256` |
+| `building_age.py` | DLR WSF Evolution (1985–2015) + WSF Tracker (2016.5–2026.0) land dating | Fixes 0.5-yr shift (`2016.5 + (m-1)/2`), separates `after_jan_2025_pct` (`m>=19`) from `from_jan_2025_pct` (`m>=18`), and resolves multi-tile 2°×2° boundaries dynamically (`P1-REP-03`, `P2-ROB-02`) | Imported by `16` |
+| `build_dc_exclusion_register.py` | Stage 0: 3-source national DC exclusion register | Replaces 19 unlabelled coordinate tuples with all 48 curated VIC/NSW/ACT sites + 137 Barns DCs resolved to cadastral parcel footprints (`P1-REP-05`, `P2-ROB-02`) | `dc_exclusion_register.csv`, `dc_exclusion_footprints.geojson` |
+| `station_generator.py` | Paper 2 QGIS street-station & 200-cell interior generator | MultiPolygon clockwise concatenation, `[30, 100]` stations from 1 seeded start, bisector normals + inward corner clipping, and strictly `200` equal-area interior cells (`P2-RPT-04`, `P2-RPT-05`) | Imported by `08`, `16`, & Paper 2 prep |
+| `16_national_neighbours.py` | National comparator, building, road-reserve frontage, & age pipeline | Dynamic unclipped Overture `BOX`, official VIC/NSW/ACT road-reserve street frontage (`Vocus Mitcham` restored ~30 m), Wyndham-only `UGZ2`, dominant-area split-zone rule, deterministic strata dedup, strict-Overture column, & `16_log.txt` (`P1-REP-04`, `P2-ROB-01`) | `national_*_{5,10}km.csv`, `national_candidates_*.csv`, `16_log.txt` |
+| `17_sydney_check_blocks.py` | Paper 1 Check 2 Greater Sydney industrial blocks | Excludes all 24 NSW sites + Barns NSW DCs (`>5.2 km`), restricts zones to `IN1/IN2/IN3/E4/E5` (drops `IN4`/`DM`), saves `17_log.txt` (`P1-REP-06`) | `sydney_check_blocks.csv`, `17_log.txt` |
+| `20_national_image_dates.py` | Sentinel-2 clear-date audit across all regions & validation windows | Adds `melw`/`melc`/`mele`, all Sydney Check 2 SA3s, two-summer Check 2 window (`>=8` clear dates), and 2019 `>=5`-date Check 1 calibration window (`P1-RPT-05`, `P1-ROB-02`) | `national_image_dates.csv`, `20_log.txt` |
+| `21_national_matching.py` | Paper 2 globally optimal warehouse allocation | Minimum-cost bipartite matching (`linear_sum_assignment`) across 5 km + 10 km fallback, `±10 yr`, `±15 yr`, and `strict_overture` tiers (`P2-ROB-04`) | `national_matching.csv`, `national_optimal_pairs_m2.csv`, `21_log.txt` |
+| `22_national_validation_overlap.py` | Paper 1 Check 1 City of Melbourne validation parcel audit | Excludes all 3-source VIC DCs and all 14 tested VIC comparator pools (no hardcoded `DROP` leak) (`P1-REP-06`) | `melbourne_validation_properties.csv`, `22_log.txt` |
+| `08_point_sampling.py` | Paper 2 Part 2 point-sampling & roof sub-denominator SE simulation | Exact 200/400 equal-area interior cells + roof (`~35%`) and open-ground (`~65%`) sub-denominator SEs (`P2-RPT-04`) | `point_sampling.csv`, `08_log.txt` |
+| `18_planting_depth.py` | Paper 2 Part 1 planting-depth bias, offset, & shadow simulation | Removes `-0.05 m` flip artifact; simulates systematic `±0.3/0.5 m` boundary offset and 15% tree-shadow censoring (`P2-ROB-05`) | `planting_depth.csv`, `18_log.txt` |
+| `19_national_precision.py` | Single-command baseline & clustered/pool-overlap MDE simulation | Removes 5-part manual sharding; models operator random effects (`ICC = 0.20, 0.30`), Type-I inflation, & size-calibrated (`alpha=0.05`) operator MDEs (`P1-ROB-03`, `P2-ROB-04`) | `national_precision.csv`, `19_log.txt` |
+| `23_stratified_90_audit_sample.py` | Seeded 90-parcel stratified open-record industrial use sampler | Draws `30` VIC + `30` NSW + `30` ACT unique comparators stratified across `Overture >= 10%` vs `WSF-only` with Horvitz–Thompson weights (`P1-RPT-04`) | `../09_Stratified_90_Property_Audit_Sheet.csv`, `23_log.txt` |
+| `analysis_inference.py` | Pre-tested OSF inference & Sentinel-2 masking engine | Order-invariant simultaneous bipartite spatial-null rank test, `Spring − Summer` z-scores, S2 20 m cloud dilation / water / bright-roof mask, Check 1 Bland–Altman gate, and Paper 2 exact `3^n` test + rater bias trigger | Verified by `test_v3_suite.py` |
+| `run_v3_pipeline.py` | Master end-to-end CLI & `03_Master_Site_Disposition_v3.csv` builder | Orchestrates Stages 0–6, updates master site table, and writes `runtime_manifest.json` (`P1-REP-01`, `P2-REP-01`) | `runtime_manifest.json`, `../03_Master_Site_Disposition_v3.csv` |
+| `run_paper1_analysis.py` | Pre-registration-locked Paper 1 Gate 4 & Gate 5 orchestrator (SASBE) | Fail-closed OSF registration guard (`--confirm-osf-registered`), `--dry-run` inventory, `evaluate_audit_90_decision`, Gate 4 collection-agreement check, & complete Gate 5 inference/sensitivity/claim-governance suite | `paper1_execution_plan.json`, `gate4_check_report.json`, `gate5_paper1_results.json` |
+| `24_literature_screening.py` | Deterministic Gate 1 Scopus/WoS deduplication & PRISMA audit | Verifies SHA-256 hashes of raw exports & screenshots, deduplicates `604` → `385` unique records, separates `195` data-archive false positives, & exports `8`-study peer-reviewed shortlist | `../data/literature_search_log.csv`, `../data/literature_deduplicated_385.csv`, `../data/literature_relevant_shortlist.csv`, `../data/literature_prisma_summary.json` |
+| `25_audit_90_merge_and_evaluate.py` | Deterministic Gate 2 90-parcel audit merge & HT-weighted rule | Merges `09_Audit_90_Reza_Coded.csv` into `09_Stratified_90_Property_Audit_Sheet.csv`, computes unweighted & Horvitz-Thompson fail rates, & evaluates `built_overture_strict` promotion | `../09_Stratified_90_Property_Audit_Sheet.csv`, `results/audit_90_summary.json` |
+| `s2_extractor.py` | Reproducible Sentinel-2 COG batch extractor (`v3.2`) | Scene-first `12 km × 12 km` cluster-bbox COG streaming, authoritative native GeoTIFF `scales`/`offsets` scaling (fixes legacy Element 84 `l2a` `_1_L2A` STAC offset bug), `analysis_inference.build_sentinel2_valid_mask`, exact polygon-pixel intersection area weights, and `≥90%` clear-area gate | Imported by `26`–`28` & Gate 5 |
+| `26_gate4_check1_melbourne.py` | Gate 4 Check 1: Melbourne `37` strict zero-leakage parcels | Seeded 50:50 `Fold A`/`Fold B` split (`seed=20190203`), `25 cm` CIR (`FalseColourComposite_190303.tif`) + ArborCarbon `tree-canopies-2019`, pure endmember vs `Fold A` calibration, & `2019–20` `l2a` PB `02.xx` vs `c1-l2a` PB `05.00` Bland–Altman gate | `results/check1_melbourne_parcels.csv`, `results/check1_l2a_vs_c1.csv`, `results/check1_melbourne_summary.json` |
+| `27_gate4_check2_sydney.py` | Gate 4 Check 2: Greater Sydney `60` clean blocks (`>5.22 km`) | Two-summer (`2021–22 + 2022–23`) `c1-l2a` (`60/60 ≥8` valid dates) tested out-of-region with Melbourne pure endmembers against NSW 2022 `All_Veg_Percentage` & `Canopy_Percentage` | `results/check2_sydney_blocks.csv`, `results/check2_sydney_summary.json` |
+| `28_gate4_check3_canberra.py` | Gate 4 Check 3: Canberra `20` zero-leakage `IZ1/IZ2` blocks | Seeded `20` of `28` strictly non-comparator ACT blocks (`seed=20270227`) validated against `ACT_BLOCKS_CANOPY_COVER_2020`, stratified by `built_overture_strict` (`Overture ≥ 10%`) vs unbuilt paddocks | `results/check3_canberra_blocks.csv`, `results/check3_canberra_summary.json` |
+| `29_gate4_consolidate_report.py` | Gate 4 OSF-unlocked consolidation & checksum report | Runs `run_paper1_analysis.py --stage gate4`, archives unscored `check1_foldB_500pt_sample.csv`, locks Gate 5 pure endmembers (`0.0376 / 0.8454`), & writes master Gate 4 report | `results/gate4_check_report.json`, `results/check1_foldB_500pt_sample.csv` |
+| `30_gate5_extract_s2.py` | Gate 5 Step 1: 3-season Sentinel-2 parcel extraction (`N = 19` DCs + `1,522` comparators + `2` merged campuses) | Reconstructs `1,543` unique parcels offline from snapshots, streams `Summer 2025–26`, `Spring 2025`, and `Summer 2024–25` `sentinel-2-c1-l2a`, applies locked pure endmembers (`0.0376 / 0.8454`), & logs below-min-date drops | `results/gate5_unique_parcels_s2.csv`, `results/gate5_sentinel2_parcel_medians.csv`, `results/gate5_merged_campuses_s2.csv`, `results/gate5_10km_fallback_s2.csv`, `results/gate5_dropped_low_date_parcels.csv` |
+| `31_gate5_extract_lidar_canopy.py` | Gate 5 Step 2: Open Government LiDAR `>3 m` woody canopy extraction | Extracts NSW 2022 MMB (`8` Greater Sydney sites), ACT 2020 cadastral-block LiDAR (`2` ACT sites), & City of Melbourne 2021 tree-crown polygons (`ME1/ME2`) with snapshot caching | `results/gate5_lidar_woody_canopy.csv`, `results/gate5_lidar_summary.json` |
+| `32_gate5_full_inference_and_sensitivities.py` | Gate 5 Step 3: Full OSF-locked inference, sensitivity matrix, & LiDAR contrast | Runs `run_paper1_analysis.py --stage gate5`, plus `S4` merged campuses, frame subsets (`n=15` likely-only, drop `C2Z/E3`, `v1.1`), `D1–D4`, bootstrap 95% CIs, LiDAR bipartite test, & 19-site table | `results/gate5_paper1_results.json`, `results/gate5_complete_analysis.json`, `results/gate5_site_profiles.csv` |

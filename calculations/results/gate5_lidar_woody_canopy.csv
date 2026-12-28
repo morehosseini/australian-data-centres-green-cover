@@ -1,0 +1,690 @@
+site,state,operator,role,property_id,built_overture_strict,lidar_source,coverage_frac,woody_canopy_gt3m_pct,low_veg_0_3m_pct,all_veg_lidar_pct
+AirTrunk SYD1,NSW,AirTrunk,dc,4309830,True,NSW_DPHI_2022_MMB,1.0,19.8,12.54,32.34
+AirTrunk SYD1,NSW,AirTrunk,comparator,2169474,True,NSW_DPHI_2022_MMB,1.0,4.37,2.14,6.51
+AirTrunk SYD1,NSW,AirTrunk,comparator,2174087,True,NSW_DPHI_2022_MMB,1.0,6.69,4.27,10.96
+AirTrunk SYD1,NSW,AirTrunk,comparator,2174686,False,NSW_DPHI_2022_MMB,1.0,6.36,3.61,9.97
+AirTrunk SYD1,NSW,AirTrunk,comparator,2185043,True,NSW_DPHI_2022_MMB,1.0,4.75,11.04,15.79
+AirTrunk SYD1,NSW,AirTrunk,comparator,2185051,True,NSW_DPHI_2022_MMB,0.9842,6.69,4.27,10.96
+AirTrunk SYD1,NSW,AirTrunk,comparator,2189056,True,NSW_DPHI_2022_MMB,1.0,12.98,5.842,18.822
+AirTrunk SYD1,NSW,AirTrunk,comparator,2189119,True,NSW_DPHI_2022_MMB,1.0,4.25,5.95,10.2
+AirTrunk SYD1,NSW,AirTrunk,comparator,2189829,True,NSW_DPHI_2022_MMB,1.0,15.02,9.86,24.88
+AirTrunk SYD1,NSW,AirTrunk,comparator,2241982,False,NSW_DPHI_2022_MMB,1.0,18.43,10.27,28.7
+AirTrunk SYD1,NSW,AirTrunk,comparator,2386671,True,NSW_DPHI_2022_MMB,1.0,5.85,4.79,10.64
+AirTrunk SYD1,NSW,AirTrunk,comparator,2386691,False,NSW_DPHI_2022_MMB,1.0,7.864,8.131,15.995
+AirTrunk SYD1,NSW,AirTrunk,comparator,2386709,True,NSW_DPHI_2022_MMB,1.0,7.87,8.13,16.0
+AirTrunk SYD1,NSW,AirTrunk,comparator,2462262,True,NSW_DPHI_2022_MMB,1.0,12.19,18.18,30.37
+AirTrunk SYD1,NSW,AirTrunk,comparator,2820707,True,NSW_DPHI_2022_MMB,0.9935,15.02,9.86,24.88
+AirTrunk SYD1,NSW,AirTrunk,comparator,2954320,True,NSW_DPHI_2022_MMB,0.9968,15.735,10.771,26.505
+AirTrunk SYD1,NSW,AirTrunk,comparator,2981280,True,NSW_DPHI_2022_MMB,1.0,6.35,3.34,9.69
+AirTrunk SYD1,NSW,AirTrunk,comparator,2983580,True,NSW_DPHI_2022_MMB,1.0,10.46,7.11,17.57
+AirTrunk SYD1,NSW,AirTrunk,comparator,3065677,True,NSW_DPHI_2022_MMB,1.0,5.93,6.41,12.34
+AirTrunk SYD1,NSW,AirTrunk,comparator,3065697,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+AirTrunk SYD1,NSW,AirTrunk,comparator,3072557,True,NSW_DPHI_2022_MMB,1.0,10.44,10.78,21.22
+AirTrunk SYD1,NSW,AirTrunk,comparator,3123932,True,NSW_DPHI_2022_MMB,1.0,5.93,6.41,12.34
+AirTrunk SYD1,NSW,AirTrunk,comparator,3156595,True,NSW_DPHI_2022_MMB,1.0,10.46,7.11,17.57
+AirTrunk SYD1,NSW,AirTrunk,comparator,3277832,True,NSW_DPHI_2022_MMB,1.0,10.44,10.78,21.22
+AirTrunk SYD1,NSW,AirTrunk,comparator,3308377,True,NSW_DPHI_2022_MMB,1.0,15.47,5.31,20.78
+AirTrunk SYD1,NSW,AirTrunk,comparator,3327443,True,NSW_DPHI_2022_MMB,1.0,2.49,15.92,18.41
+AirTrunk SYD1,NSW,AirTrunk,comparator,3420056,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+AirTrunk SYD1,NSW,AirTrunk,comparator,3427772,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+AirTrunk SYD1,NSW,AirTrunk,comparator,3468069,True,NSW_DPHI_2022_MMB,1.0,5.51,8.1,13.61
+AirTrunk SYD1,NSW,AirTrunk,comparator,3479850,True,NSW_DPHI_2022_MMB,1.0,5.93,6.41,12.34
+AirTrunk SYD1,NSW,AirTrunk,comparator,3507712,True,NSW_DPHI_2022_MMB,1.0,5.51,12.9,18.41
+AirTrunk SYD1,NSW,AirTrunk,comparator,3549802,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+AirTrunk SYD1,NSW,AirTrunk,comparator,3564936,True,NSW_DPHI_2022_MMB,1.0,2.4,2.63,5.03
+AirTrunk SYD1,NSW,AirTrunk,comparator,3632951,True,NSW_DPHI_2022_MMB,1.0,2.4,2.63,5.03
+AirTrunk SYD1,NSW,AirTrunk,comparator,3657137,True,NSW_DPHI_2022_MMB,0.9947,5.51,12.9,18.41
+AirTrunk SYD1,NSW,AirTrunk,comparator,3669689,True,NSW_DPHI_2022_MMB,1.0,1.242,9.87,11.112
+AirTrunk SYD1,NSW,AirTrunk,comparator,3698943,True,NSW_DPHI_2022_MMB,1.0,4.55,9.3,13.85
+AirTrunk SYD1,NSW,AirTrunk,comparator,3841688,True,NSW_DPHI_2022_MMB,1.0,5.51,12.9,18.41
+AirTrunk SYD1,NSW,AirTrunk,comparator,3866929,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+AirTrunk SYD1,NSW,AirTrunk,comparator,3866930,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+AirTrunk SYD1,NSW,AirTrunk,comparator,3906667,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+AirTrunk SYD1,NSW,AirTrunk,comparator,3918315,True,NSW_DPHI_2022_MMB,1.0,2.26,7.35,9.61
+AirTrunk SYD1,NSW,AirTrunk,comparator,3918319,True,NSW_DPHI_2022_MMB,1.0,4.21,9.78,13.99
+AirTrunk SYD1,NSW,AirTrunk,comparator,3945793,True,NSW_DPHI_2022_MMB,1.0,5.51,12.9,18.41
+AirTrunk SYD1,NSW,AirTrunk,comparator,4174528,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+AirTrunk SYD1,NSW,AirTrunk,comparator,4174529,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+AirTrunk SYD1,NSW,AirTrunk,comparator,4345113,True,NSW_DPHI_2022_MMB,1.0,4.25,5.95,10.2
+AirTrunk SYD1,NSW,AirTrunk,comparator,4510220,True,NSW_DPHI_2022_MMB,1.0,2.19,4.55,6.74
+AirTrunk SYD1,NSW,AirTrunk,comparator,4510352,True,NSW_DPHI_2022_MMB,1.0,16.591,13.709,30.301
+Dataspace Greystanes,NSW,Dataspace,dc,3613081,True,NSW_DPHI_2022_MMB,1.0,2.37,12.45,14.82
+Dataspace Greystanes,NSW,Dataspace,comparator,2174087,True,NSW_DPHI_2022_MMB,1.0,6.69,4.27,10.96
+Dataspace Greystanes,NSW,Dataspace,comparator,2185043,True,NSW_DPHI_2022_MMB,1.0,4.75,11.04,15.79
+Dataspace Greystanes,NSW,Dataspace,comparator,2185051,True,NSW_DPHI_2022_MMB,0.9842,6.69,4.27,10.96
+Dataspace Greystanes,NSW,Dataspace,comparator,2189052,True,NSW_DPHI_2022_MMB,1.0,6.35,3.34,9.69
+Dataspace Greystanes,NSW,Dataspace,comparator,2189056,True,NSW_DPHI_2022_MMB,1.0,12.98,5.842,18.822
+Dataspace Greystanes,NSW,Dataspace,comparator,2189829,True,NSW_DPHI_2022_MMB,1.0,15.02,9.86,24.88
+Dataspace Greystanes,NSW,Dataspace,comparator,2238084,True,NSW_DPHI_2022_MMB,1.0,7.98,23.26,31.24
+Dataspace Greystanes,NSW,Dataspace,comparator,2238086,True,NSW_DPHI_2022_MMB,1.0,7.98,23.26,31.24
+Dataspace Greystanes,NSW,Dataspace,comparator,2241600,True,NSW_DPHI_2022_MMB,1.0,15.023,9.858,24.882
+Dataspace Greystanes,NSW,Dataspace,comparator,2383081,True,NSW_DPHI_2022_MMB,0.9881,2.51,12.85,15.36
+Dataspace Greystanes,NSW,Dataspace,comparator,2385140,True,NSW_DPHI_2022_MMB,0.9956,4.19,3.58,7.77
+Dataspace Greystanes,NSW,Dataspace,comparator,2386456,True,NSW_DPHI_2022_MMB,1.0,7.56,11.45,19.01
+Dataspace Greystanes,NSW,Dataspace,comparator,2386670,True,NSW_DPHI_2022_MMB,1.0,5.85,4.79,10.64
+Dataspace Greystanes,NSW,Dataspace,comparator,2386690,True,NSW_DPHI_2022_MMB,1.0,4.55,9.3,13.85
+Dataspace Greystanes,NSW,Dataspace,comparator,2386691,False,NSW_DPHI_2022_MMB,1.0,7.864,8.131,15.995
+Dataspace Greystanes,NSW,Dataspace,comparator,2386692,True,NSW_DPHI_2022_MMB,1.0,7.87,8.13,16.0
+Dataspace Greystanes,NSW,Dataspace,comparator,2386694,False,NSW_DPHI_2022_MMB,1.0,7.87,8.13,16.0
+Dataspace Greystanes,NSW,Dataspace,comparator,2386708,True,NSW_DPHI_2022_MMB,1.0,7.87,8.13,16.0
+Dataspace Greystanes,NSW,Dataspace,comparator,2386709,True,NSW_DPHI_2022_MMB,1.0,7.87,8.13,16.0
+Dataspace Greystanes,NSW,Dataspace,comparator,2386713,True,NSW_DPHI_2022_MMB,1.0,7.87,8.13,16.0
+Dataspace Greystanes,NSW,Dataspace,comparator,2386714,True,NSW_DPHI_2022_MMB,1.0,7.87,8.13,16.0
+Dataspace Greystanes,NSW,Dataspace,comparator,2389327,True,NSW_DPHI_2022_MMB,1.0,4.55,9.294,13.844
+Dataspace Greystanes,NSW,Dataspace,comparator,2391650,True,NSW_DPHI_2022_MMB,1.0,5.85,4.79,10.64
+Dataspace Greystanes,NSW,Dataspace,comparator,2391651,True,NSW_DPHI_2022_MMB,1.0,5.85,4.79,10.64
+Dataspace Greystanes,NSW,Dataspace,comparator,2391654,True,NSW_DPHI_2022_MMB,1.0,4.65,5.51,10.16
+Dataspace Greystanes,NSW,Dataspace,comparator,2395971,True,NSW_DPHI_2022_MMB,1.0,4.63,7.59,12.22
+Dataspace Greystanes,NSW,Dataspace,comparator,2395972,True,NSW_DPHI_2022_MMB,1.0,3.672,6.772,10.444
+Dataspace Greystanes,NSW,Dataspace,comparator,2395977,True,NSW_DPHI_2022_MMB,1.0,3.01,2.37,5.38
+Dataspace Greystanes,NSW,Dataspace,comparator,2396009,True,NSW_DPHI_2022_MMB,1.0,3.01,2.37,5.38
+Dataspace Greystanes,NSW,Dataspace,comparator,2396010,True,NSW_DPHI_2022_MMB,1.0,3.04,3.084,6.124
+Dataspace Greystanes,NSW,Dataspace,comparator,2396700,True,NSW_DPHI_2022_MMB,1.0,2.79,3.21,6.0
+Dataspace Greystanes,NSW,Dataspace,comparator,2412055,True,NSW_DPHI_2022_MMB,0.9986,4.183,3.596,7.779
+Dataspace Greystanes,NSW,Dataspace,comparator,2412057,True,NSW_DPHI_2022_MMB,0.9999,4.187,3.588,7.774
+Dataspace Greystanes,NSW,Dataspace,comparator,2412058,True,NSW_DPHI_2022_MMB,0.9994,4.182,3.598,7.78
+Dataspace Greystanes,NSW,Dataspace,comparator,2412059,True,NSW_DPHI_2022_MMB,0.9995,4.186,3.59,7.776
+Dataspace Greystanes,NSW,Dataspace,comparator,2412060,True,NSW_DPHI_2022_MMB,0.9999,4.189,3.582,7.771
+Dataspace Greystanes,NSW,Dataspace,comparator,2412065,True,NSW_DPHI_2022_MMB,0.9984,4.188,3.585,7.773
+Dataspace Greystanes,NSW,Dataspace,comparator,2412074,True,NSW_DPHI_2022_MMB,0.9993,4.186,3.59,7.776
+Dataspace Greystanes,NSW,Dataspace,comparator,2412075,True,NSW_DPHI_2022_MMB,0.9999,4.187,3.588,7.774
+Dataspace Greystanes,NSW,Dataspace,comparator,2412078,True,NSW_DPHI_2022_MMB,1.0,4.545,9.287,13.832
+Dataspace Greystanes,NSW,Dataspace,comparator,2412079,True,NSW_DPHI_2022_MMB,1.0,3.65,3.875,7.525
+Dataspace Greystanes,NSW,Dataspace,comparator,2412080,True,NSW_DPHI_2022_MMB,1.0,3.649,3.879,7.528
+Dataspace Greystanes,NSW,Dataspace,comparator,2412088,False,NSW_DPHI_2022_MMB,1.0,4.693,4.563,9.257
+Dataspace Greystanes,NSW,Dataspace,comparator,2412089,True,NSW_DPHI_2022_MMB,1.0,1.797,1.554,3.351
+Dataspace Greystanes,NSW,Dataspace,comparator,2412169,True,NSW_DPHI_2022_MMB,1.0,4.9,10.17,15.07
+Dataspace Greystanes,NSW,Dataspace,comparator,2412170,True,NSW_DPHI_2022_MMB,1.0,4.9,10.17,15.07
+Dataspace Greystanes,NSW,Dataspace,comparator,2412211,True,NSW_DPHI_2022_MMB,1.0,4.64,3.1,7.74
+Dataspace Greystanes,NSW,Dataspace,comparator,2412213,True,NSW_DPHI_2022_MMB,1.0,4.64,3.1,7.74
+Dataspace Greystanes,NSW,Dataspace,comparator,2427668,True,NSW_DPHI_2022_MMB,1.0,2.79,3.21,6.0
+Dataspace Greystanes,NSW,Dataspace,comparator,2427669,True,NSW_DPHI_2022_MMB,1.0,2.79,3.21,6.0
+Dataspace Greystanes,NSW,Dataspace,comparator,2427676,False,NSW_DPHI_2022_MMB,1.0,4.64,3.1,7.74
+Dataspace Greystanes,NSW,Dataspace,comparator,2428012,True,NSW_DPHI_2022_MMB,1.0,2.56,4.967,7.527
+Dataspace Greystanes,NSW,Dataspace,comparator,2428034,True,NSW_DPHI_2022_MMB,1.0,5.34,10.6,15.94
+Dataspace Greystanes,NSW,Dataspace,comparator,2435596,True,NSW_DPHI_2022_MMB,1.0,6.77,15.79,22.56
+Dataspace Greystanes,NSW,Dataspace,comparator,2435597,True,NSW_DPHI_2022_MMB,1.0,6.77,15.79,22.56
+Dataspace Greystanes,NSW,Dataspace,comparator,2435599,True,NSW_DPHI_2022_MMB,1.0,8.32,8.29,16.61
+Dataspace Greystanes,NSW,Dataspace,comparator,2435600,True,NSW_DPHI_2022_MMB,1.0,8.32,8.29,16.61
+Dataspace Greystanes,NSW,Dataspace,comparator,2435601,True,NSW_DPHI_2022_MMB,1.0,8.32,8.29,16.61
+Dataspace Greystanes,NSW,Dataspace,comparator,2435615,True,NSW_DPHI_2022_MMB,1.0,8.32,8.29,16.61
+Dataspace Greystanes,NSW,Dataspace,comparator,2438226,True,NSW_DPHI_2022_MMB,1.0,8.32,8.29,16.61
+Dataspace Greystanes,NSW,Dataspace,comparator,2447292,True,NSW_DPHI_2022_MMB,1.0,9.82,6.42,16.24
+Dataspace Greystanes,NSW,Dataspace,comparator,2449015,True,NSW_DPHI_2022_MMB,1.0,5.28,5.75,11.03
+Dataspace Greystanes,NSW,Dataspace,comparator,2449026,True,NSW_DPHI_2022_MMB,1.0,3.66,6.89,10.55
+Dataspace Greystanes,NSW,Dataspace,comparator,2450266,True,NSW_DPHI_2022_MMB,1.0,7.62,7.27,14.89
+Dataspace Greystanes,NSW,Dataspace,comparator,2450298,True,NSW_DPHI_2022_MMB,1.0,4.25,8.13,12.38
+Dataspace Greystanes,NSW,Dataspace,comparator,2455139,True,NSW_DPHI_2022_MMB,1.0,3.94,4.08,8.02
+Dataspace Greystanes,NSW,Dataspace,comparator,2455392,True,NSW_DPHI_2022_MMB,1.0,7.62,9.53,17.15
+Dataspace Greystanes,NSW,Dataspace,comparator,2455394,True,NSW_DPHI_2022_MMB,1.0,9.82,6.42,16.24
+Dataspace Greystanes,NSW,Dataspace,comparator,2455480,True,NSW_DPHI_2022_MMB,1.0,8.32,8.29,16.61
+Dataspace Greystanes,NSW,Dataspace,comparator,2459563,True,NSW_DPHI_2022_MMB,1.0,2.21,5.51,7.72
+Dataspace Greystanes,NSW,Dataspace,comparator,2460651,True,NSW_DPHI_2022_MMB,1.0,7.19,8.59,15.78
+Dataspace Greystanes,NSW,Dataspace,comparator,2461971,True,NSW_DPHI_2022_MMB,1.0,7.62,9.53,17.15
+Dataspace Greystanes,NSW,Dataspace,comparator,2461976,True,NSW_DPHI_2022_MMB,1.0,5.28,5.75,11.03
+Dataspace Greystanes,NSW,Dataspace,comparator,2462262,True,NSW_DPHI_2022_MMB,1.0,12.19,18.18,30.37
+Dataspace Greystanes,NSW,Dataspace,comparator,2463170,True,NSW_DPHI_2022_MMB,1.0,11.48,9.92,21.4
+Dataspace Greystanes,NSW,Dataspace,comparator,2463174,True,NSW_DPHI_2022_MMB,1.0,11.48,9.92,21.4
+Dataspace Greystanes,NSW,Dataspace,comparator,2463175,True,NSW_DPHI_2022_MMB,0.997,11.48,9.92,21.4
+Dataspace Greystanes,NSW,Dataspace,comparator,2463180,True,NSW_DPHI_2022_MMB,1.0,8.18,3.12,11.3
+Dataspace Greystanes,NSW,Dataspace,comparator,2463190,True,NSW_DPHI_2022_MMB,1.0,4.66,4.99,9.65
+Dataspace Greystanes,NSW,Dataspace,comparator,2463191,True,NSW_DPHI_2022_MMB,1.0,4.66,4.99,9.65
+Dataspace Greystanes,NSW,Dataspace,comparator,2463200,True,NSW_DPHI_2022_MMB,1.0,6.0,3.26,9.26
+Dataspace Greystanes,NSW,Dataspace,comparator,2463213,True,NSW_DPHI_2022_MMB,1.0,9.82,6.42,16.24
+Dataspace Greystanes,NSW,Dataspace,comparator,2788142,False,NSW_DPHI_2022_MMB,0.9965,11.48,9.92,21.4
+Dataspace Greystanes,NSW,Dataspace,comparator,2820707,True,NSW_DPHI_2022_MMB,0.9935,15.02,9.86,24.88
+Dataspace Greystanes,NSW,Dataspace,comparator,2855504,True,NSW_DPHI_2022_MMB,1.0,4.93,14.1,19.03
+Dataspace Greystanes,NSW,Dataspace,comparator,2882180,True,NSW_DPHI_2022_MMB,1.0,3.01,2.37,5.38
+Dataspace Greystanes,NSW,Dataspace,comparator,2905310,True,NSW_DPHI_2022_MMB,1.0,6.0,3.26,9.26
+Dataspace Greystanes,NSW,Dataspace,comparator,2919522,False,NSW_DPHI_2022_MMB,1.0,5.363,5.694,11.057
+Dataspace Greystanes,NSW,Dataspace,comparator,2929304,True,NSW_DPHI_2022_MMB,1.0,7.29,31.71,39.0
+Dataspace Greystanes,NSW,Dataspace,comparator,2937322,True,NSW_DPHI_2022_MMB,1.0,4.65,5.51,10.16
+Dataspace Greystanes,NSW,Dataspace,comparator,2964440,True,NSW_DPHI_2022_MMB,1.0,3.65,3.871,7.521
+Dataspace Greystanes,NSW,Dataspace,comparator,2966888,False,NSW_DPHI_2022_MMB,1.0,5.34,10.6,15.94
+Dataspace Greystanes,NSW,Dataspace,comparator,2981280,True,NSW_DPHI_2022_MMB,1.0,6.35,3.34,9.69
+Dataspace Greystanes,NSW,Dataspace,comparator,2981281,True,NSW_DPHI_2022_MMB,1.0,6.35,3.34,9.69
+Dataspace Greystanes,NSW,Dataspace,comparator,2983580,True,NSW_DPHI_2022_MMB,1.0,10.46,7.11,17.57
+Dataspace Greystanes,NSW,Dataspace,comparator,2999205,True,NSW_DPHI_2022_MMB,1.0,2.891,4.526,7.416
+Dataspace Greystanes,NSW,Dataspace,comparator,3000258,True,NSW_DPHI_2022_MMB,1.0,6.04,18.11,24.15
+Dataspace Greystanes,NSW,Dataspace,comparator,3000259,True,NSW_DPHI_2022_MMB,1.0,6.04,18.11,24.15
+Dataspace Greystanes,NSW,Dataspace,comparator,3020199,True,NSW_DPHI_2022_MMB,1.0,13.15,5.64,18.79
+Dataspace Greystanes,NSW,Dataspace,comparator,3021824,True,NSW_DPHI_2022_MMB,1.0,3.65,3.87,7.52
+Dataspace Greystanes,NSW,Dataspace,comparator,3072557,True,NSW_DPHI_2022_MMB,1.0,10.44,10.78,21.22
+Dataspace Greystanes,NSW,Dataspace,comparator,3150365,True,NSW_DPHI_2022_MMB,1.0,6.04,18.11,24.15
+Dataspace Greystanes,NSW,Dataspace,comparator,3191391,True,NSW_DPHI_2022_MMB,1.0,5.41,7.834,13.244
+Dataspace Greystanes,NSW,Dataspace,comparator,3241003,True,NSW_DPHI_2022_MMB,1.0,6.02,5.68,11.7
+Dataspace Greystanes,NSW,Dataspace,comparator,3277830,True,NSW_DPHI_2022_MMB,1.0,10.44,10.78,21.22
+Dataspace Greystanes,NSW,Dataspace,comparator,3277831,True,NSW_DPHI_2022_MMB,1.0,10.44,10.78,21.22
+Dataspace Greystanes,NSW,Dataspace,comparator,3277832,True,NSW_DPHI_2022_MMB,1.0,10.44,10.78,21.22
+Dataspace Greystanes,NSW,Dataspace,comparator,3283008,True,NSW_DPHI_2022_MMB,1.0,4.65,5.51,10.16
+Dataspace Greystanes,NSW,Dataspace,comparator,3292718,True,NSW_DPHI_2022_MMB,1.0,12.302,6.487,18.789
+Dataspace Greystanes,NSW,Dataspace,comparator,3308377,True,NSW_DPHI_2022_MMB,1.0,15.47,5.31,20.78
+Dataspace Greystanes,NSW,Dataspace,comparator,3311686,True,NSW_DPHI_2022_MMB,1.0,8.18,3.12,11.3
+Dataspace Greystanes,NSW,Dataspace,comparator,3311723,True,NSW_DPHI_2022_MMB,1.0,8.18,3.12,11.3
+Dataspace Greystanes,NSW,Dataspace,comparator,3327443,True,NSW_DPHI_2022_MMB,1.0,2.49,15.92,18.41
+Dataspace Greystanes,NSW,Dataspace,comparator,3344940,True,NSW_DPHI_2022_MMB,1.0,4.9,10.17,15.07
+Dataspace Greystanes,NSW,Dataspace,comparator,3352398,True,NSW_DPHI_2022_MMB,1.0,15.02,9.86,24.88
+Dataspace Greystanes,NSW,Dataspace,comparator,3352399,True,NSW_DPHI_2022_MMB,1.0,15.02,9.86,24.88
+Dataspace Greystanes,NSW,Dataspace,comparator,3356949,True,NSW_DPHI_2022_MMB,1.0,7.51,3.55,11.06
+Dataspace Greystanes,NSW,Dataspace,comparator,3468069,True,NSW_DPHI_2022_MMB,1.0,5.51,8.1,13.61
+Dataspace Greystanes,NSW,Dataspace,comparator,3474882,True,NSW_DPHI_2022_MMB,1.0,8.32,8.29,16.61
+Dataspace Greystanes,NSW,Dataspace,comparator,3564935,True,NSW_DPHI_2022_MMB,1.0,2.4,2.63,5.03
+Dataspace Greystanes,NSW,Dataspace,comparator,3564936,True,NSW_DPHI_2022_MMB,1.0,2.4,2.63,5.03
+Dataspace Greystanes,NSW,Dataspace,comparator,3597422,True,NSW_DPHI_2022_MMB,1.0,5.87,3.72,9.59
+Dataspace Greystanes,NSW,Dataspace,comparator,3627105,True,NSW_DPHI_2022_MMB,1.0,6.32,5.55,11.87
+Dataspace Greystanes,NSW,Dataspace,comparator,3632950,True,NSW_DPHI_2022_MMB,1.0,2.4,2.63,5.03
+Dataspace Greystanes,NSW,Dataspace,comparator,3632951,True,NSW_DPHI_2022_MMB,1.0,2.4,2.63,5.03
+Dataspace Greystanes,NSW,Dataspace,comparator,3669689,True,NSW_DPHI_2022_MMB,1.0,1.242,9.87,11.112
+Dataspace Greystanes,NSW,Dataspace,comparator,3682734,True,NSW_DPHI_2022_MMB,1.0,2.37,12.45,14.82
+Dataspace Greystanes,NSW,Dataspace,comparator,3682735,True,NSW_DPHI_2022_MMB,1.0,2.37,12.45,14.82
+Dataspace Greystanes,NSW,Dataspace,comparator,3683183,True,NSW_DPHI_2022_MMB,1.0,16.6,13.69,30.29
+Dataspace Greystanes,NSW,Dataspace,comparator,3684146,True,NSW_DPHI_2022_MMB,1.0,3.94,4.08,8.02
+Dataspace Greystanes,NSW,Dataspace,comparator,3698943,True,NSW_DPHI_2022_MMB,1.0,4.55,9.3,13.85
+Dataspace Greystanes,NSW,Dataspace,comparator,3707937,True,NSW_DPHI_2022_MMB,1.0,16.6,13.69,30.29
+Dataspace Greystanes,NSW,Dataspace,comparator,3707938,True,NSW_DPHI_2022_MMB,1.0,16.6,13.69,30.29
+Dataspace Greystanes,NSW,Dataspace,comparator,3720529,True,NSW_DPHI_2022_MMB,1.0,6.77,15.79,22.56
+Dataspace Greystanes,NSW,Dataspace,comparator,3742076,True,NSW_DPHI_2022_MMB,1.0,2.37,12.45,14.82
+Dataspace Greystanes,NSW,Dataspace,comparator,3766826,True,NSW_DPHI_2022_MMB,1.0,2.37,12.45,14.82
+Dataspace Greystanes,NSW,Dataspace,comparator,3818183,True,NSW_DPHI_2022_MMB,0.9905,2.91,12.799,15.709
+Dataspace Greystanes,NSW,Dataspace,comparator,3980548,True,NSW_DPHI_2022_MMB,1.0,12.39,9.453,21.843
+Dataspace Greystanes,NSW,Dataspace,comparator,4147094,True,NSW_DPHI_2022_MMB,1.0,6.77,15.79,22.56
+Dataspace Greystanes,NSW,Dataspace,comparator,4196416,True,NSW_DPHI_2022_MMB,1.0,4.55,9.3,13.85
+Dataspace Greystanes,NSW,Dataspace,comparator,4256062,True,NSW_DPHI_2022_MMB,1.0,2.21,5.51,7.72
+Dataspace Greystanes,NSW,Dataspace,comparator,4510352,True,NSW_DPHI_2022_MMB,1.0,16.591,13.709,30.301
+Dataspace Greystanes,NSW,Dataspace,comparator,4600532,True,NSW_DPHI_2022_MMB,0.9654,0.27,16.13,16.4
+Dataspace Greystanes,NSW,Dataspace,comparator,6014878,True,NSW_DPHI_2022_MMB,1.0,5.85,4.79,10.64
+Digital Realty SYD10,NSW,Digital Realty,dc,3589824,True,NSW_DPHI_2022_MMB,0.8708,4.28,12.15,16.43
+Digital Realty SYD10,NSW,Digital Realty,comparator,2863307,True,NSW_DPHI_2022_MMB,1.0,4.08,49.24,53.32
+Digital Realty SYD10,NSW,Digital Realty,comparator,3065685,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD10,NSW,Digital Realty,comparator,3127373,True,NSW_DPHI_2022_MMB,1.0,24.5,19.86,44.36
+Digital Realty SYD10,NSW,Digital Realty,comparator,3127374,True,NSW_DPHI_2022_MMB,1.0,24.5,19.86,44.36
+Digital Realty SYD10,NSW,Digital Realty,comparator,3127375,True,NSW_DPHI_2022_MMB,1.0,5.93,6.41,12.34
+Digital Realty SYD10,NSW,Digital Realty,comparator,3256451,True,NSW_DPHI_2022_MMB,1.0,15.03,15.09,30.12
+Digital Realty SYD10,NSW,Digital Realty,comparator,3259993,False,NSW_DPHI_2022_MMB,1.0,3.06,18.89,21.95
+Digital Realty SYD10,NSW,Digital Realty,comparator,3260515,True,NSW_DPHI_2022_MMB,0.9999,4.28,12.15,16.43
+Digital Realty SYD10,NSW,Digital Realty,comparator,3260517,True,NSW_DPHI_2022_MMB,0.9938,13.25,1.59,14.84
+Digital Realty SYD10,NSW,Digital Realty,comparator,3260915,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD10,NSW,Digital Realty,comparator,3264270,True,NSW_DPHI_2022_MMB,0.9911,16.41,1.5,17.91
+Digital Realty SYD10,NSW,Digital Realty,comparator,3301436,True,NSW_DPHI_2022_MMB,0.8262,16.41,1.5,17.91
+Digital Realty SYD10,NSW,Digital Realty,comparator,3331208,True,NSW_DPHI_2022_MMB,0.9999,4.28,12.15,16.43
+Digital Realty SYD10,NSW,Digital Realty,comparator,3343817,True,NSW_DPHI_2022_MMB,1.0,15.03,15.09,30.12
+Digital Realty SYD10,NSW,Digital Realty,comparator,3378398,True,NSW_DPHI_2022_MMB,1.0,4.28,12.15,16.43
+Digital Realty SYD10,NSW,Digital Realty,comparator,3399703,True,NSW_DPHI_2022_MMB,0.9943,5.65,4.86,10.51
+Digital Realty SYD10,NSW,Digital Realty,comparator,3427771,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD10,NSW,Digital Realty,comparator,3428600,True,NSW_DPHI_2022_MMB,1.0,3.06,18.89,21.95
+Digital Realty SYD10,NSW,Digital Realty,comparator,3432494,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD10,NSW,Digital Realty,comparator,3474093,True,NSW_DPHI_2022_MMB,1.0,3.15,5.43,8.58
+Digital Realty SYD10,NSW,Digital Realty,comparator,3479851,True,NSW_DPHI_2022_MMB,1.0,5.93,6.41,12.34
+Digital Realty SYD10,NSW,Digital Realty,comparator,3482388,True,NSW_DPHI_2022_MMB,0.9953,3.15,5.43,8.58
+Digital Realty SYD10,NSW,Digital Realty,comparator,3530929,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD10,NSW,Digital Realty,comparator,3632361,True,NSW_DPHI_2022_MMB,1.0,4.28,12.15,16.43
+Digital Realty SYD10,NSW,Digital Realty,comparator,3653765,True,NSW_DPHI_2022_MMB,0.9983,3.15,5.43,8.58
+Digital Realty SYD10,NSW,Digital Realty,comparator,3653767,True,NSW_DPHI_2022_MMB,0.9997,3.15,5.43,8.58
+Digital Realty SYD10,NSW,Digital Realty,comparator,3653768,True,NSW_DPHI_2022_MMB,1.0,3.15,5.43,8.58
+Digital Realty SYD10,NSW,Digital Realty,comparator,3657709,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD10,NSW,Digital Realty,comparator,3661535,True,NSW_DPHI_2022_MMB,1.0,4.28,12.15,16.43
+Digital Realty SYD10,NSW,Digital Realty,comparator,3702044,True,NSW_DPHI_2022_MMB,0.9683,5.51,12.9,18.41
+Digital Realty SYD10,NSW,Digital Realty,comparator,3702045,True,NSW_DPHI_2022_MMB,1.0,5.51,12.9,18.41
+Digital Realty SYD10,NSW,Digital Realty,comparator,3710613,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD10,NSW,Digital Realty,comparator,3713216,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD10,NSW,Digital Realty,comparator,3727755,True,NSW_DPHI_2022_MMB,1.0,5.51,12.9,18.41
+Digital Realty SYD10,NSW,Digital Realty,comparator,3749715,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD10,NSW,Digital Realty,comparator,3820681,True,NSW_DPHI_2022_MMB,1.0,5.51,12.9,18.41
+Digital Realty SYD10,NSW,Digital Realty,comparator,3820685,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD10,NSW,Digital Realty,comparator,3884587,True,NSW_DPHI_2022_MMB,1.0,3.06,18.89,21.95
+Digital Realty SYD10,NSW,Digital Realty,comparator,3886871,True,NSW_DPHI_2022_MMB,1.0,15.03,15.09,30.12
+Digital Realty SYD10,NSW,Digital Realty,comparator,3901527,False,NSW_DPHI_2022_MMB,1.0,4.21,9.78,13.99
+Digital Realty SYD10,NSW,Digital Realty,comparator,3918316,True,NSW_DPHI_2022_MMB,1.0,2.26,7.35,9.61
+Digital Realty SYD10,NSW,Digital Realty,comparator,3984896,False,NSW_DPHI_2022_MMB,1.0,6.97,7.08,14.05
+Digital Realty SYD10,NSW,Digital Realty,comparator,4029288,False,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD10,NSW,Digital Realty,comparator,4074379,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD10,NSW,Digital Realty,comparator,4092199,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD10,NSW,Digital Realty,comparator,4117162,True,NSW_DPHI_2022_MMB,1.0,0.33,45.59,45.92
+Digital Realty SYD10,NSW,Digital Realty,comparator,4131244,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD10,NSW,Digital Realty,comparator,4169092,True,NSW_DPHI_2022_MMB,0.9998,0.171,13.516,13.687
+Digital Realty SYD10,NSW,Digital Realty,comparator,4169094,True,NSW_DPHI_2022_MMB,1.0,0.08,3.6,3.68
+Digital Realty SYD10,NSW,Digital Realty,comparator,4169095,True,NSW_DPHI_2022_MMB,1.0,0.08,3.6,3.68
+Digital Realty SYD10,NSW,Digital Realty,comparator,4252709,True,NSW_DPHI_2022_MMB,1.0,0.33,45.59,45.92
+Digital Realty SYD10,NSW,Digital Realty,comparator,4272662,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD10,NSW,Digital Realty,comparator,4300832,True,NSW_DPHI_2022_MMB,1.0,0.04,2.85,2.89
+Digital Realty SYD10,NSW,Digital Realty,comparator,4321490,True,NSW_DPHI_2022_MMB,1.0,0.04,2.85,2.89
+Digital Realty SYD10,NSW,Digital Realty,comparator,4321491,True,NSW_DPHI_2022_MMB,1.0,0.04,2.85,2.89
+Digital Realty SYD10,NSW,Digital Realty,comparator,4329351,False,NSW_DPHI_2022_MMB,1.0,2.47,18.58,21.05
+Digital Realty SYD10,NSW,Digital Realty,comparator,4356498,True,NSW_DPHI_2022_MMB,1.0,0.17,13.5,13.67
+Digital Realty SYD10,NSW,Digital Realty,comparator,4360069,True,NSW_DPHI_2022_MMB,1.0,0.17,13.5,13.67
+Digital Realty SYD10,NSW,Digital Realty,comparator,4382198,True,NSW_DPHI_2022_MMB,1.0,2.47,18.58,21.05
+Digital Realty SYD10,NSW,Digital Realty,comparator,4471043,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD10,NSW,Digital Realty,comparator,4471044,False,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD10,NSW,Digital Realty,comparator,6035253,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD10,NSW,Digital Realty,comparator,6058439,False,NSW_DPHI_2022_MMB,1.0,5.51,12.9,18.41
+Digital Realty SYD10,NSW,Digital Realty,comparator,6069675,True,NSW_DPHI_2022_MMB,1.0,8.43,3.9,12.33
+Digital Realty SYD11,NSW,Digital Realty,dc,3589825,True,NSW_DPHI_2022_MMB,1.0,4.28,12.15,16.43
+Digital Realty SYD11,NSW,Digital Realty,comparator,2863307,True,NSW_DPHI_2022_MMB,1.0,4.08,49.24,53.32
+Digital Realty SYD11,NSW,Digital Realty,comparator,3065685,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD11,NSW,Digital Realty,comparator,3127373,True,NSW_DPHI_2022_MMB,1.0,24.5,19.86,44.36
+Digital Realty SYD11,NSW,Digital Realty,comparator,3127374,True,NSW_DPHI_2022_MMB,1.0,24.5,19.86,44.36
+Digital Realty SYD11,NSW,Digital Realty,comparator,3127375,True,NSW_DPHI_2022_MMB,1.0,5.93,6.41,12.34
+Digital Realty SYD11,NSW,Digital Realty,comparator,3256450,True,NSW_DPHI_2022_MMB,1.0,15.03,15.09,30.12
+Digital Realty SYD11,NSW,Digital Realty,comparator,3256451,True,NSW_DPHI_2022_MMB,1.0,15.03,15.09,30.12
+Digital Realty SYD11,NSW,Digital Realty,comparator,3259993,False,NSW_DPHI_2022_MMB,1.0,3.06,18.89,21.95
+Digital Realty SYD11,NSW,Digital Realty,comparator,3260515,True,NSW_DPHI_2022_MMB,0.9999,4.28,12.15,16.43
+Digital Realty SYD11,NSW,Digital Realty,comparator,3260517,True,NSW_DPHI_2022_MMB,0.9938,13.25,1.59,14.84
+Digital Realty SYD11,NSW,Digital Realty,comparator,3260915,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD11,NSW,Digital Realty,comparator,3264270,True,NSW_DPHI_2022_MMB,0.9911,16.41,1.5,17.91
+Digital Realty SYD11,NSW,Digital Realty,comparator,3301436,True,NSW_DPHI_2022_MMB,0.8262,16.41,1.5,17.91
+Digital Realty SYD11,NSW,Digital Realty,comparator,3331208,True,NSW_DPHI_2022_MMB,0.9999,4.28,12.15,16.43
+Digital Realty SYD11,NSW,Digital Realty,comparator,3343817,True,NSW_DPHI_2022_MMB,1.0,15.03,15.09,30.12
+Digital Realty SYD11,NSW,Digital Realty,comparator,3378398,True,NSW_DPHI_2022_MMB,1.0,4.28,12.15,16.43
+Digital Realty SYD11,NSW,Digital Realty,comparator,3399703,True,NSW_DPHI_2022_MMB,0.9943,5.65,4.86,10.51
+Digital Realty SYD11,NSW,Digital Realty,comparator,3427771,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD11,NSW,Digital Realty,comparator,3428600,True,NSW_DPHI_2022_MMB,1.0,3.06,18.89,21.95
+Digital Realty SYD11,NSW,Digital Realty,comparator,3432494,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD11,NSW,Digital Realty,comparator,3479851,True,NSW_DPHI_2022_MMB,1.0,5.93,6.41,12.34
+Digital Realty SYD11,NSW,Digital Realty,comparator,3482388,True,NSW_DPHI_2022_MMB,0.9953,3.15,5.43,8.58
+Digital Realty SYD11,NSW,Digital Realty,comparator,3530929,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD11,NSW,Digital Realty,comparator,3620930,True,NSW_DPHI_2022_MMB,1.0,15.03,15.09,30.12
+Digital Realty SYD11,NSW,Digital Realty,comparator,3632361,True,NSW_DPHI_2022_MMB,1.0,4.28,12.15,16.43
+Digital Realty SYD11,NSW,Digital Realty,comparator,3653765,True,NSW_DPHI_2022_MMB,0.9983,3.15,5.43,8.58
+Digital Realty SYD11,NSW,Digital Realty,comparator,3653767,True,NSW_DPHI_2022_MMB,0.9997,3.15,5.43,8.58
+Digital Realty SYD11,NSW,Digital Realty,comparator,3653768,True,NSW_DPHI_2022_MMB,1.0,3.15,5.43,8.58
+Digital Realty SYD11,NSW,Digital Realty,comparator,3657709,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD11,NSW,Digital Realty,comparator,3661535,True,NSW_DPHI_2022_MMB,1.0,4.28,12.15,16.43
+Digital Realty SYD11,NSW,Digital Realty,comparator,3702044,True,NSW_DPHI_2022_MMB,0.9683,5.51,12.9,18.41
+Digital Realty SYD11,NSW,Digital Realty,comparator,3702045,True,NSW_DPHI_2022_MMB,1.0,5.51,12.9,18.41
+Digital Realty SYD11,NSW,Digital Realty,comparator,3710613,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD11,NSW,Digital Realty,comparator,3713216,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD11,NSW,Digital Realty,comparator,3715759,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD11,NSW,Digital Realty,comparator,3749715,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD11,NSW,Digital Realty,comparator,3820681,True,NSW_DPHI_2022_MMB,1.0,5.51,12.9,18.41
+Digital Realty SYD11,NSW,Digital Realty,comparator,3820685,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD11,NSW,Digital Realty,comparator,3884587,True,NSW_DPHI_2022_MMB,1.0,3.06,18.89,21.95
+Digital Realty SYD11,NSW,Digital Realty,comparator,3886871,True,NSW_DPHI_2022_MMB,1.0,15.03,15.09,30.12
+Digital Realty SYD11,NSW,Digital Realty,comparator,3901527,False,NSW_DPHI_2022_MMB,1.0,4.21,9.78,13.99
+Digital Realty SYD11,NSW,Digital Realty,comparator,3918316,True,NSW_DPHI_2022_MMB,1.0,2.26,7.35,9.61
+Digital Realty SYD11,NSW,Digital Realty,comparator,3984896,False,NSW_DPHI_2022_MMB,1.0,6.97,7.08,14.05
+Digital Realty SYD11,NSW,Digital Realty,comparator,4029288,False,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD11,NSW,Digital Realty,comparator,4074379,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD11,NSW,Digital Realty,comparator,4117162,True,NSW_DPHI_2022_MMB,1.0,0.33,45.59,45.92
+Digital Realty SYD11,NSW,Digital Realty,comparator,4169092,True,NSW_DPHI_2022_MMB,0.9998,0.171,13.516,13.687
+Digital Realty SYD11,NSW,Digital Realty,comparator,4169094,True,NSW_DPHI_2022_MMB,1.0,0.08,3.6,3.68
+Digital Realty SYD11,NSW,Digital Realty,comparator,4252709,True,NSW_DPHI_2022_MMB,1.0,0.33,45.59,45.92
+Digital Realty SYD11,NSW,Digital Realty,comparator,4272662,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD11,NSW,Digital Realty,comparator,4321491,True,NSW_DPHI_2022_MMB,1.0,0.04,2.85,2.89
+Digital Realty SYD11,NSW,Digital Realty,comparator,4329351,False,NSW_DPHI_2022_MMB,1.0,2.47,18.58,21.05
+Digital Realty SYD11,NSW,Digital Realty,comparator,4356498,True,NSW_DPHI_2022_MMB,1.0,0.17,13.5,13.67
+Digital Realty SYD11,NSW,Digital Realty,comparator,4360069,True,NSW_DPHI_2022_MMB,1.0,0.17,13.5,13.67
+Digital Realty SYD11,NSW,Digital Realty,comparator,4382198,True,NSW_DPHI_2022_MMB,1.0,2.47,18.58,21.05
+Digital Realty SYD11,NSW,Digital Realty,comparator,4471043,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD11,NSW,Digital Realty,comparator,4471044,False,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD11,NSW,Digital Realty,comparator,6035253,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD11,NSW,Digital Realty,comparator,6058439,False,NSW_DPHI_2022_MMB,1.0,5.51,12.9,18.41
+Digital Realty SYD11,NSW,Digital Realty,comparator,6069675,True,NSW_DPHI_2022_MMB,1.0,8.43,3.9,12.33
+Digital Realty SYD14,NSW,Digital Realty,dc,3992390,True,NSW_DPHI_2022_MMB,1.0,2.01,9.71,11.72
+Digital Realty SYD14,NSW,Digital Realty,comparator,2863307,True,NSW_DPHI_2022_MMB,1.0,4.08,49.24,53.32
+Digital Realty SYD14,NSW,Digital Realty,comparator,3065685,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD14,NSW,Digital Realty,comparator,3123933,True,NSW_DPHI_2022_MMB,1.0,5.93,6.41,12.34
+Digital Realty SYD14,NSW,Digital Realty,comparator,3127373,True,NSW_DPHI_2022_MMB,1.0,24.5,19.86,44.36
+Digital Realty SYD14,NSW,Digital Realty,comparator,3127374,True,NSW_DPHI_2022_MMB,1.0,24.5,19.86,44.36
+Digital Realty SYD14,NSW,Digital Realty,comparator,3127375,True,NSW_DPHI_2022_MMB,1.0,5.93,6.41,12.34
+Digital Realty SYD14,NSW,Digital Realty,comparator,3256450,True,NSW_DPHI_2022_MMB,1.0,15.03,15.09,30.12
+Digital Realty SYD14,NSW,Digital Realty,comparator,3256451,True,NSW_DPHI_2022_MMB,1.0,15.03,15.09,30.12
+Digital Realty SYD14,NSW,Digital Realty,comparator,3256463,True,NSW_DPHI_2022_MMB,1.0,15.03,15.09,30.12
+Digital Realty SYD14,NSW,Digital Realty,comparator,3256464,True,NSW_DPHI_2022_MMB,1.0,15.03,15.09,30.12
+Digital Realty SYD14,NSW,Digital Realty,comparator,3259993,False,NSW_DPHI_2022_MMB,1.0,3.06,18.89,21.95
+Digital Realty SYD14,NSW,Digital Realty,comparator,3260515,True,NSW_DPHI_2022_MMB,0.9999,4.28,12.15,16.43
+Digital Realty SYD14,NSW,Digital Realty,comparator,3260517,True,NSW_DPHI_2022_MMB,0.9938,13.25,1.59,14.84
+Digital Realty SYD14,NSW,Digital Realty,comparator,3260915,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD14,NSW,Digital Realty,comparator,3301436,True,NSW_DPHI_2022_MMB,0.8262,16.41,1.5,17.91
+Digital Realty SYD14,NSW,Digital Realty,comparator,3343817,True,NSW_DPHI_2022_MMB,1.0,15.03,15.09,30.12
+Digital Realty SYD14,NSW,Digital Realty,comparator,3378398,True,NSW_DPHI_2022_MMB,1.0,4.28,12.15,16.43
+Digital Realty SYD14,NSW,Digital Realty,comparator,3409623,True,NSW_DPHI_2022_MMB,1.0,15.03,15.09,30.12
+Digital Realty SYD14,NSW,Digital Realty,comparator,3428600,True,NSW_DPHI_2022_MMB,1.0,3.06,18.89,21.95
+Digital Realty SYD14,NSW,Digital Realty,comparator,3432494,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD14,NSW,Digital Realty,comparator,3441999,True,NSW_DPHI_2022_MMB,1.0,15.03,15.09,30.12
+Digital Realty SYD14,NSW,Digital Realty,comparator,3479851,True,NSW_DPHI_2022_MMB,1.0,5.93,6.41,12.34
+Digital Realty SYD14,NSW,Digital Realty,comparator,3482388,True,NSW_DPHI_2022_MMB,0.9953,3.15,5.43,8.58
+Digital Realty SYD14,NSW,Digital Realty,comparator,3620930,True,NSW_DPHI_2022_MMB,1.0,15.03,15.09,30.12
+Digital Realty SYD14,NSW,Digital Realty,comparator,3632361,True,NSW_DPHI_2022_MMB,1.0,4.28,12.15,16.43
+Digital Realty SYD14,NSW,Digital Realty,comparator,3653765,True,NSW_DPHI_2022_MMB,0.9983,3.15,5.43,8.58
+Digital Realty SYD14,NSW,Digital Realty,comparator,3653767,True,NSW_DPHI_2022_MMB,0.9997,3.15,5.43,8.58
+Digital Realty SYD14,NSW,Digital Realty,comparator,3653768,True,NSW_DPHI_2022_MMB,1.0,3.15,5.43,8.58
+Digital Realty SYD14,NSW,Digital Realty,comparator,3661535,True,NSW_DPHI_2022_MMB,1.0,4.28,12.15,16.43
+Digital Realty SYD14,NSW,Digital Realty,comparator,3702045,True,NSW_DPHI_2022_MMB,1.0,5.51,12.9,18.41
+Digital Realty SYD14,NSW,Digital Realty,comparator,3710613,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD14,NSW,Digital Realty,comparator,3713216,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD14,NSW,Digital Realty,comparator,3713222,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD14,NSW,Digital Realty,comparator,3715759,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD14,NSW,Digital Realty,comparator,3749715,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD14,NSW,Digital Realty,comparator,3797369,True,NSW_DPHI_2022_MMB,1.0,24.5,19.86,44.36
+Digital Realty SYD14,NSW,Digital Realty,comparator,3800121,True,NSW_DPHI_2022_MMB,1.0,24.5,19.86,44.36
+Digital Realty SYD14,NSW,Digital Realty,comparator,3820681,True,NSW_DPHI_2022_MMB,1.0,5.51,12.9,18.41
+Digital Realty SYD14,NSW,Digital Realty,comparator,3820685,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD14,NSW,Digital Realty,comparator,3884587,True,NSW_DPHI_2022_MMB,1.0,3.06,18.89,21.95
+Digital Realty SYD14,NSW,Digital Realty,comparator,3886871,True,NSW_DPHI_2022_MMB,1.0,15.03,15.09,30.12
+Digital Realty SYD14,NSW,Digital Realty,comparator,3901527,False,NSW_DPHI_2022_MMB,1.0,4.21,9.78,13.99
+Digital Realty SYD14,NSW,Digital Realty,comparator,3952079,True,NSW_DPHI_2022_MMB,1.0,5.93,6.41,12.34
+Digital Realty SYD14,NSW,Digital Realty,comparator,3952080,True,NSW_DPHI_2022_MMB,1.0,5.93,6.41,12.34
+Digital Realty SYD14,NSW,Digital Realty,comparator,3984895,False,NSW_DPHI_2022_MMB,1.0,6.97,7.08,14.05
+Digital Realty SYD14,NSW,Digital Realty,comparator,3984896,False,NSW_DPHI_2022_MMB,1.0,6.97,7.08,14.05
+Digital Realty SYD14,NSW,Digital Realty,comparator,4029288,False,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD14,NSW,Digital Realty,comparator,4074379,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD14,NSW,Digital Realty,comparator,4252709,True,NSW_DPHI_2022_MMB,1.0,0.33,45.59,45.92
+Digital Realty SYD14,NSW,Digital Realty,comparator,4272662,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD14,NSW,Digital Realty,comparator,4329351,False,NSW_DPHI_2022_MMB,1.0,2.47,18.58,21.05
+Digital Realty SYD14,NSW,Digital Realty,comparator,4356498,True,NSW_DPHI_2022_MMB,1.0,0.17,13.5,13.67
+Digital Realty SYD14,NSW,Digital Realty,comparator,4471043,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD14,NSW,Digital Realty,comparator,4471044,False,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD14,NSW,Digital Realty,comparator,6002815,False,NSW_DPHI_2022_MMB,1.0,5.14,13.65,18.79
+Digital Realty SYD14,NSW,Digital Realty,comparator,6035253,True,NSW_DPHI_2022_MMB,1.0,3.0,25.63,28.63
+Digital Realty SYD14,NSW,Digital Realty,comparator,6058439,False,NSW_DPHI_2022_MMB,1.0,5.51,12.9,18.41
+Digital Realty SYD14,NSW,Digital Realty,comparator,6069675,True,NSW_DPHI_2022_MMB,1.0,8.43,3.9,12.33
+Equinix SY3,NSW,Equinix,dc,2110105,True,NSW_DPHI_2022_MMB,1.0,5.73,4.77,10.5
+Equinix SY3,NSW,Equinix,comparator,1886413,True,NSW_DPHI_2022_MMB,1.0,11.731,2.301,14.032
+Equinix SY3,NSW,Equinix,comparator,1891240,True,NSW_DPHI_2022_MMB,1.0,6.85,7.26,14.11
+Equinix SY3,NSW,Equinix,comparator,1891241,True,NSW_DPHI_2022_MMB,0.9999,6.85,7.26,14.11
+Equinix SY3,NSW,Equinix,comparator,1891649,True,NSW_DPHI_2022_MMB,1.0,14.15,3.13,17.28
+Equinix SY3,NSW,Equinix,comparator,1891651,True,NSW_DPHI_2022_MMB,1.0,14.15,3.13,17.28
+Equinix SY3,NSW,Equinix,comparator,1894407,True,NSW_DPHI_2022_MMB,1.0,5.77,1.07,6.84
+Equinix SY3,NSW,Equinix,comparator,1896102,True,NSW_DPHI_2022_MMB,1.0,18.908,7.698,26.606
+Equinix SY3,NSW,Equinix,comparator,2017659,True,NSW_DPHI_2022_MMB,0.978,3.75,2.06,5.81
+Equinix SY3,NSW,Equinix,comparator,2108089,True,NSW_DPHI_2022_MMB,1.0,4.0,0.94,4.94
+Equinix SY3,NSW,Equinix,comparator,2110065,True,NSW_DPHI_2022_MMB,1.0,10.02,0.72,10.74
+Equinix SY3,NSW,Equinix,comparator,2110072,True,NSW_DPHI_2022_MMB,1.0,6.49,0.89,7.38
+Equinix SY3,NSW,Equinix,comparator,2110095,True,NSW_DPHI_2022_MMB,1.0,5.73,4.77,10.5
+Equinix SY3,NSW,Equinix,comparator,2110099,True,NSW_DPHI_2022_MMB,1.0,5.73,4.77,10.5
+Equinix SY3,NSW,Equinix,comparator,2110101,True,NSW_DPHI_2022_MMB,1.0,5.73,4.77,10.5
+Equinix SY3,NSW,Equinix,comparator,2110103,True,NSW_DPHI_2022_MMB,1.0,5.73,4.77,10.5
+Equinix SY3,NSW,Equinix,comparator,2111643,True,NSW_DPHI_2022_MMB,1.0,7.61,3.47,11.08
+Equinix SY3,NSW,Equinix,comparator,2111694,True,NSW_DPHI_2022_MMB,1.0,4.4,2.04,6.44
+Equinix SY3,NSW,Equinix,comparator,2111697,True,NSW_DPHI_2022_MMB,1.0,4.4,0.64,5.04
+Equinix SY3,NSW,Equinix,comparator,2113429,True,NSW_DPHI_2022_MMB,1.0,5.92,0.62,6.54
+Equinix SY3,NSW,Equinix,comparator,2121664,True,NSW_DPHI_2022_MMB,0.9999,5.44,1.32,6.76
+Equinix SY3,NSW,Equinix,comparator,2121736,True,NSW_DPHI_2022_MMB,1.0,4.14,0.71,4.85
+Equinix SY3,NSW,Equinix,comparator,2123992,True,NSW_DPHI_2022_MMB,1.0,12.55,0.9,13.45
+Equinix SY3,NSW,Equinix,comparator,2126053,True,NSW_DPHI_2022_MMB,1.0,7.79,1.14,8.93
+Equinix SY3,NSW,Equinix,comparator,2127992,True,NSW_DPHI_2022_MMB,1.0,5.141,1.2,6.34
+Equinix SY3,NSW,Equinix,comparator,2128844,True,NSW_DPHI_2022_MMB,1.0,12.55,0.9,13.45
+Equinix SY3,NSW,Equinix,comparator,2136730,True,NSW_DPHI_2022_MMB,1.0,8.22,0.0,8.221
+Equinix SY3,NSW,Equinix,comparator,2138300,True,NSW_DPHI_2022_MMB,1.0,4.0,0.94,4.94
+Equinix SY3,NSW,Equinix,comparator,2138342,True,NSW_DPHI_2022_MMB,1.0,6.533,2.26,8.793
+Equinix SY3,NSW,Equinix,comparator,2138387,True,NSW_DPHI_2022_MMB,1.0,7.79,1.14,8.93
+Equinix SY3,NSW,Equinix,comparator,2138390,True,NSW_DPHI_2022_MMB,1.0,6.49,0.89,7.38
+Equinix SY3,NSW,Equinix,comparator,2138393,True,NSW_DPHI_2022_MMB,1.0,10.02,0.72,10.74
+Equinix SY3,NSW,Equinix,comparator,2138395,True,NSW_DPHI_2022_MMB,1.0,5.59,4.37,9.96
+Equinix SY3,NSW,Equinix,comparator,2146173,True,NSW_DPHI_2022_MMB,0.9527,3.75,2.06,5.81
+Equinix SY3,NSW,Equinix,comparator,2821846,False,NSW_DPHI_2022_MMB,1.0,14.63,2.77,17.4
+Equinix SY3,NSW,Equinix,comparator,2871540,True,NSW_DPHI_2022_MMB,1.0,7.43,1.29,8.72
+Equinix SY3,NSW,Equinix,comparator,3097332,True,NSW_DPHI_2022_MMB,1.0,11.73,2.3,14.03
+Equinix SY3,NSW,Equinix,comparator,3149379,True,NSW_DPHI_2022_MMB,1.0,6.53,2.26,8.79
+Equinix SY3,NSW,Equinix,comparator,3451962,True,NSW_DPHI_2022_MMB,1.0,6.49,0.89,7.38
+Equinix SY3,NSW,Equinix,comparator,3479968,True,NSW_DPHI_2022_MMB,1.0,4.31,2.38,6.69
+Equinix SY3,NSW,Equinix,comparator,3480465,True,NSW_DPHI_2022_MMB,1.0,6.49,0.89,7.38
+Equinix SY3,NSW,Equinix,comparator,3636576,True,NSW_DPHI_2022_MMB,1.0,6.49,0.89,7.38
+Equinix SY3,NSW,Equinix,comparator,3657407,True,NSW_DPHI_2022_MMB,1.0,4.31,2.38,6.69
+Equinix SY3,NSW,Equinix,comparator,3724214,True,NSW_DPHI_2022_MMB,1.0,9.32,0.81,10.13
+Equinix SY3,NSW,Equinix,comparator,3741364,True,NSW_DPHI_2022_MMB,1.0,17.17,3.87,21.04
+Equinix SY3,NSW,Equinix,comparator,3876360,True,NSW_DPHI_2022_MMB,0.9953,0.0,0.0,0.0
+Equinix SY3,NSW,Equinix,comparator,3938382,True,NSW_DPHI_2022_MMB,1.0,10.37,1.69,12.06
+Equinix SY3,NSW,Equinix,comparator,3938383,True,NSW_DPHI_2022_MMB,1.0,10.37,1.69,12.06
+Equinix SY3,NSW,Equinix,comparator,3938384,True,NSW_DPHI_2022_MMB,1.0,10.37,1.69,12.06
+Equinix SY3,NSW,Equinix,comparator,3996570,True,NSW_DPHI_2022_MMB,1.0,8.21,2.01,10.22
+Equinix SY3,NSW,Equinix,comparator,4018505,True,NSW_DPHI_2022_MMB,1.0,3.2,1.61,4.81
+Equinix SY3,NSW,Equinix,comparator,4020923,True,NSW_DPHI_2022_MMB,1.0,3.2,1.61,4.81
+Equinix SY3,NSW,Equinix,comparator,4067063,True,NSW_DPHI_2022_MMB,1.0,9.98,2.34,12.32
+Equinix SY3,NSW,Equinix,comparator,4136405,True,NSW_DPHI_2022_MMB,1.0,2.9,1.11,4.01
+Equinix SY3,NSW,Equinix,comparator,4368263,True,NSW_DPHI_2022_MMB,1.0,6.85,7.26,14.11
+Equinix SY3,NSW,Equinix,comparator,4446261,False,NSW_DPHI_2022_MMB,1.0,5.59,4.37,9.96
+Equinix SY3,NSW,Equinix,comparator,4587616,True,NSW_DPHI_2022_MMB,1.0,6.53,2.26,8.79
+Equinix SY3,NSW,Equinix,comparator,6014568,False,NSW_DPHI_2022_MMB,1.0,14.63,2.77,17.4
+Equinix SY3,NSW,Equinix,comparator,6086490,True,NSW_DPHI_2022_MMB,1.0,4.65,7.91,12.56
+Equinix SY4/SY5,NSW,Equinix,dc,4370754,True,NSW_DPHI_2022_MMB,1.0,1.64,3.4,5.04
+Equinix SY4/SY5,NSW,Equinix,comparator,1525683,True,NSW_DPHI_2022_MMB,1.0,18.76,5.23,23.99
+Equinix SY4/SY5,NSW,Equinix,comparator,1525686,True,NSW_DPHI_2022_MMB,1.0,18.76,5.23,23.99
+Equinix SY4/SY5,NSW,Equinix,comparator,1544253,True,NSW_DPHI_2022_MMB,1.0,8.67,1.4,10.07
+Equinix SY4/SY5,NSW,Equinix,comparator,1544254,True,NSW_DPHI_2022_MMB,1.0,8.67,1.4,10.07
+Equinix SY4/SY5,NSW,Equinix,comparator,1883098,True,NSW_DPHI_2022_MMB,1.0,5.52,2.03,7.55
+Equinix SY4/SY5,NSW,Equinix,comparator,1886804,True,NSW_DPHI_2022_MMB,1.0,5.55,1.61,7.16
+Equinix SY4/SY5,NSW,Equinix,comparator,1886809,False,NSW_DPHI_2022_MMB,1.0,5.55,1.61,7.16
+Equinix SY4/SY5,NSW,Equinix,comparator,1887751,True,NSW_DPHI_2022_MMB,1.0,10.27,0.84,11.11
+Equinix SY4/SY5,NSW,Equinix,comparator,1889359,True,NSW_DPHI_2022_MMB,1.0,3.73,4.42,8.15
+Equinix SY4/SY5,NSW,Equinix,comparator,1890961,True,NSW_DPHI_2022_MMB,1.0,12.71,1.4,14.11
+Equinix SY4/SY5,NSW,Equinix,comparator,1891231,False,NSW_DPHI_2022_MMB,1.0,12.71,1.4,14.11
+Equinix SY4/SY5,NSW,Equinix,comparator,1894599,True,NSW_DPHI_2022_MMB,1.0,6.84,3.29,10.13
+Equinix SY4/SY5,NSW,Equinix,comparator,1896073,True,NSW_DPHI_2022_MMB,1.0,18.3,4.01,22.31
+Equinix SY4/SY5,NSW,Equinix,comparator,1915915,True,NSW_DPHI_2022_MMB,1.0,24.24,1.56,25.8
+Equinix SY4/SY5,NSW,Equinix,comparator,1934417,True,NSW_DPHI_2022_MMB,1.0,2.99,0.47,3.46
+Equinix SY4/SY5,NSW,Equinix,comparator,1945474,True,NSW_DPHI_2022_MMB,1.0,2.06,1.32,3.38
+Equinix SY4/SY5,NSW,Equinix,comparator,1945475,True,NSW_DPHI_2022_MMB,1.0,2.06,1.32,3.38
+Equinix SY4/SY5,NSW,Equinix,comparator,1945478,True,NSW_DPHI_2022_MMB,1.0,2.06,1.32,3.38
+Equinix SY4/SY5,NSW,Equinix,comparator,1950790,True,NSW_DPHI_2022_MMB,1.0,3.9,0.4,4.3
+Equinix SY4/SY5,NSW,Equinix,comparator,1950799,True,NSW_DPHI_2022_MMB,1.0,7.16,1.54,8.7
+Equinix SY4/SY5,NSW,Equinix,comparator,1950820,True,NSW_DPHI_2022_MMB,1.0,3.541,1.494,5.035
+Equinix SY4/SY5,NSW,Equinix,comparator,1950824,False,NSW_DPHI_2022_MMB,1.0,2.85,0.24,3.09
+Equinix SY4/SY5,NSW,Equinix,comparator,1955106,True,NSW_DPHI_2022_MMB,1.0,15.722,0.08,15.802
+Equinix SY4/SY5,NSW,Equinix,comparator,1956454,True,NSW_DPHI_2022_MMB,1.0,7.16,1.54,8.7
+Equinix SY4/SY5,NSW,Equinix,comparator,1959645,True,NSW_DPHI_2022_MMB,1.0,1.63,0.21,1.84
+Equinix SY4/SY5,NSW,Equinix,comparator,1964061,True,NSW_DPHI_2022_MMB,1.0,9.89,1.56,11.45
+Equinix SY4/SY5,NSW,Equinix,comparator,1965593,False,NSW_DPHI_2022_MMB,1.0,0.203,2.678,2.881
+Equinix SY4/SY5,NSW,Equinix,comparator,1969144,True,NSW_DPHI_2022_MMB,1.0,9.2,0.69,9.89
+Equinix SY4/SY5,NSW,Equinix,comparator,1969145,True,NSW_DPHI_2022_MMB,1.0,10.96,5.2,16.16
+Equinix SY4/SY5,NSW,Equinix,comparator,1969146,True,NSW_DPHI_2022_MMB,1.0,10.96,5.2,16.16
+Equinix SY4/SY5,NSW,Equinix,comparator,1969147,True,NSW_DPHI_2022_MMB,1.0,2.36,1.17,3.53
+Equinix SY4/SY5,NSW,Equinix,comparator,2113431,True,NSW_DPHI_2022_MMB,1.0,6.06,1.39,7.45
+Equinix SY4/SY5,NSW,Equinix,comparator,2113433,True,NSW_DPHI_2022_MMB,1.0,6.06,1.39,7.45
+Equinix SY4/SY5,NSW,Equinix,comparator,2113442,True,NSW_DPHI_2022_MMB,1.0,6.06,1.39,7.45
+Equinix SY4/SY5,NSW,Equinix,comparator,2113448,True,NSW_DPHI_2022_MMB,1.0,4.57,3.12,7.69
+Equinix SY4/SY5,NSW,Equinix,comparator,2113469,True,NSW_DPHI_2022_MMB,1.0,4.57,3.12,7.69
+Equinix SY4/SY5,NSW,Equinix,comparator,2123967,False,NSW_DPHI_2022_MMB,0.9837,6.38,0.78,7.16
+Equinix SY4/SY5,NSW,Equinix,comparator,2123979,True,NSW_DPHI_2022_MMB,1.0,6.38,0.78,7.16
+Equinix SY4/SY5,NSW,Equinix,comparator,2123981,True,NSW_DPHI_2022_MMB,1.0,6.38,0.78,7.16
+Equinix SY4/SY5,NSW,Equinix,comparator,2123983,True,NSW_DPHI_2022_MMB,1.0,6.38,0.78,7.16
+Equinix SY4/SY5,NSW,Equinix,comparator,2123986,True,NSW_DPHI_2022_MMB,1.0,6.38,0.78,7.16
+Equinix SY4/SY5,NSW,Equinix,comparator,2123990,True,NSW_DPHI_2022_MMB,1.0,6.38,0.78,7.16
+Equinix SY4/SY5,NSW,Equinix,comparator,2125988,True,NSW_DPHI_2022_MMB,1.0,9.14,2.0,11.14
+Equinix SY4/SY5,NSW,Equinix,comparator,2781875,False,NSW_DPHI_2022_MMB,1.0,0.0,6.82,6.82
+Equinix SY4/SY5,NSW,Equinix,comparator,2781880,False,NSW_DPHI_2022_MMB,1.0,4.67,15.18,19.85
+Equinix SY4/SY5,NSW,Equinix,comparator,3106882,True,NSW_DPHI_2022_MMB,1.0,2.7,1.21,3.91
+Equinix SY4/SY5,NSW,Equinix,comparator,3111683,True,NSW_DPHI_2022_MMB,1.0,18.299,4.01,22.309
+Equinix SY4/SY5,NSW,Equinix,comparator,3153901,True,NSW_DPHI_2022_MMB,1.0,4.67,15.18,19.85
+Equinix SY4/SY5,NSW,Equinix,comparator,3248463,True,NSW_DPHI_2022_MMB,1.0,5.52,2.03,7.55
+Equinix SY4/SY5,NSW,Equinix,comparator,3291651,True,NSW_DPHI_2022_MMB,1.0,6.84,3.29,10.13
+Equinix SY4/SY5,NSW,Equinix,comparator,3383694,True,NSW_DPHI_2022_MMB,1.0,18.76,5.23,23.99
+Equinix SY4/SY5,NSW,Equinix,comparator,3592632,False,NSW_DPHI_2022_MMB,1.0,18.76,5.23,23.99
+Equinix SY4/SY5,NSW,Equinix,comparator,3592943,True,NSW_DPHI_2022_MMB,1.0,6.312,0.14,6.452
+Equinix SY4/SY5,NSW,Equinix,comparator,3761720,True,NSW_DPHI_2022_MMB,1.0,11.08,1.17,12.25
+Equinix SY4/SY5,NSW,Equinix,comparator,3810778,True,NSW_DPHI_2022_MMB,1.0,4.67,15.18,19.85
+Equinix SY4/SY5,NSW,Equinix,comparator,3824099,True,NSW_DPHI_2022_MMB,1.0,9.14,2.0,11.14
+Equinix SY4/SY5,NSW,Equinix,comparator,4060975,True,NSW_DPHI_2022_MMB,1.0,9.14,2.0,11.14
+Equinix SY4/SY5,NSW,Equinix,comparator,4076188,True,NSW_DPHI_2022_MMB,1.0,10.53,7.32,17.85
+Equinix SY4/SY5,NSW,Equinix,comparator,4159128,False,NSW_DPHI_2022_MMB,1.0,4.67,15.18,19.85
+Equinix SY4/SY5,NSW,Equinix,comparator,4159130,True,NSW_DPHI_2022_MMB,1.0,6.5,9.62,16.12
+Equinix SY4/SY5,NSW,Equinix,comparator,4159131,True,NSW_DPHI_2022_MMB,1.0,4.67,15.18,19.85
+Equinix SY4/SY5,NSW,Equinix,comparator,4159136,True,NSW_DPHI_2022_MMB,1.0,6.446,9.54,15.986
+Equinix SY4/SY5,NSW,Equinix,comparator,4214756,False,NSW_DPHI_2022_MMB,1.0,9.7,8.75,18.45
+Equinix SY4/SY5,NSW,Equinix,comparator,4311146,True,NSW_DPHI_2022_MMB,1.0,18.3,4.01,22.31
+Equinix SY4/SY5,NSW,Equinix,comparator,4315258,False,NSW_DPHI_2022_MMB,1.0,0.0,6.75,6.75
+Equinix SY4/SY5,NSW,Equinix,comparator,4441258,True,NSW_DPHI_2022_MMB,1.0,9.82,0.57,10.39
+Equinix SY4/SY5,NSW,Equinix,comparator,4497524,True,NSW_DPHI_2022_MMB,1.0,12.06,3.78,15.84
+Equinix SY4/SY5,NSW,Equinix,comparator,4547179,True,NSW_DPHI_2022_MMB,1.0,4.57,3.12,7.69
+Equinix SY4/SY5,NSW,Equinix,comparator,4588795,False,NSW_DPHI_2022_MMB,1.0,2.74,13.61,16.35
+Equinix SY4/SY5,NSW,Equinix,comparator,6048620,True,NSW_DPHI_2022_MMB,1.0,4.24,21.68,25.92
+Equinix SY6,NSW,Equinix,dc,1314435,True,NSW_DPHI_2022_MMB,1.0,3.46,4.03,7.49
+Equinix SY6,NSW,Equinix,comparator,1308685,False,NSW_DPHI_2022_MMB,1.0,9.9,6.38,16.28
+Equinix SY6,NSW,Equinix,comparator,1309984,False,NSW_DPHI_2022_MMB,0.9997,9.73,6.67,16.4
+Equinix SY6,NSW,Equinix,comparator,1309987,True,NSW_DPHI_2022_MMB,1.0,9.73,6.67,16.4
+Equinix SY6,NSW,Equinix,comparator,1310356,True,NSW_DPHI_2022_MMB,1.0,7.43,3.66,11.09
+Equinix SY6,NSW,Equinix,comparator,1313745,True,NSW_DPHI_2022_MMB,1.0,22.31,11.9,34.21
+Equinix SY6,NSW,Equinix,comparator,1313746,True,NSW_DPHI_2022_MMB,1.0,19.6,7.19,26.79
+Equinix SY6,NSW,Equinix,comparator,1314462,True,NSW_DPHI_2022_MMB,1.0,19.6,7.19,26.79
+Equinix SY6,NSW,Equinix,comparator,1314463,True,NSW_DPHI_2022_MMB,1.0,19.6,7.19,26.79
+Equinix SY6,NSW,Equinix,comparator,1314851,True,NSW_DPHI_2022_MMB,1.0,10.37,3.11,13.48
+Equinix SY6,NSW,Equinix,comparator,1314852,True,NSW_DPHI_2022_MMB,1.0,10.37,3.11,13.48
+Equinix SY6,NSW,Equinix,comparator,1322004,True,NSW_DPHI_2022_MMB,0.9986,7.43,3.66,11.09
+Equinix SY6,NSW,Equinix,comparator,1323657,True,NSW_DPHI_2022_MMB,1.0,7.37,8.51,15.88
+Equinix SY6,NSW,Equinix,comparator,1323764,True,NSW_DPHI_2022_MMB,1.0,4.892,3.29,8.182
+Equinix SY6,NSW,Equinix,comparator,1323837,True,NSW_DPHI_2022_MMB,0.9953,7.37,8.51,15.88
+Equinix SY6,NSW,Equinix,comparator,1324409,False,NSW_DPHI_2022_MMB,1.0,3.6,1.82,5.42
+Equinix SY6,NSW,Equinix,comparator,1324436,True,NSW_DPHI_2022_MMB,1.0,5.06,3.03,8.09
+Equinix SY6,NSW,Equinix,comparator,1324819,True,NSW_DPHI_2022_MMB,1.0,8.44,2.75,11.19
+Equinix SY6,NSW,Equinix,comparator,1324867,True,NSW_DPHI_2022_MMB,1.0,3.16,3.72,6.88
+Equinix SY6,NSW,Equinix,comparator,1325043,True,NSW_DPHI_2022_MMB,1.0,3.39,2.63,6.02
+Equinix SY6,NSW,Equinix,comparator,1326960,True,NSW_DPHI_2022_MMB,1.0,19.6,7.19,26.79
+Equinix SY6,NSW,Equinix,comparator,1327396,False,NSW_DPHI_2022_MMB,1.0,3.64,3.57,7.21
+Equinix SY6,NSW,Equinix,comparator,1450188,True,NSW_DPHI_2022_MMB,0.9996,12.02,5.61,17.63
+Equinix SY6,NSW,Equinix,comparator,1549623,True,NSW_DPHI_2022_MMB,1.0,3.46,0.66,4.12
+Equinix SY6,NSW,Equinix,comparator,1549982,True,NSW_DPHI_2022_MMB,1.0,12.93,2.36,15.29
+Equinix SY6,NSW,Equinix,comparator,2776507,True,NSW_DPHI_2022_MMB,1.0,10.25,3.49,13.74
+Equinix SY6,NSW,Equinix,comparator,2776509,True,NSW_DPHI_2022_MMB,1.0,10.25,3.49,13.74
+Equinix SY6,NSW,Equinix,comparator,2885407,True,NSW_DPHI_2022_MMB,1.0,3.29,2.5,5.79
+Equinix SY6,NSW,Equinix,comparator,2918209,True,NSW_DPHI_2022_MMB,0.9998,7.37,2.39,9.76
+Equinix SY6,NSW,Equinix,comparator,2923552,True,NSW_DPHI_2022_MMB,1.0,12.56,1.3,13.86
+Equinix SY6,NSW,Equinix,comparator,2924580,True,NSW_DPHI_2022_MMB,1.0,9.73,6.67,16.4
+Equinix SY6,NSW,Equinix,comparator,2965967,True,NSW_DPHI_2022_MMB,1.0,9.31,4.84,14.15
+Equinix SY6,NSW,Equinix,comparator,3111756,True,NSW_DPHI_2022_MMB,1.0,7.37,2.39,9.76
+Equinix SY6,NSW,Equinix,comparator,3147540,True,NSW_DPHI_2022_MMB,1.0,4.93,4.0,8.93
+Equinix SY6,NSW,Equinix,comparator,3156916,True,NSW_DPHI_2022_MMB,1.0,5.83,0.87,6.7
+Equinix SY6,NSW,Equinix,comparator,3160982,True,NSW_DPHI_2022_MMB,1.0,22.309,11.899,34.209
+Equinix SY6,NSW,Equinix,comparator,3168406,True,NSW_DPHI_2022_MMB,1.0,9.73,6.67,16.4
+Equinix SY6,NSW,Equinix,comparator,3195064,True,NSW_DPHI_2022_MMB,1.0,7.37,2.391,9.761
+Equinix SY6,NSW,Equinix,comparator,3196003,True,NSW_DPHI_2022_MMB,1.0,3.23,2.27,5.5
+Equinix SY6,NSW,Equinix,comparator,3374833,True,NSW_DPHI_2022_MMB,1.0,3.23,2.27,5.5
+Equinix SY6,NSW,Equinix,comparator,3439712,True,NSW_DPHI_2022_MMB,1.0,12.0,7.32,19.32
+Equinix SY6,NSW,Equinix,comparator,3449803,True,NSW_DPHI_2022_MMB,0.9934,12.53,1.59,14.12
+Equinix SY6,NSW,Equinix,comparator,3759009,True,NSW_DPHI_2022_MMB,1.0,12.11,5.47,17.58
+Equinix SY6,NSW,Equinix,comparator,3862669,True,NSW_DPHI_2022_MMB,1.0,6.72,3.32,10.04
+Equinix SY6,NSW,Equinix,comparator,3936253,True,NSW_DPHI_2022_MMB,1.0,12.11,5.47,17.58
+Equinix SY6,NSW,Equinix,comparator,3959448,False,NSW_DPHI_2022_MMB,0.996,6.212,2.588,8.801
+Equinix SY6,NSW,Equinix,comparator,4238618,True,NSW_DPHI_2022_MMB,1.0,12.08,5.53,17.61
+Equinix SY6,NSW,Equinix,comparator,4479276,False,NSW_DPHI_2022_MMB,1.0,6.1,12.45,18.55
+Equinix SY6,NSW,Equinix,comparator,4482999,False,NSW_DPHI_2022_MMB,1.0,5.58,2.43,8.01
+Equinix SY6,NSW,Equinix,comparator,4511823,False,NSW_DPHI_2022_MMB,0.9994,9.73,6.67,16.4
+Equinix SY6,NSW,Equinix,comparator,4536121,True,NSW_DPHI_2022_MMB,1.0,11.258,7.541,18.799
+Equinix SY6,NSW,Equinix,comparator,4560972,True,NSW_DPHI_2022_MMB,1.0,7.37,2.391,9.761
+Equinix SY6,NSW,Equinix,comparator,4602099,True,NSW_DPHI_2022_MMB,0.984,12.11,5.47,17.58
+Equinix SY6,NSW,Equinix,comparator,4603375,False,NSW_DPHI_2022_MMB,1.0,11.26,7.54,18.8
+Equinix SY6,NSW,Equinix,comparator,807809,True,NSW_DPHI_2022_MMB,1.0,15.967,11.434,27.402
+Equinix SY6,NSW,Equinix,comparator,821100,True,NSW_DPHI_2022_MMB,1.0,10.25,3.49,13.74
+Equinix SY6,NSW,Equinix,comparator,821104,True,NSW_DPHI_2022_MMB,1.0,10.25,3.49,13.74
+Equinix SY6,NSW,Equinix,comparator,825054,True,NSW_DPHI_2022_MMB,1.0,5.05,1.42,6.47
+Equinix SY6,NSW,Equinix,comparator,825074,False,NSW_DPHI_2022_MMB,1.0,8.64,4.6,13.24
+Equinix SY6,NSW,Equinix,comparator,825084,False,NSW_DPHI_2022_MMB,1.0,11.26,7.54,18.8
+Equinix SY6,NSW,Equinix,comparator,825378,True,NSW_DPHI_2022_MMB,1.0,36.6,7.23,43.83
+Equinix SY6,NSW,Equinix,comparator,828556,True,NSW_DPHI_2022_MMB,1.0,10.33,1.71,12.04
+Equinix SY6,NSW,Equinix,comparator,828557,True,NSW_DPHI_2022_MMB,0.99,10.33,1.71,12.04
+Equinix SY6,NSW,Equinix,comparator,828560,True,NSW_DPHI_2022_MMB,1.0,10.33,1.71,12.04
+Equinix SY6,NSW,Equinix,comparator,831391,True,NSW_DPHI_2022_MMB,0.9997,33.99,2.42,36.41
+Equinix SY6,NSW,Equinix,comparator,842715,True,NSW_DPHI_2022_MMB,1.0,4.41,2.48,6.89
+Equinix SY6,NSW,Equinix,comparator,842725,True,NSW_DPHI_2022_MMB,1.0,10.237,1.664,11.901
+Equinix SY6,NSW,Equinix,comparator,842726,True,NSW_DPHI_2022_MMB,1.0,7.18,2.65,9.83
+Equinix SY6,NSW,Equinix,comparator,845618,True,NSW_DPHI_2022_MMB,1.0,12.94,3.78,16.72
+Equinix SY6,NSW,Equinix,comparator,845622,True,NSW_DPHI_2022_MMB,1.0,1.31,1.77,3.08
+Equinix SY6,NSW,Equinix,comparator,848356,True,NSW_DPHI_2022_MMB,1.0,4.41,2.48,6.89
+Equinix SY6,NSW,Equinix,comparator,848379,True,NSW_DPHI_2022_MMB,1.0,5.83,0.87,6.7
+Equinix SY6,NSW,Equinix,comparator,850184,True,NSW_DPHI_2022_MMB,1.0,11.26,7.54,18.8
+Equinix SY6,NSW,Equinix,comparator,856075,True,NSW_DPHI_2022_MMB,1.0,13.09,2.91,16.0
+Equinix SY6,NSW,Equinix,comparator,871600,False,NSW_DPHI_2022_MMB,1.0,2.77,0.39,3.16
+CDC Fyshwick,ACT,CDC,dc,FYSH/85/7,True,ACT_2020_Block_LiDAR,0.9997,0.0,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/10/19,True,ACT_2020_Block_LiDAR,1.0,16.81,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/10/23,True,ACT_2020_Block_LiDAR,1.0,5.97,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/10/30,True,ACT_2020_Block_LiDAR,0.9999,8.51,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/12/18,True,ACT_2020_Block_LiDAR,1.0,5.351,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/12/19,False,ACT_2020_Block_LiDAR,1.0,3.84,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/12/20,False,ACT_2020_Block_LiDAR,1.0,7.096,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/12/29,True,ACT_2020_Block_LiDAR,1.0,1.66,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/18/1,True,ACT_2020_Block_LiDAR,1.0,1.18,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/18/10,True,ACT_2020_Block_LiDAR,1.0,0.741,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/18/11,True,ACT_2020_Block_LiDAR,1.0,0.921,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/18/18,True,ACT_2020_Block_LiDAR,2.0,2.515,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/18/2,True,ACT_2020_Block_LiDAR,0.9999,0.36,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/18/28,True,ACT_2020_Block_LiDAR,1.0,0.58,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/18/3,True,ACT_2020_Block_LiDAR,0.9999,2.293,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/18/8,False,ACT_2020_Block_LiDAR,1.0,0.701,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/18/9,False,ACT_2020_Block_LiDAR,1.0,10.96,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/19/12,True,ACT_2020_Block_LiDAR,1.0,0.64,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/19/23,True,ACT_2020_Block_LiDAR,1.0,0.28,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/19/26,True,ACT_2020_Block_LiDAR,1.0,0.0,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/19/28,True,ACT_2020_Block_LiDAR,1.0,8.62,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/19/29,False,ACT_2020_Block_LiDAR,1.0,8.62,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/20/49,True,ACT_2020_Block_LiDAR,1.0,0.04,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/22/1,True,ACT_2020_Block_LiDAR,1.0,0.24,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/24/15,True,ACT_2020_Block_LiDAR,1.0,0.19,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/26/10,True,ACT_2020_Block_LiDAR,1.0,0.43,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/27/42,True,ACT_2020_Block_LiDAR,1.0,0.49,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/27/48,True,ACT_2020_Block_LiDAR,0.9999,1.39,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/28/20,True,ACT_2020_Block_LiDAR,1.0,7.19,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/29/1,True,ACT_2020_Block_LiDAR,1.0,0.63,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/29/24,True,ACT_2020_Block_LiDAR,1.0,1.16,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/29/44,True,ACT_2020_Block_LiDAR,1.0,0.42,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/29/72,True,ACT_2020_Block_LiDAR,1.0,7.2,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/30/21,True,ACT_2020_Block_LiDAR,1.0,8.51,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/30/22,True,ACT_2020_Block_LiDAR,0.9998,25.84,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/32/24,True,ACT_2020_Block_LiDAR,1.0,0.2,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/32/35,True,ACT_2020_Block_LiDAR,0.9999,1.86,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/32/45,True,ACT_2020_Block_LiDAR,1.0,0.03,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/34/1,True,ACT_2020_Block_LiDAR,1.0,0.87,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/34/2,True,ACT_2020_Block_LiDAR,1.0,0.8,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/34/43,True,ACT_2020_Block_LiDAR,1.0,0.37,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/34/44,True,ACT_2020_Block_LiDAR,0.9998,0.0,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/34/49,True,ACT_2020_Block_LiDAR,0.9998,5.55,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/34/68,True,ACT_2020_Block_LiDAR,1.0,3.95,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/34/7,True,ACT_2020_Block_LiDAR,1.9998,0.44,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/34/8,True,ACT_2020_Block_LiDAR,1.0,3.71,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/36/7,True,ACT_2020_Block_LiDAR,1.0,0.07,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/36/8,True,ACT_2020_Block_LiDAR,1.0,0.08,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/36/9,True,ACT_2020_Block_LiDAR,1.0,0.28,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/37/38,True,ACT_2020_Block_LiDAR,1.0,4.0,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/39/6,True,ACT_2020_Block_LiDAR,1.0,8.37,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/39/8,True,ACT_2020_Block_LiDAR,1.0,3.49,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/41/16,True,ACT_2020_Block_LiDAR,1.0,0.9,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/41/17,True,ACT_2020_Block_LiDAR,1.0,0.53,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/6/19,False,ACT_2020_Block_LiDAR,0.9998,1.95,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/6/24,True,ACT_2020_Block_LiDAR,1.0,8.15,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/6/6,True,ACT_2020_Block_LiDAR,1.0,34.48,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/6/9,True,ACT_2020_Block_LiDAR,1.0,9.59,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/7/4,True,ACT_2020_Block_LiDAR,1.0,2.481,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/75/2,True,ACT_2020_Block_LiDAR,1.0,0.61,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/83/1,True,ACT_2020_Block_LiDAR,0.9999,8.67,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/83/13,True,ACT_2020_Block_LiDAR,0.9999,0.15,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/84/2,True,ACT_2020_Block_LiDAR,1.0,0.0,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/84/4,True,ACT_2020_Block_LiDAR,0.9999,0.0,,
+CDC Fyshwick,ACT,CDC,comparator,FYSH/87/4,True,ACT_2020_Block_LiDAR,0.9997,0.34,,
+CDC Fyshwick,ACT,CDC,comparator,GRIF/26/19,True,ACT_2020_Block_LiDAR,0.9986,11.9,,
+CDC Fyshwick,ACT,CDC,comparator,SYMO/112/23,True,ACT_2020_Block_LiDAR,0.9996,2.94,,
+CDC Fyshwick,ACT,CDC,comparator,SYMO/113/9,True,ACT_2020_Block_LiDAR,1.0,7.7,,
+Equinix CA1,ACT,Equinix,dc,MITC/47/22,True,ACT_2020_Block_LiDAR,0.9995,0.42,,
+Equinix CA1,ACT,Equinix,comparator,MITC/15/1,True,ACT_2020_Block_LiDAR,1.0,7.891,,
+Equinix CA1,ACT,Equinix,comparator,MITC/17/10,True,ACT_2020_Block_LiDAR,0.9998,30.88,,
+Equinix CA1,ACT,Equinix,comparator,MITC/18/37,True,ACT_2020_Block_LiDAR,1.0,2.77,,
+Equinix CA1,ACT,Equinix,comparator,MITC/18/47,True,ACT_2020_Block_LiDAR,0.9999,3.3,,
+Equinix CA1,ACT,Equinix,comparator,MITC/18/5,True,ACT_2020_Block_LiDAR,0.9999,0.74,,
+Equinix CA1,ACT,Equinix,comparator,MITC/18/51,True,ACT_2020_Block_LiDAR,1.0,8.151,,
+Equinix CA1,ACT,Equinix,comparator,MITC/18/52,True,ACT_2020_Block_LiDAR,0.9999,0.643,,
+Equinix CA1,ACT,Equinix,comparator,MITC/20/12,True,ACT_2020_Block_LiDAR,0.9998,3.2,,
+Equinix CA1,ACT,Equinix,comparator,MITC/20/37,True,ACT_2020_Block_LiDAR,0.9999,4.622,,
+Equinix CA1,ACT,Equinix,comparator,MITC/20/4,True,ACT_2020_Block_LiDAR,0.9997,9.159,,
+Equinix CA1,ACT,Equinix,comparator,MITC/21/16,True,ACT_2020_Block_LiDAR,0.9999,3.74,,
+Equinix CA1,ACT,Equinix,comparator,MITC/21/17,True,ACT_2020_Block_LiDAR,1.0,0.004,,
+Equinix CA1,ACT,Equinix,comparator,MITC/21/18,True,ACT_2020_Block_LiDAR,1.0,9.841,,
+Equinix CA1,ACT,Equinix,comparator,MITC/21/7,True,ACT_2020_Block_LiDAR,0.9996,2.37,,
+Equinix CA1,ACT,Equinix,comparator,MITC/22/10,False,ACT_2020_Block_LiDAR,0.9998,4.18,,
+Equinix CA1,ACT,Equinix,comparator,MITC/38/12,True,ACT_2020_Block_LiDAR,0.9999,8.821,,
+Equinix CA1,ACT,Equinix,comparator,MITC/38/25,True,ACT_2020_Block_LiDAR,1.0,3.262,,
+Equinix CA1,ACT,Equinix,comparator,MITC/38/26,True,ACT_2020_Block_LiDAR,1.0,9.572,,
+Equinix CA1,ACT,Equinix,comparator,MITC/38/27,True,ACT_2020_Block_LiDAR,0.9999,1.85,,
+Equinix CA1,ACT,Equinix,comparator,MITC/38/6,False,ACT_2020_Block_LiDAR,1.0,8.204,,
+Equinix CA1,ACT,Equinix,comparator,MITC/7/44,False,ACT_2020_Block_LiDAR,0.9999,5.729,,
+Equinix CA1,ACT,Equinix,comparator,MITC/8/1,True,ACT_2020_Block_LiDAR,0.9999,13.308,,
+Equinix CA1,ACT,Equinix,comparator,MITC/8/8,True,ACT_2020_Block_LiDAR,0.9999,3.26,,
+Equinix ME1/ME2,VIC,Equinix,dc,221794916,True,CoM_Tree_Canopies_2021,1.0,0.071,,
+Equinix ME1/ME2,VIC,Equinix,comparator,1532413,True,CoM_Tree_Canopies_2021,1.0,2.386,,
+Equinix ME1/ME2,VIC,Equinix,comparator,1532864,True,CoM_Tree_Canopies_2021,1.0,2.402,,
+Equinix ME1/ME2,VIC,Equinix,comparator,1532917,True,CoM_Tree_Canopies_2021,1.0,1.658,,
+Equinix ME1/ME2,VIC,Equinix,comparator,1532918,True,CoM_Tree_Canopies_2021,1.0,1.655,,
+Equinix ME1/ME2,VIC,Equinix,comparator,1534593,True,CoM_Tree_Canopies_2021,1.0,0.994,,
+Equinix ME1/ME2,VIC,Equinix,comparator,202415148,True,CoM_Tree_Canopies_2021,1.0,9.29,,
+Equinix ME1/ME2,VIC,Equinix,comparator,203262585,True,CoM_Tree_Canopies_2021,1.0,2.568,,
+Equinix ME1/ME2,VIC,Equinix,comparator,203470947,True,CoM_Tree_Canopies_2021,1.0,3.679,,
+Equinix ME1/ME2,VIC,Equinix,comparator,211333985,True,CoM_Tree_Canopies_2021,1.0,0.195,,
+Equinix ME1/ME2,VIC,Equinix,comparator,219720211,True,CoM_Tree_Canopies_2021,1.0,1.246,,
+Equinix ME1/ME2,VIC,Equinix,comparator,426758292,True,CoM_Tree_Canopies_2021,1.0,2.797,,
+Equinix ME1/ME2,VIC,Equinix,comparator,459004572,True,CoM_Tree_Canopies_2021,1.0,2.416,,
