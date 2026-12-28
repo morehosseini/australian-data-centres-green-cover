@@ -7,4 +7,4 @@ In accordance with `LICENSE.md` and Overture Maps Foundation terms, all building
 - `overture_building_pct` and `built_overture_strict` in `calculations/results/check3_canberra_blocks.csv`
 - `dc_building_cover_pct` in `calculations/results/gate5_site_profiles.csv`
 
-All other code, protocols, Sentinel-2 reflectance/NDVI/EVI derivations, DLR WSF dates, and Australian government cadastral/LiDAR outputs are released separately under **CC BY 4.0**.
+All other code, protocols, Sentinel-2 reflectance/NDVI/EVI derivations, DLR WSF dates, and Australian government cadastral/canopy outputs are released separately under **CC BY 4.0**.

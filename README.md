@@ -8,18 +8,21 @@ Reproducible open-data pipeline, pre-registered protocols, multi-city Sentinel-2
 
 - **Authors:** Dr M. Reza Hosseini (The University of Melbourne) & Dr Say Yen Teoh (RMIT University)
 - **OSF Pre-Registration (Permanent URL):** https://osf.io/8uw7q/overview (registered 28 December 2026 AEDT; 12-month embargo)
-- **OSF Anonymised Peer-Review Link:** https://osf.io/8uw7q/overview?view_only=82c2575aaf974f7eb7c5d82f2f9ac7bd
-- **Cash Cost:** A$0 (100% open public earth-observation, LiDAR, and cadastral data; zero proprietary imagery)
+- **OSF view-only link:** https://osf.io/8uw7q/overview?view_only=82c2575aaf974f7eb7c5d82f2f9ac7bd (the registered files name the authors, so this link is not anonymous)
+- **Cash Cost:** A$0 (100% open public earth-observation, canopy and cadastral data; zero proprietary imagery)
 
 ---
 
-## Key Empirical Findings (Pre-Registered Gates 1–5)
+## Key Findings
 
 | Analysis | Sample | Primary Statistic | 95% Spatial-Null CI | Two-Sided *p* | Median Diff (pp) | Interpretation |
 |---|---:|---:|---|---:|---:|---|
 | **Primary Whole-Parcel Green Cover (`Summer 2025–26`, `10 m` Sentinel-2)** | `19` DCs vs `1,202` comparators | **`65.8th` pct** (Op. `78.1st`) | `[36.3, 63.2]` (Op. `[32.6, 67.7]`) | `0.0221` (Op. `0.0008`) | `+1.64 pp` (`+2.55` parcel-clamped) | Modestly higher total optical green cover (below `5.0 pp` substantive threshold; consistent across all Tier-1 `S1–S4`) |
+| **Green cover, only the 11 sites with canopy data** (added after registration) | `11` DCs | **`54.7th` pct** (Op. `69.3rd`) | `[32.4, 67.3]` | `0.59` (Op. `0.08`) | `+0.48 pp` | Not detectably different from neighbours |
 | **Greenfield Similar Land-Age (`±10 yr`, `D1`)** | `10` greenfield DCs | **`74.9th` pct** (Op. `82.6th`) | `[31.0, 69.6]` | `0.0093` (Op. `0.0036`) | `+4.03 pp` | Contrast strongest on post-2005 greenfield campuses (`9` brownfield sites null: `60.1st`, `p = 0.322`) |
-| **Open LiDAR `>3 m` Woody Tree Canopy** | `11` DCs (Sydney, ACT, Melbourne) | **`26.8th` pct** (Op. `32.7th`) | `[32.9, 67.0]` | **`0.0064`** (Op. `0.118`) | **`−2.27 pp`** | **Significant woody tree-canopy deficit** (`8/11` below median; `6` in bottom `11%`) — a **"turf-not-trees"** pattern |
+| **Open government `>3 m` tree canopy** (exploratory) | `11` DCs (Sydney, ACT, Melbourne) | **`26.8th` pct** (Op. `32.7th`) | `[32.9, 67.0]` | **`0.0064`** (Op. `0.118`) | **`−2.27 pp`** | Lower than neighbours (`8/11` below median; `7` in bottom `11%`); not detectable under operator weighting. LiDAR for the `2` ACT sites only; the other layers come from aerial imagery |
+
+The green-cover result across all `19` sites comes mainly from the `8` sites without canopy data, so it should not be read against the canopy result as a same-site contrast. One reviewer (not the two registered) coded the 90-parcel comparator audit, and not every registered validation threshold was met. The departures are listed in the accompanying manuscript.
 
 ---
 
@@ -62,6 +65,7 @@ python test_v3_suite.py
 python run_paper1_analysis.py --stage gate5   --confirm-osf-registered https://osf.io/8uw7q/overview   --comparator-mode auto   --sentinel2-parcel-csv results/gate5_sentinel2_parcel_medians.csv
 
 python 32_gate5_full_inference_and_sensitivities.py
+python 34_post_review_checks.py   # checks added after registration
 ```
 
 ### 4. Re-Run From Raw Open APIs (Element 84 STAC Sentinel-2 COGs, Vicmap, NSW Spatial Services, ACTmapi, City of Melbourne)
@@ -75,7 +79,7 @@ python 27_gate4_check2_sydney.py
 python 28_gate4_check3_canberra.py
 python 29_gate4_consolidate_report.py
 
-# Gate 5 3-season Sentinel-2 + open LiDAR extraction & full inference
+# Gate 5 3-season Sentinel-2 + open canopy extraction & full inference
 python 30_gate5_extract_s2.py
 python 31_gate5_extract_lidar_canopy.py
 python 32_gate5_full_inference_and_sensitivities.py
@@ -85,6 +89,7 @@ python 32_gate5_full_inference_and_sensitivities.py
 
 ## Licensing & Public-Deposit Boundaries
 
-- **Code, protocols, cadastral/WSF/Sentinel-2/LiDAR outputs:** Released under **CC BY 4.0** (`LICENSE.md`).
+- **Code, protocols, cadastral/WSF/Sentinel-2/canopy outputs:** Released under **CC BY 4.0** (`LICENSE.md`).
 - **Overture Maps `2026-12-16.0` derived building-footprint columns (`building_cover`, `building_cover_open_data`, `built_overture_strict`):** Released under **ODbL 1.0** (`odbl_overture_supplement/README.md`).
-- **Intentionally excluded for licensing & firewall compliance:** Proprietary commercial directory listings consulted during internal discovery, raw Scopus/Web of Science publisher abstract exports, unpublished manuscript drafts, and all proprietary aerial imagery (zero Nearmap data were accessed or used in this study).
+- **Intentionally excluded for licensing & firewall compliance:** Raw Scopus/Web of Science publisher abstract exports, unpublished manuscript drafts, and all proprietary aerial imagery (zero Nearmap data were accessed or used in this study).
+- **Check before public release:** some input files still cite commercial directory pages that were used as discovery leads.
