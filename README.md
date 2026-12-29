@@ -4,7 +4,7 @@ This repository holds the data, code and results behind a journal article. The a
 
 **To find the file behind a section, table or figure of the article, open the [Repository guide](REPOSITORY_GUIDE.md).**
 
-**Authors:** Dr M. Reza Hosseini (The University of Melbourne), Professor Crystal Legacy (The University of Melbourne), Dr Say Yen Teoh (RMIT University) and Dr Abdolmajid Erfani (University of Washington)  
+**Authors:** Dr M. Reza Hosseini (The University of Melbourne), Professor Crystal Legacy (The University of Melbourne), Dr Mehran Oraee (The University of Melbourne), Dr Say Yen Teoh (RMIT University) and Dr Abdolmajid Erfani (University of Washington)  
 **Registered protocol:** https://osf.io/8uw7q/overview (registered 28 December 2026; under embargo for 12 months)  
 **How to cite:** see [CITATION.cff](CITATION.cff)
 
