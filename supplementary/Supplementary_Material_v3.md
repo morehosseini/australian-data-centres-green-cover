@@ -2,7 +2,7 @@
 
 **Are data centres less green than their industrial neighbours? Satellite evidence and spatial permutation tests from Australia**
 
-This document gives the detail behind the methods and results of the article. It has ten sections, S1 to S10. Each section says in words what was done and then names the file in the study repository that holds the data or code. File names are given relative to the main folder of the repository. Scripts are in the folder `calculations/` and results are in `calculations/results/`. Section S10 lists the main files.
+This document gives the detail behind the methods and results of the article. It has ten sections, S1 to S10. Each section says in words what was done and then names the file in the study repository that holds the data or code. The repository, which also holds this document, is at [link withheld for blind review]. File names are given relative to the main folder of the repository. Scripts are in the folder `calculations/` and results are in `calculations/results/`. Section S10 lists the main files.
 
 Four terms are used throughout. A **neighbour** is an industrial property compared with a data centre. The **rank** of a data centre is its percentile position among its own neighbours, where 50 is the middle and 100 is the greenest. The **chance range** is the central 95% of mean ranks produced by random draws. A difference in **percentage points (pp)** is the green cover of the data centre minus the median of its neighbours.
 
@@ -48,7 +48,7 @@ The sorting was done by a script and should not be read as a full systematic rev
 | Smith *et al.* (2026) | *IGARSS 2026*, pp. 2846–2850, doi: 10.1109/igarss60577.2026.11730516 | Siting of data centres in China |
 | Zhang (2025) | Conference paper, doi: 10.1109/geoinformatics67279.2025.11173558 | Land surface temperature in Ashburn |
 
-Other sources cited in the article were found outside the two databases. They include three preprints or working papers (Chakraborty, 2026; Deng *et al.*, 2026; Janosov, 2026), one dataset (Wang *et al.*, 2026), one institutional report (Gibson *et al.*, 2026) and one journal article (Molla, 2026). The search found no earlier study that compared the green cover of Australian data centres with that of industrial neighbours, property by property.
+Other sources cited in the article were found outside the two databases. They include three preprints or working papers (Chakraborty, 2026; Deng *et al.*, 2026; Janosov, 2026), one dataset (Wang *et al.*, 2026), one institutional report (Gibson *et al.*, 2026) and one journal article (Molla, 2026). The search found no earlier study that compared the green cover of Australian data centres with that of industrial neighbours, property by property. Three further articles, on jobs at data centres, cooling in a Melbourne park and biophilic urbanism, were added in the last revision. They are not part of the search counts.
 
 ## Further search for the revised literature review
 
@@ -304,9 +304,9 @@ Note: A usable scene has less than 30% cloud over the whole scene. The number of
 
 ## Vegetation fraction
 
-The vegetation fraction, $f_v$, follows Gutman and Ignatov (1998):
+The vegetation fraction, $f_v$, is given by Equation (S1), which is the same as Equation (1) of the article and follows Gutman and Ignatov (1998):
 
-$$f_v = \frac{\text{NDVI} - \text{NDVI}_0}{\text{NDVI}_\infty - \text{NDVI}_0}$$
+$$f_v = \frac{\text{NDVI} - \text{NDVI}_0}{\text{NDVI}_\infty - \text{NDVI}_0} \quad\quad\quad (S1)$$
 
 Here $\text{NDVI}_0$ = 0.0376 is the value of bare surfaces and $\text{NDVI}_\infty$ = 0.8454 is the value of full vegetation. Section S6 explains how they were chosen. A roof can give a fraction slightly below 0% and dense lawn can give one near or above 100%. For this reason two forms of the average were kept:
 
@@ -559,6 +559,12 @@ Table S18 gives the canopy map and the number of neighbours at the 11 sites. It 
 
 The values are in `gate5_site_profiles.csv`, made by `calculations/32_gate5_full_inference_and_sensitivities.py`. The low vegetation values are in `gate5_lidar_summary.json`.
 
+## Images of the 19 sites
+
+Figure S1 shows each data centre from above, with the green cover of each pixel below it. It uses the same satellite images, dates and cloud rules as the main measurement. The images were cut after the analysis, for illustration only, and change no result. When green cover was calculated again from these images, it matched the values in Table S16 at every site. The script is `calculations/39_extract_image_examples.py`.
+
+![**Figure S1.** The 19 data centres in Sentinel-2 images, summer 2025–26 (upper image of each pair), and the green cover of each pixel (lower image). Sites are ordered by rank within Victoria, the ACT and New South Wales. Red lines show property boundaries. Grey areas had no clear image. "Digital R." is Digital Realty, and "Noble Pk" is Noble Park North. Source: Authors' own work; contains modified Copernicus Sentinel data 2025–2026.](figures/Figure_S1_images_of_all_19_data_centres.png){width=24cm}
+
 # S8. Robustness and diagnostic checks
 
 ## The test
@@ -765,8 +771,8 @@ Table S27 shows where each part of the article and of this supplement comes from
 | Part | Registered label | File | What the file does |
 |:---|:---|:---|:---|
 | Section 2; S1 |  | `24_literature_screening.py` | Removes duplicates from the database exports and sorts the records |
-| Section 2, Table I; S1 |  | `data/literature_further_search_57.csv` | Sources found in the second search. Table I was written from these sources |
-| Table II |  | `calculations/data/inputs/snapshot_manifest.sha256` | Checksums of the saved open data |
+| Section 2, Table 1; S1 |  | `data/literature_further_search_57.csv` | Sources found in the second search. Table 1 was written from these sources |
+| Table 2 |  | `calculations/data/inputs/snapshot_manifest.sha256` | Checksums of the saved open data |
 | Registered protocol |  | `protocols/01_Protocol_Paper1_Open_Data_v3.md` | The registered protocol |
 |  |  | `protocols/05_PreRegistration_Author_Decision_Log.md` | Decisions on sites and campuses made before registration |
 | Section 3, sites; S2 |  | `03_Master_Site_Disposition_v3.csv` | One row for each candidate entry, with area, zone, land date and reason |
@@ -777,7 +783,7 @@ Table S27 shows where each part of the article and of this supplement comes from
 |  |  | `23_stratified_90_audit_sample.py` | Draws the sample of 90 properties |
 |  |  | `09_Stratified_90_Property_Audit_Sheet.csv` | The coded audit sheet |
 |  |  | `25_audit_90_merge_and_evaluate.py` | Calculates the shares of properties that are not valid and applies the rule |
-| Section 3, green cover, Equation 1; S4 |  | `20_national_image_dates.py` | Counts usable scenes in each region and season |
+| Section 3, green cover, Equation (1); S4 |  | `20_national_image_dates.py` | Counts usable scenes in each region and season |
 |  |  | `s2_extractor.py` | Reads the satellite images and calculates NDVI, EVI and green cover |
 |  |  | `30_gate5_extract_s2.py` | Runs the image code for all properties and seasons |
 | Section 3, tree canopy; S5 |  | `31_gate5_extract_lidar_canopy.py` | Calculates the canopy share of each property |
@@ -793,8 +799,9 @@ Table S27 shows where each part of the article and of this supplement comes from
 |  | S4, D1 to D4 | `32_gate5_full_inference_and_sensitivities.py` | All other registered checks, the canopy comparison and the table of sites |
 |  | Added later | `34_post_review_checks.py` | Checks added after registration |
 |  | Added later | `38_canopy_leave_one_operator_out.py` | Tree canopy test without each operator in turn |
-| Table III |  | `37_make_main_table.py` | Writes Table III from the result files to `main_table_III.csv` |
-| Figures 1, 2 and 3 |  | `35_make_figures.py` | Draws the study procedure, green cover by site, and green cover with tree canopy |
+| Table 3 |  | `37_make_main_table.py` | Writes Table 3 from the result files to `main_table_3.csv` |
+| Figures 1 to 5 and S1 |  | `35_make_figures.py` | Draws all figures |
+| Figures 2, 4 and S1 |  | `39_extract_image_examples.py` | Cuts the satellite, aerial and canopy images shown as examples |
 | S7 data |  | `gate5_site_profiles.csv` | Results for each of the 19 data centres |
 | S8 data |  | `gate5_complete_analysis.json` | Results of the main test and the registered checks |
 |  |  | `gate5_post_review_checks.json` | Results of the checks added after registration |
@@ -804,7 +811,7 @@ Table S27 shows where each part of the article and of this supplement comes from
 
 ## Order of work
 
-`run_v3_pipeline.py` rebuilds the site file and the neighbour lists from saved copies of the public data. The validation scripts (26 to 29) come next, followed by the image and canopy scripts (30 and 31), the analysis (32, 34 and 38), and the figures and main table (35 and 37). The saved inputs are listed with checksums in `calculations/data/inputs/snapshot_manifest.sha256`. A full run of the first stage on 27 December 2026 reproduced all 32 output tables exactly. `test_v3_suite.py` runs five groups of tests on the main functions, and all passed.
+`run_v3_pipeline.py` rebuilds the site file and the neighbour lists from saved copies of the public data. The validation scripts (26 to 29) come next, followed by the image and canopy scripts (30 and 31), the analysis (32, 34 and 38), the main table (37), and the example images and figures (39 and 35). The saved inputs are listed with checksums in `calculations/data/inputs/snapshot_manifest.sha256`. A full run of the first stage on 27 December 2026 reproduced all 32 output tables exactly. `test_v3_suite.py` runs five groups of tests on the main functions, and all passed.
 
 ## Random seeds
 

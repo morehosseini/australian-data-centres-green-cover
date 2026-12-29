@@ -1,5 +1,5 @@
-"""Table III of the article: reads the saved result files, computes nothing new except two medians, and writes
-`results/main_table_III.csv`. Median differences use one definition throughout: the median over sites of
+"""Table 3 of the article: reads the saved result files, computes nothing new except two medians, and writes
+`results/main_table_3.csv`. Median differences use one definition throughout: the median over sites of
 (data centre green cover) minus (median green cover of its neighbours), pixel values limited to 0-100%."""
 from __future__ import annotations
 import csv, json, pathlib, statistics as st
@@ -43,12 +43,12 @@ T = [
     ("Sites with canopy maps: green cover", post["green_cover_canopy_sites_summer_2025_26"], st.median(num(canopy, "diff_sum26_pp"))),
     ("Sites with canopy maps: tree canopy", full["secondary_open_lidar_woody_canopy"]["bipartite_test"], st.median(num(canopy, "diff_woody_pp"))),
 ]
-with open(RES / "main_table_III.csv", "w", newline="", encoding="utf-8") as fh:
+with open(RES / "main_table_3.csv", "w", newline="", encoding="utf-8") as fh:
     w = csv.writer(fh)
     w.writerow(["comparison", "sites", "mean_rank", "chance_low", "chance_high", "p", "operator_rank", "operator_p", "median_diff_pp"])
     for name, r, med in T:
         lo, hi = r["null_95ci"]
         w.writerow([name, r["n_sites"], round(r["observed_mean_rank"], 1), round(lo, 1), round(hi, 1), r["p_two_sided"],
                     round(r["operator_equal_weight_rank"], 1), r["operator_p_two_sided"], round(med, 4)])
-print((RES / "main_table_III.csv").read_text())
+print((RES / "main_table_3.csv").read_text())
 print("neighbour median canopy range", min(num(canopy, "comp_med_woody_canopy_pct")), max(num(canopy, "comp_med_woody_canopy_pct")))

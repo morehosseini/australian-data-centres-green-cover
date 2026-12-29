@@ -27,16 +27,16 @@ Numbers at the start of script names give the order in which they were written a
 
 | Part | File | What the file does |
 |---|---|---|
-| 1 Introduction | [Supplementary_Material_v2.md](supplementary/Supplementary_Material_v2.md) | Holds the Supplementary Material, sections S1 to S10. |
+| 1 Introduction | [Supplementary_Material_v3.md](supplementary/Supplementary_Material_v3.md) | Holds the Supplementary Material, sections S1 to S10. |
 | 2 Literature review | [literature_search_log.csv](data/literature_search_log.csv) | Records the date, database, search string and number of hits of each search. |
 |  | [literature_deduplicated_385.csv](data/literature_deduplicated_385.csv) | Lists the 385 unique records with the screening decision for each. |
-| Table I (literature comparison) | [literature_relevant_shortlist.csv](data/literature_relevant_shortlist.csv) | Lists the eight peer-reviewed studies kept after the screening done before registration. |
+| Table 1 (literature comparison) | [literature_relevant_shortlist.csv](data/literature_relevant_shortlist.csv) | Lists the eight peer-reviewed studies kept after the screening done before registration. |
 |  | [literature_further_search_57.csv](data/literature_further_search_57.csv) | Lists the 57 sources found in the second search, how each was read, and whether the article cites it. |
-|  | [Supplementary_Material_v2.md](supplementary/Supplementary_Material_v2.md) | Holds the Supplementary Material, sections S1 to S10. |
+|  | [Supplementary_Material_v3.md](supplementary/Supplementary_Material_v3.md) | Holds the Supplementary Material, sections S1 to S10. |
 | 3 Methods: study design and registration | [01_Protocol_Paper1_Open_Data_v3.md](protocols/01_Protocol_Paper1_Open_Data_v3.md) | Is the registered protocol: questions, site rules, image processing, tests and claim rules. |
 | Figure 1 (procedure) | [Figure_1_study_procedure.pdf](figures/Figure_1_study_procedure.pdf)<br>[Figure_1_study_procedure.png](figures/Figure_1_study_procedure.png) | Shows the seven stages of the study, with inputs, tasks and outputs. |
-|  | [35_make_figures.py](calculations/35_make_figures.py) | Draws the three figures from the saved results. |
-| Table II (open data used) | [LICENSE.md](LICENSE.md) | Gives the licence of each part and the credits to data owners. |
+|  | [35_make_figures.py](calculations/35_make_figures.py) | Draws all figures from the saved results. |
+| Table 2 (open data used) | [LICENSE.md](LICENSE.md) | Gives the licence of each part and the credits to data owners. |
 | 3 Methods: data centres and neighbours | [03_Master_Site_Disposition_v3.csv](03_Master_Site_Disposition_v3.csv) | Lists all 61 candidate records with area, zone, land date, decision, reason and source. |
 |  | [16_national_neighbours.py](calculations/16_national_neighbours.py) | Finds the industrial neighbours of each site by zone, distance, size, shape and buildings. |
 |  | `calculations/results/national_candidates_*_5km.csv` (7 files) | Hold, for each region, one row per neighbour within 5 km, before the check of image dates. |
@@ -44,27 +44,35 @@ Numbers at the start of script names give the order in which they were written a
 | 3 Methods: green cover and tree canopy | [s2_extractor.py](calculations/s2_extractor.py) | Reads the Sentinel-2 images, removes cloud and water, and calculates the vegetation index for each property. |
 |  | [30_gate5_extract_s2.py](calculations/30_gate5_extract_s2.py) | Measures green cover at the data centres and their neighbours in three seasons. |
 |  | [31_gate5_extract_lidar_canopy.py](calculations/31_gate5_extract_lidar_canopy.py) | Measures tree canopy at 11 sites and their neighbours from open government maps. |
+| Figure 2 (from image to measurement) | [Figure_2_from_image_to_measurement.pdf](figures/Figure_2_from_image_to_measurement.pdf)<br>[Figure_2_from_image_to_measurement.png](figures/Figure_2_from_image_to_measurement.png) | Shows one data centre and one typical neighbour in the aerial image, the satellite image, the green cover map and the canopy map. |
+|  | [image_examples.npz](calculations/results/image_examples.npz) | Holds the cut images from which Figures 2, 4 and S1 are drawn. |
+|  | [39_extract_image_examples.py](calculations/39_extract_image_examples.py) | Cuts the satellite, aerial and canopy images used as examples; it needs downloads and changes no result. |
+|  | [35_make_figures.py](calculations/35_make_figures.py) | Draws all figures from the saved results. |
 | 3 Methods: validation | [gate4_check_report.json](calculations/results/gate4_check_report.json) | Holds the validation results and thresholds, and the departures found at that stage. |
 | 3 Methods: statistical analysis | [analysis_inference.py](calculations/analysis_inference.py) | Holds the cloud and roof mask rules and the statistical tests. |
 |  | [run_paper1_analysis.py](calculations/run_paper1_analysis.py) | Runs the registered main test and its first set of robustness checks. |
 |  | [32_gate5_full_inference_and_sensitivities.py](calculations/32_gate5_full_inference_and_sensitivities.py) | Runs the main test, the registered robustness checks and the tree canopy test. |
 | 4 Results: green cover | [gate5_sentinel2_parcel_medians.csv](calculations/results/gate5_sentinel2_parcel_medians.csv) | Is the main data table: green cover of every data centre and neighbour in each season. |
 |  | [gate5_paper1_results.json](calculations/results/gate5_paper1_results.json) | Holds the main test and its first set of robustness checks. |
-| Table III (main results) | [main_table_III.csv](calculations/results/main_table_III.csv) | Holds the numbers in the main results table. |
+| Table 3 (main results) | [main_table_3.csv](calculations/results/main_table_3.csv) | Holds the numbers in the main results table. |
 |  | [37_make_main_table.py](calculations/37_make_main_table.py) | Writes the main results table from the saved results. |
-| Figure 2 (green cover by site) | [Figure_2_green_cover_by_site.pdf](figures/Figure_2_green_cover_by_site.pdf)<br>[Figure_2_green_cover_by_site.png](figures/Figure_2_green_cover_by_site.png) | Shows the green cover rank of each data centre among its own industrial neighbours. |
+| Figure 3 (green cover by site) | [Figure_3_green_cover_by_site.pdf](figures/Figure_3_green_cover_by_site.pdf)<br>[Figure_3_green_cover_by_site.png](figures/Figure_3_green_cover_by_site.png) | Shows the green cover rank of each data centre among its own industrial neighbours. |
 |  | [gate5_site_profiles.csv](calculations/results/gate5_site_profiles.csv) | Holds the results for each of the 19 data centres, one row per site. |
-|  | [35_make_figures.py](calculations/35_make_figures.py) | Draws the three figures from the saved results. |
+|  | [35_make_figures.py](calculations/35_make_figures.py) | Draws all figures from the saved results. |
+| Figure 4 (images of four data centres) | [Figure_4_what_the_ranks_look_like.pdf](figures/Figure_4_what_the_ranks_look_like.pdf)<br>[Figure_4_what_the_ranks_look_like.png](figures/Figure_4_what_the_ranks_look_like.png) | Shows satellite images and green cover of four data centres with different ranks. |
+|  | [image_examples.npz](calculations/results/image_examples.npz) | Holds the cut images from which Figures 2, 4 and S1 are drawn. |
+|  | [39_extract_image_examples.py](calculations/39_extract_image_examples.py) | Cuts the satellite, aerial and canopy images used as examples; it needs downloads and changes no result. |
+|  | [35_make_figures.py](calculations/35_make_figures.py) | Draws all figures from the saved results. |
 | 4 Results: tree canopy | [gate5_lidar_woody_canopy.csv](calculations/results/gate5_lidar_woody_canopy.csv) | Holds tree canopy for each data centre and neighbour at the 11 sites. |
 |  | [gate5_complete_analysis.json](calculations/results/gate5_complete_analysis.json) | Holds the full set of registered results, including tree canopy, land age, state and season. |
 | 4 Results: green cover at the 11 canopy sites | [gate5_post_review_checks.json](calculations/results/gate5_post_review_checks.json) | Holds the results of the checks added after registration. |
-| Figure 3 (green cover and canopy, 11 sites) | [Figure_3_green_cover_and_tree_canopy.pdf](figures/Figure_3_green_cover_and_tree_canopy.pdf)<br>[Figure_3_green_cover_and_tree_canopy.png](figures/Figure_3_green_cover_and_tree_canopy.png) | Shows green cover and tree canopy ranks at the 11 sites with open canopy maps. |
+| Figure 5 (green cover and canopy, 11 sites) | [Figure_5_green_cover_and_tree_canopy.pdf](figures/Figure_5_green_cover_and_tree_canopy.pdf)<br>[Figure_5_green_cover_and_tree_canopy.png](figures/Figure_5_green_cover_and_tree_canopy.png) | Shows green cover and tree canopy ranks at the 11 sites with open canopy maps. |
 |  | [gate5_site_profiles.csv](calculations/results/gate5_site_profiles.csv) | Holds the results for each of the 19 data centres, one row per site. |
-|  | [35_make_figures.py](calculations/35_make_figures.py) | Draws the three figures from the saved results. |
+|  | [35_make_figures.py](calculations/35_make_figures.py) | Draws all figures from the saved results. |
 | 4 Results: land age, state and season | [gate5_complete_analysis.json](calculations/results/gate5_complete_analysis.json) | Holds the full set of registered results, including tree canopy, land age, state and season. |
 | 5 Discussion | [gate5_complete_analysis.json](calculations/results/gate5_complete_analysis.json) | Holds the full set of registered results, including tree canopy, land age, state and season. |
 |  | [gate5_post_review_checks.json](calculations/results/gate5_post_review_checks.json) | Holds the results of the checks added after registration. |
-| 6 Conclusions | [Supplementary_Material_v2.md](supplementary/Supplementary_Material_v2.md) | Holds the Supplementary Material, sections S1 to S10. |
+| 6 Conclusions | [Supplementary_Material_v3.md](supplementary/Supplementary_Material_v3.md) | Holds the Supplementary Material, sections S1 to S10. |
 
 ## The Supplementary Material
 
@@ -124,6 +132,9 @@ Numbers at the start of script names give the order in which they were written a
 |  | [29_gate4_consolidate_report.py](calculations/29_gate4_consolidate_report.py) | Collects the three validation results in one report. |
 |  | [gate4_check_report.json](calculations/results/gate4_check_report.json) | Holds the validation results and thresholds, and the departures found at that stage. |
 | S7 Results by site | [gate5_site_profiles.csv](calculations/results/gate5_site_profiles.csv) | Holds the results for each of the 19 data centres, one row per site. |
+|  | [Figure_S1_images_of_all_19_data_centres.pdf](figures/Figure_S1_images_of_all_19_data_centres.pdf)<br>[Figure_S1_images_of_all_19_data_centres.png](figures/Figure_S1_images_of_all_19_data_centres.png) | Shows satellite images and green cover of all 19 data centres. |
+|  | [image_examples.npz](calculations/results/image_examples.npz) | Holds the cut images from which Figures 2, 4 and S1 are drawn. |
+|  | [39_extract_image_examples.py](calculations/39_extract_image_examples.py) | Cuts the satellite, aerial and canopy images used as examples; it needs downloads and changes no result. |
 | S8 Robustness checks | [32_gate5_full_inference_and_sensitivities.py](calculations/32_gate5_full_inference_and_sensitivities.py) | Runs the main test, the registered robustness checks and the tree canopy test. |
 |  | [gate5_complete_analysis.json](calculations/results/gate5_complete_analysis.json) | Holds the full set of registered results, including tree canopy, land age, state and season. |
 |  | [34_post_review_checks.py](calculations/34_post_review_checks.py) | Runs the checks that were added after registration. |
@@ -136,7 +147,7 @@ Numbers at the start of script names give the order in which they were written a
 |  | [national_precision.csv](calculations/results/national_precision.csv) | Holds the simulated detectable differences. |
 | S9 Departures from the registered protocol | [01_Protocol_Paper1_Open_Data_v3.md](protocols/01_Protocol_Paper1_Open_Data_v3.md) | Is the registered protocol: questions, site rules, image processing, tests and claim rules. |
 |  | [gate4_check_report.json](calculations/results/gate4_check_report.json) | Holds the validation results and thresholds, and the departures found at that stage. |
-|  | [Supplementary_Material_v2.md](supplementary/Supplementary_Material_v2.md) | Holds the Supplementary Material, sections S1 to S10. |
+|  | [Supplementary_Material_v3.md](supplementary/Supplementary_Material_v3.md) | Holds the Supplementary Material, sections S1 to S10. |
 | S10 Software and file guide | [requirements.txt](calculations/requirements.txt) | Lists the exact package versions. |
 |  | [uv.lock](calculations/uv.lock) | Locks every package version with a checksum. |
 |  | [pyproject.toml](calculations/pyproject.toml) | Describes the Python project and its main packages. |
@@ -176,4 +187,4 @@ Numbers at the start of script names give the order in which they were written a
 
 The documents in `protocols/` are the registered record. Their content is not changed here. After registration, one line recording the registration was added to the protocol (`01_...`), one link was corrected in each of `00_...` and `08_...`, and the audit sheet (`09_...`), which was registered blank, was filled in. They still contain internal labels and planned dates, and they mention a companion study that uses other data. Where the completed study differs from them, the article and Supplement S9 apply.
 
-Scripts 25 to 32 and `s2_extractor.py` were finished after registration. Script 34 holds checks added after registration. Scripts from 35 on only make the main table and the figures. The other scripts are the same as in the registered package.
+Scripts 25 to 32 and `s2_extractor.py` were finished after registration. Scripts 34 and 38 hold checks added after registration. Scripts 35, 37 and 39 only make the figures, the main table and the example images. The other scripts are the same as in the registered package.

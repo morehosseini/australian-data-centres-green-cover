@@ -9,8 +9,8 @@ authors:
   - family-names: "Teoh"
     given-names: "Say Yen"
     affiliation: "School of Accounting, Information Systems and Supply Chain, RMIT University"
-version: "3.2.0"
-date-released: "2026-12-28"
+version: "3.3.0"
+date-released: "2026-12-29"
 url: "https://osf.io/8uw7q/overview"
 license: CC-BY-4.0
 keywords:

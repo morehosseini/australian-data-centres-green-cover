@@ -22,7 +22,7 @@ A rank of 50 means that a data centre is as green as its typical neighbour. One 
 |---|---|
 | [REPOSITORY_GUIDE.md](REPOSITORY_GUIDE.md) | Table that links each part of the article and supplement to its files |
 | `supplementary/` | Supplementary Material, sections S1 to S10 |
-| `figures/` | Figures of the article |
+| `figures/` | Figures of the article and supplement |
 | `protocols/` | Registered protocol, site list, coding rules and audit sheet |
 | `data/` | Literature search record and the coded audit of 90 neighbours |
 | `calculations/` | Python scripts, their inputs (`data/inputs/`) and saved results (`results/`) |
@@ -42,7 +42,7 @@ pip install -r requirements.txt
 python test_v3_suite.py                                # tests of the code and saved outputs
 python 32_gate5_full_inference_and_sensitivities.py    # main test, robustness checks, tree canopy
 python 34_post_review_checks.py                        # checks added after registration
-python 37_make_main_table.py                           # main results table (Table III)
+python 37_make_main_table.py                           # main results table (Table 3)
 ```
 
 To redraw the figures, use a second environment, because the plotting packages need other versions:
@@ -70,7 +70,7 @@ python 30_gate5_extract_s2.py                          # green cover in three se
 python 31_gate5_extract_lidar_canopy.py                # tree canopy at 11 sites
 python 32_gate5_full_inference_and_sensitivities.py
 python 34_post_review_checks.py
-python 37_make_main_table.py                           # main results table (Table III)
+python 37_make_main_table.py                           # main results table (Table 3)
 ```
 
 Downloads are kept in `~/.cache/australian_dc_protocol_v3/`. The Melbourne validation also needs the City of Melbourne 2019 false-colour aerial image (`FalseColourComposite_190303.tif`), saved by hand in the `cir_2019` folder there.

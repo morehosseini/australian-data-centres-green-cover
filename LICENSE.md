@@ -10,7 +10,7 @@ All protocol documents (`01`–`08`), Python scripts (`calculations/*.py`), synt
 - **State of Victoria (Department of Transport and Planning):** Vicmap Property (`v_property_mp`), Vicmap Planning (`plan_zone`), Vicmap Transport (`tr_road`), and Road Casement (`road_casement_polygon`) — `CC BY 4.0`.
 - **NSW Spatial Services & NSW Department of Planning, Housing and Infrastructure:** NSW Land Parcel Property Theme (`Property` & `RoadCorridor`), LEP Land Zoning (`EPI_Primary_Planning_Layers`), and Greater Sydney Urban Tree Canopy Cover 2022 — `CC BY 4.0`.
 - **Australian Capital Territory Government (ACTmapi):** `ACTGOV_BLOCKS`, `ACTGOV_TP_LAND_USE_ZONE`, and `ACTGOV_ROAD_RESERVES` — `CC BY 4.0`.
-- **City of Melbourne:** Municipal boundary and 2019 False-Colour Composite Aerial Imagery (20 cm) — `CC BY 4.0`.
+- **City of Melbourne:** Municipal boundary, 2019 False-Colour Composite Aerial Imagery (20 cm) and Tree Canopies 2021 (Urban Forest) — `CC BY 4.0`.
 - **German Aerospace Center (DLR):** World Settlement Footprint (WSF) Evolution 1985–2015 and WSF Tracker 2016–2026 — `CC BY 4.0` (Marconcini et al., 2021).
 - **European Space Agency / Copernicus:** Copernicus Sentinel-2 Level-2A Surface Reflectance products accessed via Element 84 Earth Search — free and open Copernicus licence.
 - **Sarah Barns (2026):** *Australian Data Centres Tracker* (`Barns_DCTP_24575072_sites.csv`, Zenodo `24575072`) — `CC BY 4.0`.

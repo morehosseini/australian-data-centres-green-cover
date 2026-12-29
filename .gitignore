@@ -5,4 +5,5 @@ venv/
 .DS_Store
 *.tmp
 *.npz
+!calculations/results/image_examples.npz
 .pytest_cache/
