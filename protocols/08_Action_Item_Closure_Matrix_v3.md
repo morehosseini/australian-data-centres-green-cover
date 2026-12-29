@@ -1,6 +1,6 @@
 # Complete 36-Item Action Closure & Empirical Verification Matrix (`v3.0`)
 
-**Audit Baseline:** [10_Action_Report_Paper1_Open_Data.md](../2026-12-25_inspection/10_Action_Report_Paper1_Open_Data.md) (`21` Paper 1 items) and [11_Action_Report_Paper2_Nearmap.md](../2026-12-25_inspection/11_Action_Report_Paper2_Nearmap.md) (`15` Paper 2 items).  
+**Audit Baseline:** [10_Action_Report_Paper1_Open_Data.md](../_archive/2026-12-25_inspection/10_Action_Report_Paper1_Open_Data.md) (`21` Paper 1 items) and [11_Action_Report_Paper2_Nearmap.md](../_archive/2026-12-25_inspection/11_Action_Report_Paper2_Nearmap.md) (`15` Paper 2 items).  
 **Target Release:** [2026-12-26_protocol_v3](00_README_v3_Release_Notes.md) (`100%` of pre-existing `2026-12-25_inspection/` files preserved untouched; zero Nearmap imagery opened; zero Sentinel-2 or NSW study-site vegetation read).
 
 ---

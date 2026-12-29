@@ -1,0 +1,10 @@
+comparison,sites,mean_rank,chance_low,chance_high,p,operator_rank,operator_p,median_diff_pp
+"All sites, summer 2025–26 (main result)",19,65.8,36.3,63.2,0.0221,78.1,0.0008,1.64
+"All sites, spring 2025",19,64.1,36.8,63.7,0.0384,75.4,0.0029,3.19
+"All sites, summer 2024–25",19,66.0,36.7,63.2,0.0175,77.2,0.0012,2.09
+"Newer land, neighbours of similar land age",10,74.9,31.0,69.6,0.0093,82.6,0.0036,2.4471
+Older industrial land,9,60.1,30.5,69.6,0.322,73.5,0.0533,0.43
+Victoria,8,77.9,29.7,70.3,0.0061,81.4,0.0029,2.995
+New South Wales,9,54.0,30.7,69.0,0.6835,65.7,0.1943,-1.09
+Sites with canopy maps: green cover,11,54.7,32.4,67.3,0.5947,69.3,0.082,0.38
+Sites with canopy maps: tree canopy,11,26.8,32.9,67.0,0.0064,32.7,0.1182,-2.27

@@ -1,0 +1,101 @@
+{
+  "status": "Added after registration; exploratory",
+  "n_draws": 10000,
+  "seed": 20270212,
+  "all_11_sites": {
+    "n_sites": 11,
+    "observed_mean_rank": 26.8159,
+    "null_95ci": [
+      32.9433,
+      67.037
+    ],
+    "p_two_sided": 0.0064,
+    "operator_equal_weight_rank": 32.737,
+    "operator_null_95ci": [
+      29.154,
+      71.2
+    ],
+    "operator_p_two_sided": 0.1182,
+    "observed_median_diff_pp": -2.27
+  },
+  "without_AirTrunk": {
+    "n_sites": 10,
+    "observed_mean_rank": 19.4975,
+    "null_95ci": [
+      31.8933,
+      68.492
+    ],
+    "p_two_sided": 0.0005,
+    "operator_equal_weight_rank": 15.921,
+    "operator_null_95ci": [
+      27.668,
+      72.331
+    ],
+    "operator_p_two_sided": 0.0004,
+    "observed_median_diff_pp": -2.296
+  },
+  "without_CDC": {
+    "n_sites": 10,
+    "observed_mean_rank": 29.1696,
+    "null_95ci": [
+      31.8218,
+      67.9242
+    ],
+    "p_two_sided": 0.0244,
+    "operator_equal_weight_rank": 40.101,
+    "operator_null_95ci": [
+      28.078,
+      72.14
+    ],
+    "operator_p_two_sided": 0.4083,
+    "observed_median_diff_pp": -2.296
+  },
+  "without_Dataspace": {
+    "n_sites": 10,
+    "observed_mean_rank": 28.9865,
+    "null_95ci": [
+      31.5643,
+      68.1313
+    ],
+    "p_two_sided": 0.0236,
+    "operator_equal_weight_rank": 39.643,
+    "operator_null_95ci": [
+      27.039,
+      72.61
+    ],
+    "operator_p_two_sided": 0.4022,
+    "observed_median_diff_pp": -1.596
+  },
+  "without_Digital Realty": {
+    "n_sites": 8,
+    "observed_mean_rank": 20.0177,
+    "null_95ci": [
+      30.1179,
+      70.2556
+    ],
+    "p_two_sided": 0.0022,
+    "operator_equal_weight_rank": 29.685,
+    "operator_null_95ci": [
+      25.235,
+      75.329
+    ],
+    "operator_p_two_sided": 0.1226,
+    "observed_median_diff_pp": -2.712
+  },
+  "without_Equinix": {
+    "n_sites": 6,
+    "observed_mean_rank": 40.5369,
+    "null_95ci": [
+      27.1504,
+      73.0714
+    ],
+    "p_two_sided": 0.4287,
+    "operator_equal_weight_rank": 38.333,
+    "operator_null_95ci": [
+      24.446,
+      75.916
+    ],
+    "operator_p_two_sided": 0.3937,
+    "observed_median_diff_pp": 0.105
+  }
+}
